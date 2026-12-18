@@ -20,7 +20,7 @@ async function init(){
     console.error(err);
     return;
   }
-  footNote.textContent = 'los pits 🏎️';
+  footNote.textContent = 'Siglo XXI nunca sirve';
 
   const ciudades = Object.keys(RAW.ciudades);
 
