@@ -1,7 +1,7 @@
 {
  "fuentes": {
   "antioquia": {
-   "actualizado": "2026-12-23T10:36",
+   "actualizado": "2026-12-23T10:38",
    "error": null,
    "buques": [
     {
@@ -348,16 +348,16 @@
   },
   "contecar": {
    "actualizado": "2026-12-23T10:36",
-   "error": null,
+   "error": "404 Client Error: Not Found for url: https://online.puertocartagena.com/SPRCOnLine/EstPort.nsf/portuario?openagent&L=S&i=21&tip=2&O=E&ter=CNR",
    "buques": []
   },
   "sprc": {
    "actualizado": null,
-   "error": "404 Client Error: Not Found for url: https://online.puertocartagena.com/SPRCOnLine/EstPort.nsf/portuario?openagent&L=S&i=1&tip=2&O=E&ter=SPC",
+   "error": "no se encontró la tabla de naves",
    "buques": []
   },
   "aguadulce": {
-   "actualizado": "2026-12-23T10:36",
+   "actualizado": "2026-12-23T10:38",
    "error": null,
    "buques": [
     {
@@ -613,7 +613,7 @@
    ]
   },
   "sprbun": {
-   "actualizado": "2026-12-23T10:36",
+   "actualizado": "2026-12-23T10:38",
    "error": null,
    "buques": [
     {
