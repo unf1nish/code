@@ -1,8 +1,8 @@
 {
  "fuentes": {
   "antioquia": {
-   "actualizado": "2026-12-23T10:40",
-   "error": "se esperaban 3 tablas y hay 0",
+   "actualizado": "2026-12-23T10:58",
+   "error": null,
    "buques": [
     {
      "puerto": "Urabá - Puerto Antioquia",
@@ -347,7 +347,7 @@
    ]
   },
   "contecar": {
-   "actualizado": "2026-12-23T10:48",
+   "actualizado": "2026-12-23T10:58",
    "error": "solo la primera página",
    "parcial": true,
    "buques": [
@@ -405,7 +405,7 @@
      "puerto": "Cartagena - Contecar",
      "buque": "MAERSK SHIVLING",
      "eta": "2026-12-24T06:00",
-     "etd": "2026-12-25T17:00",
+     "etd": "2026-12-25T18:00",
      "estado": "Anunciado",
      "viaje": "60933",
      "linea": "GERLEINCO SAS",
@@ -554,7 +554,7 @@
    ]
   },
   "aguadulce": {
-   "actualizado": "2026-12-23T10:48",
+   "actualizado": "2026-12-23T10:58",
    "error": null,
    "buques": [
     {
@@ -810,7 +810,7 @@
    ]
   },
   "sprbun": {
-   "actualizado": "2026-12-23T10:48",
+   "actualizado": "2026-12-23T10:58",
    "error": null,
    "buques": [
     {
