@@ -1,7 +1,7 @@
 {
  "fuentes": {
   "antioquia": {
-   "actualizado": "2026-12-23T11:02",
+   "actualizado": "2026-12-23T18:10",
    "error": null,
    "buques": [
     {
@@ -156,13 +156,13 @@
     },
     {
      "puerto": "Urabá - Puerto Antioquia",
-     "buque": "THOR MERCURY",
-     "eta": "2027-01-03T16:00",
-     "etd": "2027-01-10T18:00",
-     "estado": "Anunciado",
-     "viaje": "THME-0001",
-     "linea": "DEEP BLUE",
-     "servicio": "CHARTER"
+     "buque": "HOOD ISLAND",
+     "eta": "2026-12-22T07:00",
+     "etd": "2026-12-23T18:00",
+     "estado": "Atracado",
+     "viaje": "HOIS-0002",
+     "linea": "TURBADUANA",
+     "servicio": "CARIBANEX"
     },
     {
      "puerto": "Urabá - Puerto Antioquia",
@@ -179,7 +179,7 @@
      "buque": "MAYA BAY",
      "eta": "2026-12-22T16:00",
      "etd": "2026-12-23T06:00",
-     "estado": "Atracado",
+     "estado": "Zarpado",
      "viaje": "MAYA-0005",
      "linea": "AGP",
      "servicio": "ECMA"
@@ -326,16 +326,6 @@
     },
     {
      "puerto": "Urabá - Puerto Antioquia",
-     "buque": "A. OBELIX",
-     "eta": "2026-12-13T12:00",
-     "etd": "2026-12-13T23:00",
-     "estado": "Zarpado",
-     "viaje": "AOBE-0005",
-     "linea": "AGP",
-     "servicio": "YUKA"
-    },
-    {
-     "puerto": "Urabá - Puerto Antioquia",
      "buque": "ASTURA",
      "eta": "2029-11-19T18:00",
      "etd": "2026-11-26T18:00",
@@ -347,7 +337,7 @@
    ]
   },
   "contecar": {
-   "actualizado": "2026-12-23T11:02",
+   "actualizado": "2026-12-23T18:10",
    "error": "solo la primera página",
    "parcial": true,
    "buques": [
@@ -363,19 +353,9 @@
     },
     {
      "puerto": "Cartagena - Contecar",
-     "buque": "MAERSK BUTON",
-     "eta": "2026-12-23T12:45",
-     "etd": "2026-12-24T05:00",
-     "estado": "Anunciado",
-     "viaje": "61042",
-     "linea": "GERLEINCO SAS",
-     "servicio": ""
-    },
-    {
-     "puerto": "Cartagena - Contecar",
      "buque": "SANTA MARTA EXPRESS",
      "eta": "2026-12-23T18:00",
-     "etd": "2026-12-24T12:00",
+     "etd": "2026-12-24T10:00",
      "estado": "Anunciado",
      "viaje": "60944",
      "linea": "NAVEMAR SAS",
@@ -485,7 +465,7 @@
      "puerto": "Cartagena - Contecar",
      "buque": "AS STINE",
      "eta": "2026-12-25T12:10",
-     "etd": "2026-12-26T17:00",
+     "etd": "2026-12-26T19:00",
      "estado": "Anunciado",
      "viaje": "60625",
      "linea": "GERLEINCO SAS",
@@ -550,13 +530,73 @@
      "viaje": "61060",
      "linea": "FRONTIER AGENCIA MARITIMA S.A.",
      "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "NAVIOS CONSTELLATION",
+     "eta": "2026-12-27T09:00",
+     "etd": "2026-12-28T11:00",
+     "estado": "Anunciado",
+     "viaje": "60852",
+     "linea": "NAVEMAR SAS",
+     "servicio": ""
     }
    ]
   },
   "aguadulce": {
-   "actualizado": "2026-12-23T11:02",
+   "actualizado": "2026-12-23T18:10",
    "error": null,
    "buques": [
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "CMA CGM HARMONY",
+     "eta": "2027-02-07T13:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "MCB0F0N19 · visita 2702HARMON",
+     "linea": "CMA",
+     "servicio": "MEDITERRANEAN SEA CARIBBEAN SEA"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "COSCO PACIFIC",
+     "eta": "2027-02-06T20:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "102 · visita 2702PACIFI",
+     "linea": "COS",
+     "servicio": "WSA5"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "CMA CGM WISDOM",
+     "eta": "2027-02-04T13:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "MCB0H0N19 · visita 2702WISDOM",
+     "linea": "CMA",
+     "servicio": "MEDITERRANEAN SEA CARIBBEAN SEA"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "YANTIAN I",
+     "eta": "2027-01-31T16:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "114 · visita 2701YANTIA",
+     "linea": "COS",
+     "servicio": "WSA5"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "CMA CGM BETTER",
+     "eta": "2027-01-31T13:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "MCB0D0N19 · visita 2701BETTHE",
+     "linea": "CMA",
+     "servicio": "MEDITERRANEAN SEA CARIBBEAN SEA"
+    },
     {
      "puerto": "Buenaventura - Aguadulce",
      "buque": "SAN ALFONSO",
@@ -566,6 +606,36 @@
      "viaje": "27005N · visita 2701SANALF",
      "linea": "XPF",
      "servicio": "XPRESS FEEDERS"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "TAMPA TRIUMPH",
+     "eta": "2027-01-28T19:00",
+     "etd": "2027-01-29T07:00",
+     "estado": "Anunciado",
+     "viaje": "0815-045E · visita 2701TRIUMP",
+     "linea": "EVG",
+     "servicio": "SOUTH AMERICA SERVICE"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "CMA CGM POINTE",
+     "eta": "2027-01-24T13:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "MCB0B0N19 · visita 2701POINTE",
+     "linea": "CMA",
+     "servicio": "MEDITERRANEAN SEA CARIBBEAN SEA"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "XIN DA LIAN",
+     "eta": "2027-01-23T20:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "154 · visita 2701XINDAL",
+     "linea": "COS",
+     "servicio": "WSA5"
     },
     {
      "puerto": "Buenaventura - Aguadulce",
@@ -579,6 +649,36 @@
     },
     {
      "puerto": "Buenaventura - Aguadulce",
+     "buque": "EVER LEADING",
+     "eta": "2027-01-21T19:00",
+     "etd": "2027-01-22T07:00",
+     "estado": "Anunciado",
+     "viaje": "0814-086E · visita 2701LEADIN",
+     "linea": "EVG",
+     "servicio": "SOUTH AMERICA SERVICE"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "EVER TOP",
+     "eta": "2027-01-20T19:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "0813-019E · visita 2701EVGTOP",
+     "linea": "EVG",
+     "servicio": "SOUTH AMERICA SERVICE"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "CMA CGM FORT",
+     "eta": "2027-01-17T13:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "MCB070N19 · visita 2701BOURBO",
+     "linea": "CMA",
+     "servicio": "MEDITERRANEAN SEA CARIBBEAN SEA"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
      "buque": "AS SVENJA",
      "eta": "2027-01-16T10:00",
      "etd": "2027-01-17T10:00",
@@ -586,6 +686,36 @@
      "viaje": "MY10N0N19 · visita 2701SVENJA",
      "linea": "CMA",
      "servicio": "XPRESS FEEDERS"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "EVER LISSOME",
+     "eta": "2027-01-14T21:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "0812-076E · visita 2701LISSOM",
+     "linea": "EVG",
+     "servicio": "SOUTH AMERICA SERVICE"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "CMA CGM BOLDNESS",
+     "eta": "2027-01-10T13:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "MCB090N19 · visita 2701BOLDNE",
+     "linea": "CMA",
+     "servicio": "MEDITERRANEAN SEA CARIBBEAN SEA"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "TIAN XIANG HE",
+     "eta": "2027-01-09T10:00",
+     "etd": "2027-01-10T08:00",
+     "estado": "Anunciado",
+     "viaje": "159 · visita 2612XIANGH",
+     "linea": "COS",
+     "servicio": "WSA5"
     },
     {
      "puerto": "Buenaventura - Aguadulce",
@@ -600,7 +730,7 @@
     {
      "puerto": "Buenaventura - Aguadulce",
      "buque": "EVER LAWFUL",
-     "eta": "2027-01-07T19:00",
+     "eta": "2027-01-07T22:00",
      "etd": "2027-01-08T07:00",
      "estado": "Anunciado",
      "viaje": "0811-074E · visita 2612LAWFUL",
@@ -609,13 +739,13 @@
     },
     {
      "puerto": "Buenaventura - Aguadulce",
-     "buque": "EVER LOADING",
-     "eta": "2027-01-03T21:00",
-     "etd": "2027-01-04T07:00",
+     "buque": "CMA CGM LIBERTY",
+     "eta": "2027-01-04T10:00",
+     "etd": "2027-01-05T04:00",
      "estado": "Anunciado",
-     "viaje": "0808-077E · visita 2612LOADIN",
-     "linea": "EVG",
-     "servicio": "SOUTH AMERICA SERVICE"
+     "viaje": "AC1060W19 · visita 2612LIBERT",
+     "linea": "CMA",
+     "servicio": "ACSA 1"
     },
     {
      "puerto": "Buenaventura - Aguadulce",
@@ -629,23 +759,23 @@
     },
     {
      "puerto": "Buenaventura - Aguadulce",
-     "buque": "TIAN XIANG HE",
-     "eta": "2027-01-02T21:00",
-     "etd": "2027-01-03T08:00",
+     "buque": "SEASPAN GRANVILLE",
+     "eta": "2027-01-03T10:00",
+     "etd": "2027-01-04T01:00",
      "estado": "Anunciado",
-     "viaje": "159 · visita 2612XIANGH",
+     "viaje": "003 · visita 2701GRANVI",
      "linea": "COS",
      "servicio": "WSA5"
     },
     {
      "puerto": "Buenaventura - Aguadulce",
-     "buque": "SEASPAN GRANVILLE",
-     "eta": "2027-01-02T21:00",
-     "etd": "2027-01-03T08:00",
+     "buque": "EVER LOADING",
+     "eta": "2027-01-03T00:00",
+     "etd": "2027-01-05T07:00",
      "estado": "Anunciado",
-     "viaje": "003 · visita 2701GRANVI",
-     "linea": "COS",
-     "servicio": "WSA5"
+     "viaje": "0808-077E · visita 2612LOADIN",
+     "linea": "EVG",
+     "servicio": "SOUTH AMERICA SERVICE"
     },
     {
      "puerto": "Buenaventura - Aguadulce",
@@ -671,21 +801,11 @@
      "puerto": "Buenaventura - Aguadulce",
      "buque": "EVER LUCENT",
      "eta": "2026-12-31T19:00",
-     "etd": "2027-01-01T07:00",
+     "etd": "2027-01-02T07:00",
      "estado": "Anunciado",
      "viaje": "0810-074E · visita 2612LUCENT",
      "linea": "EVG",
      "servicio": "SOUTH AMERICA SERVICE"
-    },
-    {
-     "puerto": "Buenaventura - Aguadulce",
-     "buque": "CMA CGM LIBERTY",
-     "eta": "2026-12-29T16:00",
-     "etd": "2026-12-30T04:00",
-     "estado": "Anunciado",
-     "viaje": "AC1060W19 · visita 2612LIBERT",
-     "linea": "CMA",
-     "servicio": "ACSA 1"
     },
     {
      "puerto": "Buenaventura - Aguadulce",
@@ -700,7 +820,7 @@
     {
      "puerto": "Buenaventura - Aguadulce",
      "buque": "CMA CGM BALI",
-     "eta": "2026-12-28T16:00",
+     "eta": "2026-12-28T07:00",
      "etd": "2026-12-30T06:00",
      "estado": "Confirmado",
      "viaje": "AC1040W19 · visita 2612BALIXX",
@@ -720,7 +840,7 @@
     {
      "puerto": "Buenaventura - Aguadulce",
      "buque": "CSCL WINTER",
-     "eta": "2026-12-27T02:00",
+     "eta": "2026-12-27T03:30",
      "etd": "2026-12-29T05:00",
      "estado": "Confirmado",
      "viaje": "063 · visita 2612WINTER",
@@ -730,7 +850,7 @@
     {
      "puerto": "Buenaventura - Aguadulce",
      "buque": "EVER LIBERAL",
-     "eta": "2026-12-24T21:00",
+     "eta": "2026-12-24T14:00",
      "etd": "2026-12-27T01:00",
      "estado": "Confirmado",
      "viaje": "0809-072E · visita 2612LIBERA",
@@ -756,6 +876,16 @@
      "viaje": "26050N · visita 2612CHAGRE",
      "linea": "XPF",
      "servicio": "XPRESS FEEDERS"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "CMA CGM",
+     "eta": "2026-12-20T16:15",
+     "etd": "2026-12-21T12:30",
+     "estado": "Zarpado",
+     "viaje": "0DVRHN1MA · visita 2612IMAGIN",
+     "linea": "CMA",
+     "servicio": "MEDITERRANEAN SEA CARIBBEAN SEA"
     },
     {
      "puerto": "Buenaventura - Aguadulce",
@@ -796,21 +926,11 @@
      "viaje": "0DVRFN1MA · visita 2612WISDOM",
      "linea": "CMA",
      "servicio": "MEDITERRANEAN SEA CARIBBEAN SEA"
-    },
-    {
-     "puerto": "Buenaventura - Aguadulce",
-     "buque": "CMA CGM",
-     "eta": "2026-12-20T13:00",
-     "etd": "2026-12-21T01:00",
-     "estado": "T",
-     "viaje": "0DVRHN1MA · visita 2612IMAGIN",
-     "linea": "CMA",
-     "servicio": "MEDITERRANEAN SEA CARIBBEAN SEA"
     }
    ]
   },
   "sprbun": {
-   "actualizado": "2026-12-23T11:02",
+   "actualizado": "2026-12-23T18:10",
    "error": null,
    "buques": [
     {
@@ -896,7 +1016,7 @@
     {
      "puerto": "Buenaventura - SPRBUN",
      "buque": "GINGA HAMMERHEAD",
-     "eta": "2026-12-24T12:00",
+     "eta": "2026-12-24T09:00",
      "etd": null,
      "estado": "Anunciado",
      "viaje": "",
@@ -916,12 +1036,22 @@
     {
      "puerto": "Buenaventura - SPRBUN",
      "buque": "CMA CGM CARL ANTOINE",
-     "eta": "2026-12-25T03:30",
+     "eta": "2026-12-26T03:30",
      "etd": null,
      "estado": "Anunciado",
      "viaje": "",
      "linea": "CMA, COS, OOCL, HLC",
      "servicio": "EUS"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "GOLDENGATE PARK",
+     "eta": "2026-12-26T06:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "",
+     "servicio": "CG"
     },
     {
      "puerto": "Buenaventura - SPRBUN",
@@ -1022,6 +1152,16 @@
      "viaje": "",
      "linea": "",
      "servicio": "AC1"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "NORD AEGEAN",
+     "eta": "2027-01-01T06:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "",
+     "servicio": "CG"
     },
     {
      "puerto": "Buenaventura - SPRBUN",
@@ -1142,6 +1282,16 @@
      "viaje": "",
      "linea": "CMA, MSC, ONE",
      "servicio": "MCX"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "MSC TIPHAINE II",
+     "eta": "2027-01-12T06:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "MSC",
+     "servicio": "BSS"
     },
     {
      "puerto": "Buenaventura - SPRBUN",
