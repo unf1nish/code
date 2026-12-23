@@ -1,0 +1,1286 @@
+[
+  {
+    "prefix": "001",
+    "aerolinea": "American Airlines",
+    "tracking_url": "https://www.aacargo.com/AACargo/tracking"
+  },
+  {
+    "prefix": "003",
+    "aerolinea": "CMA CGM Air Cargo",
+    "tracking_url": "https://pathfinder.digitalfactory.aero/#/"
+  },
+  {
+    "prefix": "006",
+    "aerolinea": "Delta Air Lines",
+    "tracking_url": "https://www.deltacargo.com/Cargo/",
+    "tracking_alternativo": [
+      "https://www.skyteam.com/en/cargo/track-shipment/"
+    ]
+  },
+  {
+    "prefix": "014",
+    "aerolinea": "Air Canada",
+    "tracking_url": "https://www.aircanada.com/cargo/tracking"
+  },
+  {
+    "prefix": "016",
+    "aerolinea": "United Airlines Cargo",
+    "tracking_url": "https://unitedcargo.com/OurNetwork/TrackingCargo1512/Tracking.jsp"
+  },
+  {
+    "prefix": "018",
+    "aerolinea": "Juneyao Air",
+    "tracking_url": "http://cargo.juneyaoair.com/Index_en.aspx"
+  },
+  {
+    "prefix": "020",
+    "aerolinea": "Lufthansa Cargo AG",
+    "tracking_url": "http://lufthansa-cargo.com/eservices/etracking"
+  },
+  {
+    "prefix": "023",
+    "aerolinea": "Fedex",
+    "tracking_url": "https://www.fedex.com/apps/fedextrack/"
+  },
+  {
+    "prefix": "027",
+    "aerolinea": "Alaska Airlines",
+    "tracking_url": "https://alaska-icargo.ibsplc.aero/icargoportal/portal/trackshipments?&trkTxnValue=027-"
+  },
+  {
+    "prefix": "040",
+    "aerolinea": "Camair-Co",
+    "tracking_url": null
+  },
+  {
+    "prefix": "043",
+    "aerolinea": "Dragonair",
+    "tracking_url": "https://www.cathaypacificcargo.com/en-us/manageyourshipment/trackyourshipment.aspx"
+  },
+  {
+    "prefix": "044",
+    "aerolinea": "Aerolineas Argentinas",
+    "tracking_url": "http://cargo.aerolineas.com.ar/en-us"
+  },
+  {
+    "prefix": "045",
+    "aerolinea": "LAN Airlines (LATAM)",
+    "tracking_url": "http://www.lancargo.com/"
+  },
+  {
+    "prefix": "047",
+    "aerolinea": "TAP Air Portugal",
+    "tracking_url": "https://www.tapcargo.com/en"
+  },
+  {
+    "prefix": "048",
+    "aerolinea": "Cyprus Airways",
+    "tracking_url": null
+  },
+  {
+    "prefix": "050",
+    "aerolinea": "Olympic Airways",
+    "tracking_url": "https://www.olympicair.com/en/Info/Cargo"
+  },
+  {
+    "prefix": "053",
+    "aerolinea": "Aer Lingus Cargo",
+    "tracking_url": "https://www.iagcargo.com/en/home"
+  },
+  {
+    "prefix": "055",
+    "aerolinea": "ITA Airways Cargo (Alitalia)",
+    "tracking_url": "https://booking.ita-airways-cargo.com/#/trackAndTrace"
+  },
+  {
+    "prefix": "057",
+    "aerolinea": "Air France",
+    "tracking_url": "https://www.afklcargo.com/mycargo/shipment/singlesearch",
+    "tracking_alternativo": [
+      "https://www.skyteam.com/en/cargo/track-shipment/"
+    ]
+  },
+  {
+    "prefix": "061",
+    "aerolinea": "Air Seychelles",
+    "tracking_url": "https://www.airseychelles.com/en/air-seychelles-find-flights/cargo-tracking"
+  },
+  {
+    "prefix": "064",
+    "aerolinea": "Czech Airlines",
+    "tracking_url": "https://www.skyteam.com/en/cargo/track-shipment/",
+    "tracking_alternativo": [
+      "https://www.freight.aero/tracking.asp"
+    ]
+  },
+  {
+    "prefix": "065",
+    "aerolinea": "Saudi Arabian Airlines",
+    "tracking_url": "https://www.saudiacargo.com/Home.aspx",
+    "tracking_alternativo": [
+      "https://www.freight.aero/tracking.asp"
+    ]
+  },
+  {
+    "prefix": "070",
+    "aerolinea": "Syrian Arab Airlines",
+    "tracking_url": null
+  },
+  {
+    "prefix": "071",
+    "aerolinea": "Ethiopian Airlines",
+    "tracking_url": "https://cargo.ethiopianairlines.com/"
+  },
+  {
+    "prefix": "072",
+    "aerolinea": "Gulf Air",
+    "tracking_url": "https://www.gulfair.com/cargo"
+  },
+  {
+    "prefix": "074",
+    "aerolinea": "KLM Cargo",
+    "tracking_url": "https://www.afklcargo.com/mycargo/shipment/singlesearch",
+    "tracking_alternativo": [
+      "https://www.skyteam.com/en/cargo/track-shipment/"
+    ]
+  },
+  {
+    "prefix": "075",
+    "aerolinea": "Iberia",
+    "tracking_url": "https://www.iagcargo.com/"
+  },
+  {
+    "prefix": "076",
+    "aerolinea": "Middle East Airlines",
+    "tracking_url": "https://www.mea.com.lb/english/Plan-and-Book/Cargo"
+  },
+  {
+    "prefix": "077",
+    "aerolinea": "Egyptair",
+    "tracking_url": "http://egyptair-cargo.com/home.htm",
+    "tracking_alternativo": [
+      "https://www.freight.aero/tracking.asp"
+    ]
+  },
+  {
+    "prefix": "079",
+    "aerolinea": "Philippine Airlines",
+    "tracking_url": "https://cargo.pal.com.ph/Account/PRLogin.cshtml#tracking"
+  },
+  {
+    "prefix": "080",
+    "aerolinea": "LOT Polish Airlines",
+    "tracking_url": "https://cargo-tracking.lot.com/"
+  },
+  {
+    "prefix": "081",
+    "aerolinea": "Qantas Airways",
+    "tracking_url": "https://freight.qantas.com/online-tracking.html"
+  },
+  {
+    "prefix": "082",
+    "aerolinea": "Brussels Airlines",
+    "tracking_url": "https://www.freight.aero/tracking.asp"
+  },
+  {
+    "prefix": "083",
+    "aerolinea": "South African Airways",
+    "tracking_url": "https://www.flysaa.com/about-us/leading-carrier/saa-cargo/track-a-shipment"
+  },
+  {
+    "prefix": "086",
+    "aerolinea": "Air New Zealand",
+    "tracking_url": "https://www.airnewzealandcargo.com/"
+  },
+  {
+    "prefix": "091",
+    "aerolinea": "AirAsia India",
+    "tracking_url": "https://airasiaindia.cargoflash.com/Tracking/AWB"
+  },
+  {
+    "prefix": "096",
+    "aerolinea": "Iran Air",
+    "tracking_url": "https://www.freight.aero/tracking.asp"
+  },
+  {
+    "prefix": "098",
+    "aerolinea": "Air India",
+    "tracking_url": "https://www.airindia.com/in/en/book/cargo/cargo-tracking.html"
+  },
+  {
+    "prefix": "105",
+    "aerolinea": "Finnair",
+    "tracking_url": "https://cargo.finnair.com/api/offerandorder/#/home/find-offer"
+  },
+  {
+    "prefix": "106",
+    "aerolinea": "Caribbean Airlines",
+    "tracking_url": "https://cargo.caribbean-airlines.com/#/track"
+  },
+  {
+    "prefix": "108",
+    "aerolinea": "Icelandair",
+    "tracking_url": "http://www.icelandaircargo.com/tools/track-and-trace/"
+  },
+  {
+    "prefix": "111",
+    "aerolinea": "Bahamasair",
+    "tracking_url": null
+  },
+  {
+    "prefix": "112",
+    "aerolinea": "China Cargo Airlines",
+    "tracking_url": "http://cargo2.ceair.com/mu/",
+    "tracking_alternativo": [
+      "http://www.eal-ceair.com/service/track.html"
+    ]
+  },
+  {
+    "prefix": "114",
+    "aerolinea": "EL AL",
+    "tracking_url": "https://www.elal.com/en/Cargo/Pages/Online-Tracking.aspx"
+  },
+  {
+    "prefix": "115",
+    "aerolinea": "Air Serbia (JAT)",
+    "tracking_url": "https://www.freight.aero/tracking.asp"
+  },
+  {
+    "prefix": "117",
+    "aerolinea": "SAS-Scandinavian Airlines System",
+    "tracking_url": "https://www.sascargo.com/en/Booking/Track-Shipment"
+  },
+  {
+    "prefix": "118",
+    "aerolinea": "TAAG-Angola Airlines",
+    "tracking_url": "https://www.freight.aero/tracking.asp"
+  },
+  {
+    "prefix": "124",
+    "aerolinea": "Air Algerie",
+    "tracking_url": "https://www.freight.aero/tracking.asp"
+  },
+  {
+    "prefix": "125",
+    "aerolinea": "Aer Lingus Cargo",
+    "tracking_url": "https://www.iagcargo.com/en/home"
+  },
+  {
+    "prefix": "125",
+    "aerolinea": "British Airways",
+    "tracking_url": "https://www.iagcargo.com/en/home"
+  },
+  {
+    "prefix": "126",
+    "aerolinea": "Garuda Indonesia",
+    "tracking_url": "http://cargo.garuda-indonesia.com/"
+  },
+  {
+    "prefix": "127",
+    "aerolinea": "Gol Airlines (VRG Linhas Aéreas)",
+    "tracking_url": "https://servicos.gollog.com.br/app/site/tracking"
+  },
+  {
+    "prefix": "128",
+    "aerolinea": "Hong Kong Express",
+    "tracking_url": null
+  },
+  {
+    "prefix": "129",
+    "aerolinea": "Martinair Cargo",
+    "tracking_url": "https://www.afklcargo.com/mycargo/shipment/singlesearch"
+  },
+  {
+    "prefix": "130",
+    "aerolinea": "Fly One",
+    "tracking_url": "https://pathfinder.digitalfactory.aero/"
+  },
+  {
+    "prefix": "131",
+    "aerolinea": "Japan Airlines",
+    "tracking_url": "http://www.jal.co.jp/en/jalcargo/inter/awb/"
+  },
+  {
+    "prefix": "133",
+    "aerolinea": "LACSA Airlines of Costa Rica",
+    "tracking_url": "http://www.aviancacargo.com/"
+  },
+  {
+    "prefix": "134",
+    "aerolinea": "Avianca Cargo",
+    "tracking_url": "https://www.aviancacargo.com/",
+    "tracking_alternativo": [
+      "https://www.aviancacargomexico.com/icargoauportal/portal/renderTracking"
+    ]
+  },
+  {
+    "prefix": "136",
+    "aerolinea": "Cubana de Aviacion",
+    "tracking_url": null
+  },
+  {
+    "prefix": "139",
+    "aerolinea": "Aeromexico Cargo",
+    "tracking_url": "https://www.skyteam.com/en/cargo/track-shipment/",
+    "tracking_alternativo": [
+      "https://amcargo.aeromexico.com/track"
+    ]
+  },
+  {
+    "prefix": "140",
+    "aerolinea": "LIAT Airlines",
+    "tracking_url": "http://www.liat.com/navSource.html?page_id=159"
+  },
+  {
+    "prefix": "141",
+    "aerolinea": "flydubai cargo",
+    "tracking_url": "https://prdonofz.accelya.io/app/offerandorder/#/home/find-offer"
+  },
+  {
+    "prefix": "142",
+    "aerolinea": "Air Belgium",
+    "tracking_url": "https://pathfinder.digitalfactory.aero/"
+  },
+  {
+    "prefix": "145",
+    "aerolinea": "LAN Chile Cargo",
+    "tracking_url": "http://www.lancargo.com/"
+  },
+  {
+    "prefix": "147",
+    "aerolinea": "Royal Air Maroc",
+    "tracking_url": "https://cargo.royalairmaroc.com/web/guest/shipment-tracking"
+  },
+  {
+    "prefix": "155",
+    "aerolinea": "DHL Aviation",
+    "tracking_url": "https://aviationcargo.dhl.com/"
+  },
+  {
+    "prefix": "157",
+    "aerolinea": "Qatar Airways",
+    "tracking_url": "https://www.qrcargo.com/s/track-your-shipment"
+  },
+  {
+    "prefix": "160",
+    "aerolinea": "Cathay Pacific Airways",
+    "tracking_url": "http://www.cathaypacificcargo.com/usrapps/eServices/track/track.aspx"
+  },
+  {
+    "prefix": "172",
+    "aerolinea": "Cargolux Airlines",
+    "tracking_url": "https://www.cargolux.com/track-and-Trace"
+  },
+  {
+    "prefix": "176",
+    "aerolinea": "Emirates",
+    "tracking_url": "http://www.skycargo.com/"
+  },
+  {
+    "prefix": "180",
+    "aerolinea": "Korean Air",
+    "tracking_url": "http://cargo.koreanair.com/",
+    "tracking_alternativo": [
+      "https://www.skyteam.com/en/cargo/track-shipment/"
+    ]
+  },
+  {
+    "prefix": "186",
+    "aerolinea": "Air Namibia",
+    "tracking_url": "https://www.strike.aero/"
+  },
+  {
+    "prefix": "189",
+    "aerolinea": "Starlux Cargo",
+    "tracking_url": "https://www.starluxcargo.com/"
+  },
+  {
+    "prefix": "199",
+    "aerolinea": "Tunisair",
+    "tracking_url": "http://prdcgotu.mercator.com/skychain/app?service=page/nwp:Trackshipmt"
+  },
+  {
+    "prefix": "202",
+    "aerolinea": "TACA",
+    "tracking_url": "http://www.aviancacargo.com/"
+  },
+  {
+    "prefix": "203",
+    "aerolinea": "Cebu Air",
+    "tracking_url": "https://cebu.smartkargo.com/"
+  },
+  {
+    "prefix": "205",
+    "aerolinea": "ANA All Nippon Cargo",
+    "tracking_url": "https://www.anacargo.jp/en/int/"
+  },
+  {
+    "prefix": "214",
+    "aerolinea": "Pakistan Int´l Airlines",
+    "tracking_url": "https://www.freight.aero/tracking.asp"
+  },
+  {
+    "prefix": "217",
+    "aerolinea": "Thai Airways",
+    "tracking_url": "https://chorus.thaicargo.com/skychain/app?service=page/nwp:Trackshipmt"
+  },
+  {
+    "prefix": "228",
+    "aerolinea": "TATA SIA Airlines/Vistara Cargo",
+    "tracking_url": "https://www.airvistara.com/trip/cargo-services"
+  },
+  {
+    "prefix": "229",
+    "aerolinea": "Kuwait Airways",
+    "tracking_url": "https://www.kuwaitairways.com/en/cargo/tracking"
+  },
+  {
+    "prefix": "230",
+    "aerolinea": "Copa Airlines Cargo",
+    "tracking_url": "http://www.copacargo.com/"
+  },
+  {
+    "prefix": "232",
+    "aerolinea": "Malaysian Airline System",
+    "tracking_url": "http://www.maskargo.com/"
+  },
+  {
+    "prefix": "233",
+    "aerolinea": "MSC Air Cargo",
+    "tracking_url": "https://www.mscaircargo.com/en/tracking"
+  },
+  {
+    "prefix": "235",
+    "aerolinea": "Turkish Airlines",
+    "tracking_url": "https://www.turkishcargo.com/en/online-services/shipment-tracking"
+  },
+  {
+    "prefix": "239",
+    "aerolinea": "Air Mauritius",
+    "tracking_url": "https://www.airmauritius.com/cargo/track-shipment",
+    "tracking_alternativo": [
+      "https://www.freight.aero/tracking.asp"
+    ]
+  },
+  {
+    "prefix": "242",
+    "aerolinea": "Stabo Air",
+    "tracking_url": "https://www.freight.aero/tracking.asp"
+  },
+  {
+    "prefix": "244",
+    "aerolinea": "Air Tahiti Nui",
+    "tracking_url": "https://www.airtahitinui.com/nz-en/online-cargo-tracking"
+  },
+  {
+    "prefix": "250",
+    "aerolinea": "Uzbekistan Airways",
+    "tracking_url": "https://ebooking.champ.aero/trace/HY/trace.asp"
+  },
+  {
+    "prefix": "254",
+    "aerolinea": "Jet Club",
+    "tracking_url": "http://www.strike.aero/"
+  },
+  {
+    "prefix": "258",
+    "aerolinea": "Air Madagascar",
+    "tracking_url": "https://md.margo.aero/MargoAWB/awb/tracking/mainPage"
+  },
+  {
+    "prefix": "260",
+    "aerolinea": "Fiji Airways",
+    "tracking_url": "https://track.champ.aero/fj"
+  },
+  {
+    "prefix": "262",
+    "aerolinea": "Ural Airlines Cargo",
+    "tracking_url": "https://cargo.uralairlines.ru/en/services/tracking/"
+  },
+  {
+    "prefix": "272",
+    "aerolinea": "Kalitta Air",
+    "tracking_url": "http://www.kalittaair.com/tracking"
+  },
+  {
+    "prefix": "281",
+    "aerolinea": "Tarom",
+    "tracking_url": "https://www.freight.aero/tracking.asp"
+  },
+  {
+    "prefix": "284",
+    "aerolinea": "Wizz Air",
+    "tracking_url": "http://www.utl-log.com/waybill"
+  },
+  {
+    "prefix": "288",
+    "aerolinea": "Air Hong Kong",
+    "tracking_url": "http://www.hactl.com/en-US/Home.aspx"
+  },
+  {
+    "prefix": "297",
+    "aerolinea": "China Airlines",
+    "tracking_url": "https://icargowebportal.china-airlines.com/icargoneoportal/app/main/#/app"
+  },
+  {
+    "prefix": "301",
+    "aerolinea": "Global Aviation and Services",
+    "tracking_url": "https://globalairt.com/cargo/"
+  },
+  {
+    "prefix": "302",
+    "aerolinea": "Sky West Airlines",
+    "tracking_url": "https://www.deltacargo.com/Cargo/"
+  },
+  {
+    "prefix": "312",
+    "aerolinea": "IndiGo CarGo",
+    "tracking_url": "https://6ecargo.goindigo.in/FrmAWBTracking.aspx"
+  },
+  {
+    "prefix": "321",
+    "aerolinea": "Starlight Airlines",
+    "tracking_url": "http://www.starlightairline.com/track_shipment.aspx"
+  },
+  {
+    "prefix": "328",
+    "aerolinea": "Norwegian Air Shuttle",
+    "tracking_url": "https://www.norwegiancargo.com/"
+  },
+  {
+    "prefix": "331",
+    "aerolinea": "SATA International",
+    "tracking_url": "http://www.sata.pt/en/other-services/cargo-tracking"
+  },
+  {
+    "prefix": "345",
+    "aerolinea": "Northern Air Cargo / Stratair",
+    "tracking_url": "https://www.stratair.net/shipment-tracking/",
+    "tracking_alternativo": [
+      "https://www.nac.aero/shipment-tracking/"
+    ]
+  },
+  {
+    "prefix": "350",
+    "aerolinea": "Air Premia",
+    "tracking_url": "https://pathfinder.digitalfactory.aero/#/"
+  },
+  {
+    "prefix": "354",
+    "aerolinea": "Cobaltair",
+    "tracking_url": "http://www.aiacargo.com/"
+  },
+  {
+    "prefix": "355",
+    "aerolinea": "Estafeta Carga Aerea",
+    "tracking_url": "http://www.estafeta.com/services/cargo/air-cargo/tracking.aspx"
+  },
+  {
+    "prefix": "356",
+    "aerolinea": "Cargolux Italia",
+    "tracking_url": "https://www.cargolux.com/track-and-Trace"
+  },
+  {
+    "prefix": "358",
+    "aerolinea": "Skygreece Airlines",
+    "tracking_url": null
+  },
+  {
+    "prefix": "369",
+    "aerolinea": "Atlas Air",
+    "tracking_url": "https://www.atlasair.com/"
+  },
+  {
+    "prefix": "375",
+    "aerolinea": "Jetstar Asia Airways",
+    "tracking_url": "http://jetstar.cargovision.ca/"
+  },
+  {
+    "prefix": "377",
+    "aerolinea": "WOW Air",
+    "tracking_url": "http://tracecargo.info/track.php"
+  },
+  {
+    "prefix": "378",
+    "aerolinea": "Cayman Airways",
+    "tracking_url": "http://www.newcaymancargo.com/"
+  },
+  {
+    "prefix": "390",
+    "aerolinea": "Aegean Airlines",
+    "tracking_url": "http://en.aegeanair.com/travel-information/cargo-services/"
+  },
+  {
+    "prefix": "403",
+    "aerolinea": "Polar Air Cargo",
+    "tracking_url": "http://www.polaraircargo.com/"
+  },
+  {
+    "prefix": "406",
+    "aerolinea": "UPS Air Cargo",
+    "tracking_url": "https://www.ups.com/aircargo/using/services/actracking/actracking.html"
+  },
+  {
+    "prefix": "416",
+    "aerolinea": "National Air Cargo",
+    "tracking_url": "https://www.nationalaircargo.com/track/"
+  },
+  {
+    "prefix": "417",
+    "aerolinea": "Bringer Air Cargo",
+    "tracking_url": "http://www.bringeraircargo.com/tracking/"
+  },
+  {
+    "prefix": "421",
+    "aerolinea": "Siberia Airlines",
+    "tracking_url": null
+  },
+  {
+    "prefix": "423",
+    "aerolinea": "DHL Aviation/DHL Airways",
+    "tracking_url": "https://aviationcargo.dhl.com/"
+  },
+  {
+    "prefix": "439",
+    "aerolinea": "Aigle Azur",
+    "tracking_url": "http://www.network-airline.com/"
+  },
+  {
+    "prefix": "456",
+    "aerolinea": "TransCaribbean Cargo",
+    "tracking_url": "https://www.tccargo.us/en/tracking-2/"
+  },
+  {
+    "prefix": "459",
+    "aerolinea": "RwandAir",
+    "tracking_url": "https://www.rwandair.com/business-solutions/cargo-tracking/"
+  },
+  {
+    "prefix": "462",
+    "aerolinea": "LAN Ecuador",
+    "tracking_url": "http://www.lancargo.com/"
+  },
+  {
+    "prefix": "463",
+    "aerolinea": "Silk Way Airlines",
+    "tracking_url": "https://www.freight.aero/tracking.asp"
+  },
+  {
+    "prefix": "465",
+    "aerolinea": "Air Astana",
+    "tracking_url": "https://www.freight.aero/tracking.asp"
+  },
+  {
+    "prefix": "473",
+    "aerolinea": "XL Airways France",
+    "tracking_url": "https://www.wfs.aero/tracking-page/"
+  },
+  {
+    "prefix": "479",
+    "aerolinea": "Shenzhen Airlines",
+    "tracking_url": "https://cargo.shenzhenair.com/"
+  },
+  {
+    "prefix": "485",
+    "aerolinea": "Astral Aviation",
+    "tracking_url": "https://network-airline.com/"
+  },
+  {
+    "prefix": "489",
+    "aerolinea": "Cargojet Airways",
+    "tracking_url": "https://apps.cargojet.com/ords/f?p=102:857"
+  },
+  {
+    "prefix": "490",
+    "aerolinea": "Air Senegal",
+    "tracking_url": "https://airsenegal.smartkargo.com/Login.aspx"
+  },
+  {
+    "prefix": "501",
+    "aerolinea": "Silk Way West Airlines",
+    "tracking_url": "http://www.silkwaywest.com/"
+  },
+  {
+    "prefix": "503",
+    "aerolinea": "Corendon Airlines",
+    "tracking_url": "https://pathfinder.digitalfactory.aero/"
+  },
+  {
+    "prefix": "506",
+    "aerolinea": "Norse Atlantic Airways",
+    "tracking_url": "https://norsetracking.awery.com/"
+  },
+  {
+    "prefix": "508",
+    "aerolinea": "Jet Airways Inc. (US)",
+    "tracking_url": "http://www.jet-airways.com/"
+  },
+  {
+    "prefix": "510",
+    "aerolinea": "Airclass Lineas Aereas",
+    "tracking_url": "https://www.freight.aero/tracking.asp"
+  },
+  {
+    "prefix": "512",
+    "aerolinea": "Royal Jordanian",
+    "tracking_url": "http://rj-cargo.com/track-and-trace"
+  },
+  {
+    "prefix": "514",
+    "aerolinea": "Air Arabia",
+    "tracking_url": "https://airarabia-g9.ibsplc.aero/icargoneoportal/app/main/#/app",
+    "tracking_alternativo": [
+      "https://cargo.airarabia.com/"
+    ]
+  },
+  {
+    "prefix": "519",
+    "aerolinea": "Niger Air Cargo",
+    "tracking_url": null
+  },
+  {
+    "prefix": "525",
+    "aerolinea": "Uni Airways",
+    "tracking_url": "http://www.brcargo.com/ec_web/Default.aspx"
+  },
+  {
+    "prefix": "526",
+    "aerolinea": "Southwest Airlines",
+    "tracking_url": "https://www.swacargo.com/swacargo_com_ui/manage/tracking"
+  },
+  {
+    "prefix": "530",
+    "aerolinea": "Trans American Airways/TACA Peru",
+    "tracking_url": "http://www.aviancacargo.com/"
+  },
+  {
+    "prefix": "535",
+    "aerolinea": "Jubba Airways",
+    "tracking_url": null
+  },
+  {
+    "prefix": "536",
+    "aerolinea": "Norse Atlantic UK",
+    "tracking_url": "https://norsetracking.awery.com/"
+  },
+  {
+    "prefix": "537",
+    "aerolinea": "Mahan Airlines",
+    "tracking_url": "http://mahan-cargo.com/en/#Page6"
+  },
+  {
+    "prefix": "542",
+    "aerolinea": "Turkmenistan Airlines",
+    "tracking_url": "https://tua-cargo.crane.aero/cargo-tracking"
+  },
+  {
+    "prefix": "543",
+    "aerolinea": "Aerolinea Del Caribe / Aercaribe",
+    "tracking_url": "https://pathfinder.digitalfactory.aero/#/"
+  },
+  {
+    "prefix": "549",
+    "aerolinea": "ABSA Cargo Airline / LATAM Cargo Brasil",
+    "tracking_url": "http://www.latamcargo.com/"
+  },
+  {
+    "prefix": "555",
+    "aerolinea": "Aeroflot",
+    "tracking_url": "https://www.skyteam.com/en/cargo/track-shipment/",
+    "tracking_alternativo": [
+      "https://www.freight.aero/tracking.asp"
+    ]
+  },
+  {
+    "prefix": "566",
+    "aerolinea": "Ukraine Int´l Airlines",
+    "tracking_url": "https://www.freight.aero/tracking.asp"
+  },
+  {
+    "prefix": "572",
+    "aerolinea": "Air Moldova",
+    "tracking_url": "http://www.airmoldova.md/cargo-check-en/"
+  },
+  {
+    "prefix": "574",
+    "aerolinea": "Allied Air",
+    "tracking_url": "https://nastracking.awery.com/"
+  },
+  {
+    "prefix": "575",
+    "aerolinea": "Coyne Airways",
+    "tracking_url": "http://www.coyneair.com/"
+  },
+  {
+    "prefix": "576",
+    "aerolinea": "Skylease Cargo",
+    "tracking_url": "http://www.skyleasecargo.com/"
+  },
+  {
+    "prefix": "577",
+    "aerolinea": "Azul Cargo",
+    "tracking_url": "https://azulcargoexpress.smartkargo.com/",
+    "tracking_alternativo": [
+      "https://www.azulcargoexpress.com.br/Rastreio/Rastreio"
+    ]
+  },
+  {
+    "prefix": "580",
+    "aerolinea": "AirBridge Cargo",
+    "tracking_url": "https://www.airbridgecargo.com/en"
+  },
+  {
+    "prefix": "585",
+    "aerolinea": "My Indo Airlines",
+    "tracking_url": "https://www.myindoairlines.com/"
+  },
+  {
+    "prefix": "589",
+    "aerolinea": "Jet Airways",
+    "tracking_url": "http://cargo.jetairways.com/cargoview/"
+  },
+  {
+    "prefix": "596",
+    "aerolinea": "Nok Air",
+    "tracking_url": "https://pathfinder.digitalfactory.aero/"
+  },
+  {
+    "prefix": "603",
+    "aerolinea": "SriLankan Cargo",
+    "tracking_url": "https://srilankancargo.ibsplc.aero/icargoneoportal/app/main/#/app"
+  },
+  {
+    "prefix": "607",
+    "aerolinea": "ETIHAD Airways",
+    "tracking_url": "http://www.etihadcargo.com/"
+  },
+  {
+    "prefix": "612",
+    "aerolinea": "TUI Airlines",
+    "tracking_url": "https://pathfinder.digitalfactory.aero/"
+  },
+  {
+    "prefix": "615",
+    "aerolinea": "DHL Aviation / European Air Transport",
+    "tracking_url": "https://aviationcargo.dhl.com/"
+  },
+  {
+    "prefix": "618",
+    "aerolinea": "Singapore Airlines",
+    "tracking_url": "https://www.siacargo.com/e-services/quicksearch_public/"
+  },
+  {
+    "prefix": "622",
+    "aerolinea": "Calm Air",
+    "tracking_url": "https://cargo.calmair.com/WebContent/EN/CargoTracking"
+  },
+  {
+    "prefix": "623",
+    "aerolinea": "Bulgaria Air",
+    "tracking_url": "https://dcbi.aero/service/track-trace/"
+  },
+  {
+    "prefix": "624",
+    "aerolinea": "Pegasus Cargo",
+    "tracking_url": "http://www.pegasuscargo.com/en/default.aspx"
+  },
+  {
+    "prefix": "628",
+    "aerolinea": "Belavia Belarusian Airlines",
+    "tracking_url": "https://en.belavia.by/carriage_of_cargo/tracking/"
+  },
+  {
+    "prefix": "629",
+    "aerolinea": "Silk Air",
+    "tracking_url": "http://www.siacargo.com/"
+  },
+  {
+    "prefix": "630",
+    "aerolinea": "Sunclass Airlines",
+    "tracking_url": "https://pathfinder.digitalfactory.aero/"
+  },
+  {
+    "prefix": "631",
+    "aerolinea": "Air Greenland",
+    "tracking_url": "https://www.airgreenland.com/cargo/tracking-awb/"
+  },
+  {
+    "prefix": "635",
+    "aerolinea": "Yemenia Yemen Airways",
+    "tracking_url": "https://yemenia.com/cargo"
+  },
+  {
+    "prefix": "636",
+    "aerolinea": "Air Botswana",
+    "tracking_url": "https://www.freight.aero/tracking.asp"
+  },
+  {
+    "prefix": "643",
+    "aerolinea": "Air Malta",
+    "tracking_url": "https://www.freight.aero/tracking.asp"
+  },
+  {
+    "prefix": "649",
+    "aerolinea": "Air Transat",
+    "tracking_url": "https://pathfinder.digitalfactory.aero/",
+    "tracking_alternativo": [
+      "https://www.expaircargo.com/Tracking.aspx?awb="
+    ]
+  },
+  {
+    "prefix": "656",
+    "aerolinea": "Air Niugini",
+    "tracking_url": "http://prdcgopx.mercator.com/skychain/app?service=page/nwp:Trackshipmt"
+  },
+  {
+    "prefix": "657",
+    "aerolinea": "Air Baltic",
+    "tracking_url": "https://www.airbaltic.com/en/cargo/online-services"
+  },
+  {
+    "prefix": "658",
+    "aerolinea": "Airmax Cargo",
+    "tracking_url": "http://www.airmaxcargo.com.pe/AirsisWeb/tracking.xhtml"
+  },
+  {
+    "prefix": "672",
+    "aerolinea": "Royal Brunei Airlines",
+    "tracking_url": "https://www.flyroyalbrunei.com/rba/cargospot/"
+  },
+  {
+    "prefix": "675",
+    "aerolinea": "Air Macau",
+    "tracking_url": "https://www.infoccsp.com/iportal/DefaultEN.aspx"
+  },
+  {
+    "prefix": "687",
+    "aerolinea": "Aloha Air Cargo",
+    "tracking_url": "http://www.alohaaircargo.com/shipment-tracking/"
+  },
+  {
+    "prefix": "695",
+    "aerolinea": "Eva Airways",
+    "tracking_url": "https://www.brcargo.com/NEC_WEB/Tracking/QuickTracking/Index"
+  },
+  {
+    "prefix": "700",
+    "aerolinea": "Challenge Airlines IL",
+    "tracking_url": "https://www.challenge-group.com/tracking/"
+  },
+  {
+    "prefix": "703",
+    "aerolinea": "Neos SPA",
+    "tracking_url": "https://world-cs.de/"
+  },
+  {
+    "prefix": "706",
+    "aerolinea": "Kenya Airways",
+    "tracking_url": "http://www.kqcargo.com/"
+  },
+  {
+    "prefix": "711",
+    "aerolinea": "ACTC",
+    "tracking_url": "https://www.utopiax.org/"
+  },
+  {
+    "prefix": "716",
+    "aerolinea": "MNG Airlines",
+    "tracking_url": "https://www.mngairlines.com/"
+  },
+  {
+    "prefix": "724",
+    "aerolinea": "Swiss",
+    "tracking_url": "https://tools.swissworldcargo.com/en/track_n_trace"
+  },
+  {
+    "prefix": "729",
+    "aerolinea": "Tampa Airlines",
+    "tracking_url": "https://www.aviancacargo.com/"
+  },
+  {
+    "prefix": "731",
+    "aerolinea": "XiamenAir",
+    "tracking_url": "https://cargo.xiamenair.com/Cargo/English/Search.html?status=1"
+  },
+  {
+    "prefix": "737",
+    "aerolinea": "SATA Air Acores",
+    "tracking_url": "http://www.sata.pt/en/other-services/cargo-tracking"
+  },
+  {
+    "prefix": "738",
+    "aerolinea": "Vietnam Airlines",
+    "tracking_url": "https://track.champ.aero/vn"
+  },
+  {
+    "prefix": "744",
+    "aerolinea": "Challenge Airlines BE",
+    "tracking_url": "https://www.challenge-group.com/tracking/"
+  },
+  {
+    "prefix": "752",
+    "aerolinea": "Challenge Airlines MT",
+    "tracking_url": "https://www.challenge-group.com/tracking/"
+  },
+  {
+    "prefix": "754",
+    "aerolinea": "Jetairfly",
+    "tracking_url": "http://web.ana-aviation.com/"
+  },
+  {
+    "prefix": "756",
+    "aerolinea": "ASL Airlines Belgium",
+    "tracking_url": "https://www.aslairlines.be/"
+  },
+  {
+    "prefix": "762",
+    "aerolinea": "Norwegian Air UK",
+    "tracking_url": "https://www.norwegiancargo.com/"
+  },
+  {
+    "prefix": "771",
+    "aerolinea": "Azerbaijan Airlines",
+    "tracking_url": "https://www.azal.az/en/information/cargo/"
+  },
+  {
+    "prefix": "774",
+    "aerolinea": "Shanghai Airlines",
+    "tracking_url": "http://cargo2.ceair.com/mu/"
+  },
+  {
+    "prefix": "775",
+    "aerolinea": "SpiceJet",
+    "tracking_url": "https://www.spicexpress.com/"
+  },
+  {
+    "prefix": "781",
+    "aerolinea": "China Eastern Airlines",
+    "tracking_url": "http://cargo2.ceair.com/mu/"
+  },
+  {
+    "prefix": "783",
+    "aerolinea": "Iberojet / Evelop Airlines",
+    "tracking_url": "https://pathfinder.digitalfactory.aero/"
+  },
+  {
+    "prefix": "784",
+    "aerolinea": "China Southern Airlines",
+    "tracking_url": "https://tang.csair.com/EN/WebFace/Tang.WebFace.Cargo/AgentAwbBrower.aspx?lan=en-us",
+    "tracking_alternativo": [
+      "https://www.skyteam.com/en/cargo/track-shipment/"
+    ]
+  },
+  {
+    "prefix": "803",
+    "aerolinea": "Mandarin Airlines",
+    "tracking_url": "http://www.mandarin-airlines.com/cargo_new/index.htm"
+  },
+  {
+    "prefix": "805",
+    "aerolinea": "Mercury Americas",
+    "tracking_url": "https://www.mercuryamericas.com/tracking.html"
+  },
+  {
+    "prefix": "806",
+    "aerolinea": "Jeju Air",
+    "tracking_url": "https://cargo.jejuair.net/cargo/main.do"
+  },
+  {
+    "prefix": "807",
+    "aerolinea": "AirAsia Berhad",
+    "tracking_url": "https://airasia.smartkargo.com/FrmAWBTracking.aspx"
+  },
+  {
+    "prefix": "810",
+    "aerolinea": "Amerijet International",
+    "tracking_url": "https://www.amerijet.com/",
+    "tracking_alternativo": [
+      "https://amerijet.smartkargo.com/"
+    ]
+  },
+  {
+    "prefix": "817",
+    "aerolinea": "SAC South American Airways",
+    "tracking_url": "http://www.southamericanairways.com/tracking_summary.asp"
+  },
+  {
+    "prefix": "826",
+    "aerolinea": "TianJin Airlines",
+    "tracking_url": "https://www.hnacargo.com/Portal2/AwbSearch.aspx"
+  },
+  {
+    "prefix": "827",
+    "aerolinea": "RUS (Reliable Unique Services) Aviation",
+    "tracking_url": "http://www.rusaviation.com/#e&tracking&"
+  },
+  {
+    "prefix": "828",
+    "aerolinea": "Hong Kong Air Cargo",
+    "tracking_url": "https://www.hkaircargo.com/"
+  },
+  {
+    "prefix": "829",
+    "aerolinea": "Bangkok Airways",
+    "tracking_url": "https://pg-icargo.ibsplc.aero/icargoportal/portal/trackshipments?&trkTxnValue=829-"
+  },
+  {
+    "prefix": "831",
+    "aerolinea": "Croatia Airlines",
+    "tracking_url": "https://www.freight.aero/tracking.asp"
+  },
+  {
+    "prefix": "832",
+    "aerolinea": "ABX Air",
+    "tracking_url": "http://www.stratair.net/#!/tracking/"
+  },
+  {
+    "prefix": "838",
+    "aerolinea": "Westjet Cargo",
+    "tracking_url": "https://cargo.westjet.com/Tracking.aspx?Culture=EN"
+  },
+  {
+    "prefix": "843",
+    "aerolinea": "AirAsia",
+    "tracking_url": "https://airasia.smartkargo.com/FrmAWBTracking.aspx"
+  },
+  {
+    "prefix": "851",
+    "aerolinea": "Hong Kong Airlines",
+    "tracking_url": "https://www.hkaircargo.com/"
+  },
+  {
+    "prefix": "865",
+    "aerolinea": "MASAir",
+    "tracking_url": "https://masair.smartkargo.com/Login.aspx"
+  },
+  {
+    "prefix": "871",
+    "aerolinea": "Suparana / Jinpeng / Yangtze River Express Airlines",
+    "tracking_url": "https://www.hnacargo.com/Portal2/AwbSearch.aspx"
+  },
+  {
+    "prefix": "873",
+    "aerolinea": "AeroUnion",
+    "tracking_url": "https://www.aviancacargomexico.com/icargoauportal/portal/loginFlow"
+  },
+  {
+    "prefix": "876",
+    "aerolinea": "Sichuan Airlines",
+    "tracking_url": "https://cargonest.sal-sichuanair.com/login"
+  },
+  {
+    "prefix": "880",
+    "aerolinea": "Hainan Airlines",
+    "tracking_url": "https://www.hnacargo.com/Portal2/Index.aspx"
+  },
+  {
+    "prefix": "881",
+    "aerolinea": "Condor Flugdienst",
+    "tracking_url": "https://pathfinder.digitalfactory.aero/"
+  },
+  {
+    "prefix": "901",
+    "aerolinea": "TAB Transportes Aereos Bolivianos",
+    "tracking_url": "https://www.tabairlines.com/"
+  },
+  {
+    "prefix": "910",
+    "aerolinea": "Oman Air",
+    "tracking_url": "https://omanair.smartkargo.com/"
+  },
+  {
+    "prefix": "921",
+    "aerolinea": "SF Airlines",
+    "tracking_url": "https://www.sf-airlines.com/sfa/en/index.html"
+  },
+  {
+    "prefix": "923",
+    "aerolinea": "Corsair",
+    "tracking_url": "https://pathfinder.digitalfactory.aero/"
+  },
+  {
+    "prefix": "932",
+    "aerolinea": "Virgin Atlantic",
+    "tracking_url": "https://www.virginatlanticcargo.com/gb/en.html"
+  },
+  {
+    "prefix": "933",
+    "aerolinea": "Nippon Cargo Airlines",
+    "tracking_url": "https://www.nca.aero/e/index.html"
+  },
+  {
+    "prefix": "936",
+    "aerolinea": "DHL Aviation",
+    "tracking_url": "https://aviationcargo.dhl.com/"
+  },
+  {
+    "prefix": "946",
+    "aerolinea": "Vensecar Internacional",
+    "tracking_url": "https://aviationcargo.dhl.com/aviationcargo/"
+  },
+  {
+    "prefix": "957",
+    "aerolinea": "LATAM Airlines Brasil / TAM Linhas Aereas",
+    "tracking_url": "https://www.latamcargo.com/en/trackshipment"
+  },
+  {
+    "prefix": "958",
+    "aerolinea": "Insel Air Cargo",
+    "tracking_url": "http://www.inselaircargo.com/Tracking.2561"
+  },
+  {
+    "prefix": "960",
+    "aerolinea": "Estonian Air",
+    "tracking_url": "http://www.sychene.com/Tracking.aspx"
+  },
+  {
+    "prefix": "961",
+    "aerolinea": "Lanmei Airlines",
+    "tracking_url": "https://corp.cambodia-airports.aero/en/cargo/phnom-penh-cargo-tracking"
+  },
+  {
+    "prefix": "976",
+    "aerolinea": "LATAM Cargo Colombia",
+    "tracking_url": "https://www.latamcargo.com/en/trackshipment"
+  },
+  {
+    "prefix": "978",
+    "aerolinea": "Vietjet",
+    "tracking_url": "https://cargo.vietjetair.com/"
+  },
+  {
+    "prefix": "985",
+    "aerolinea": "LATAM Cargo Colombia",
+    "tracking_url": "https://www.latamcargo.com/en/trackshipment"
+  },
+  {
+    "prefix": "988",
+    "aerolinea": "Asiana Airlines",
+    "tracking_url": "https://www.asianacargo.com/tracking/viewTraceAirWaybill.do"
+  },
+  {
+    "prefix": "992",
+    "aerolinea": "DHL Aero Expreso",
+    "tracking_url": "https://aviationcargo.dhl.com/"
+  },
+  {
+    "prefix": "994",
+    "aerolinea": "Air Incheon",
+    "tracking_url": "https://cargoportal.airincheon.co.kr/tracking/viewTraceAirWaybill.do"
+  },
+  {
+    "prefix": "996",
+    "aerolinea": "Air Europa Cargo",
+    "tracking_url": "https://www.uxtracking.com/tracking.asp"
+  },
+  {
+    "prefix": "997",
+    "aerolinea": "Biman Bangladesh",
+    "tracking_url": "https://www.freight.aero/tracking.asp"
+  },
+  {
+    "prefix": "999",
+    "aerolinea": "Air China",
+    "tracking_url": "https://www.airchinacargo.com/cargo_en/gzcx/hkyd/list/index_pc.html"
+  }
+]

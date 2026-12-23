@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tracking Aéreo | ϕ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="page">
+  <header class="hero-bar">
+    <div class="brand-group">
+      <img src="logo.svg" alt="Logotipo Aduanero" class="hero-logo">
+      <div class="brand-text">
+        <div class="eyebrow-row"><span class="stamp-dot"></span><span>Carga aérea · Prefijo IATA</span></div>
+        <h1 class="title">Tracking por <em>Aerolínea</em></h1>
+      </div>
+    </div>
+    <a class="nav-link" href="index.html">← Consulta de códigos</a>
+  </header>
+
+  <main class="block accent-amber">
+    <div class="panel">
+      <div class="controls">
+        <div class="field">
+          <svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          <input type="text" id="inputPrefijo" inputmode="numeric" autocomplete="off" autofocus placeholder="Prefijo o número de guía (ej. 729 o 729-12345675)" aria-label="Prefijo IATA">
+        </div>
+      </div>
+      <div class="meta-row"><span id="meta"></span></div>
+      <div class="results" id="results"><div class="empty-state">Cargando aerolíneas…</div></div>
+    </div>
+  </main>
+  <footer class="note">El enlace abre el sitio de la aerolínea; allí se ingresa el número de guía.</footer>
+</div>
+<script src="tracking.js"></script>
+</body>
+</html>
