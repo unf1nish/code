@@ -79,23 +79,33 @@ def puerto_antioquia():
     return res
 
 
+def filas_cartagena(html):
+    """El HTML de Cartagena no cierra filas ni celdas, así que se parte por etiquetas."""
+    m = re.search(r"<table[^>]*class=['\"]tbSumm['\"][^>]*>(.*?)(?:</table>|$)", html, re.I | re.S)
+    if not m:
+        raise ValueError("no se encontró la tabla de naves")
+    filas = []
+    for tr in re.split(r"<tr\b[^>]*>", m.group(1), flags=re.I)[1:]:
+        celdas = [limpio(BeautifulSoup(c, "lxml").get_text(" "))
+                  for c in re.split(r"<td\b[^>]*>", tr, flags=re.I)[1:]]
+        if len(celdas) == 5:  # UVI, nave, ETA, ETD, agencia
+            filas.append(celdas)
+    return filas
+
+
 def cartagena(ter):
     base = "https://online.puertocartagena.com/SPRCOnLine/EstPort.nsf/portuario"
-    res, inicio = [], 1
+    res, inicio, siguiente = [], 0, 21
     for _ in range(15):  # 20 naves por página
         r = pedir(f"{base}?openagent&L=S&i={inicio}&tip=2&O=E&ter={ter}")
         r.encoding = "windows-1252"
-        tabla = BeautifulSoup(r.text, "lxml").select_one("table.tbSumm")
-        if tabla is None:
-            raise ValueError("no se encontró la tabla de naves")
-        filas = filas_con_encabezado(tabla)
-        for f in filas:
-            res.append(registro(CARTAGENA[ter], f.get("NOMBRE DE LA NAVE"), fecha(f.get("ETA")),
-                                fecha(f.get("ETD")), "Anunciado", f.get("UVI"), f.get("AGENCIA")))
-        inicio += 20
+        filas = filas_cartagena(r.text)
+        for uvi, nave, eta, etd, agencia in filas:
+            res.append(registro(CARTAGENA[ter], nave, fecha(eta), fecha(etd), "Anunciado", uvi, agencia))
         # Solo se sigue si el sitio muestra el botón "siguiente" hacia esa página.
-        if not filas or f"i={inicio}&tip=2" not in r.text:
+        if not filas or f"i={siguiente}&tip=2" not in r.text:
             break
+        inicio, siguiente = siguiente, siguiente + 20
     return res
 
 
