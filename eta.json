@@ -1,1 +1,1112 @@
-{"fuentes":{}}
+{
+ "fuentes": {
+  "antioquia": {
+   "actualizado": "2026-12-23T10:36",
+   "error": null,
+   "buques": [
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "CALA PEDRA",
+     "eta": "2026-12-23T15:30",
+     "etd": "2026-12-25T12:00",
+     "estado": "Anunciado",
+     "viaje": "CPDR-0005",
+     "linea": "TURBADUANA",
+     "servicio": "CAM"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "MAERSK MONTE PASCOAL",
+     "eta": "2026-12-23T13:00",
+     "etd": "2026-12-24T01:00",
+     "estado": "Anunciado",
+     "viaje": "MMPA-0005",
+     "linea": "TURBADUANA",
+     "servicio": "CAX"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "AVIONA",
+     "eta": "2026-12-25T00:30",
+     "etd": "2027-01-01T10:00",
+     "estado": "Anunciado",
+     "viaje": "AVNA-0001",
+     "linea": "LBH",
+     "servicio": "CHARTER"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "MSC CALIDRIS III",
+     "eta": "2026-12-24T09:00",
+     "etd": "2026-12-25T02:00",
+     "estado": "Anunciado",
+     "viaje": "MSCA-0030",
+     "linea": "TURBADUANA",
+     "servicio": "TURBOFEEDE"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "CMA CGM TENERE",
+     "eta": "2026-12-24T11:00",
+     "etd": "2026-12-25T20:00",
+     "estado": "Anunciado",
+     "viaje": "CCTE-0002",
+     "linea": "AGP",
+     "servicio": "PEX2"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "CMA CGM WISDOM",
+     "eta": "2026-12-25T23:00",
+     "etd": "2026-12-26T12:00",
+     "estado": "Anunciado",
+     "viaje": "CCWI-0006",
+     "linea": "AGP",
+     "servicio": "MEDCARIB"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "DOLE EUROPA",
+     "eta": "2026-12-25T12:00",
+     "etd": "2026-12-26T18:00",
+     "estado": "Anunciado",
+     "viaje": "DLEU-0004",
+     "linea": "TURBADUANA",
+     "servicio": "NEUF"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "POLAR BRASIL",
+     "eta": "2026-12-26T09:00",
+     "etd": "2026-12-26T22:00",
+     "estado": "Anunciado",
+     "viaje": "POBR-0015",
+     "linea": "TURBADUANA",
+     "servicio": "NAE"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "CMA CGM XIAMEN",
+     "eta": "2026-12-27T00:00",
+     "etd": "2026-12-27T11:00",
+     "estado": "Anunciado",
+     "viaje": "CCXI-0004",
+     "linea": "AGP",
+     "servicio": "BRASEXS"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "AIAS",
+     "eta": "2026-12-27T11:00",
+     "etd": "2026-12-27T23:00",
+     "estado": "Anunciado",
+     "viaje": "AIAS-0006",
+     "linea": "AGP",
+     "servicio": "YUKA"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "CMA CGM MERCANTOUR",
+     "eta": "2026-12-28T00:00",
+     "etd": "2026-12-28T10:00",
+     "estado": "Anunciado",
+     "viaje": "CCME-0007",
+     "linea": "AGP",
+     "servicio": "PCRFXL"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "SC MONTANA",
+     "eta": "2026-12-29T07:00",
+     "etd": "2026-12-29T22:00",
+     "estado": "Anunciado",
+     "viaje": "SCMO-0007",
+     "linea": "AGP",
+     "servicio": "ECMA"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "MONTE TAMARO",
+     "eta": "2026-12-30T17:00",
+     "etd": "2026-12-31T07:00",
+     "estado": "Anunciado",
+     "viaje": "MMTA-0005",
+     "linea": "TURBADUANA",
+     "servicio": "CAX"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "MSC CALIDRIS III",
+     "eta": "2026-12-31T08:00",
+     "etd": "2026-12-31T19:00",
+     "estado": "Anunciado",
+     "viaje": "MSCA-0031",
+     "linea": "TURBADUANA",
+     "servicio": "TURBOFEEDE"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "CMA CGM ESMERALDA",
+     "eta": "2026-12-31T19:00",
+     "etd": "2027-01-01T05:00",
+     "estado": "Anunciado",
+     "viaje": "CCES-0001",
+     "linea": "AGP",
+     "servicio": "PEX2"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "THOR MERCURY",
+     "eta": "2027-01-03T16:00",
+     "etd": "2027-01-10T18:00",
+     "estado": "Anunciado",
+     "viaje": "THME-0001",
+     "linea": "DEEP BLUE",
+     "servicio": "CHARTER"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "HOOD ISLAND",
+     "eta": "2026-12-22T07:00",
+     "etd": "2026-12-23T18:00",
+     "estado": "Atracado",
+     "viaje": "HOIS-0002",
+     "linea": "TURBADUANA",
+     "servicio": "CARIBANEX"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "MAYA BAY",
+     "eta": "2026-12-22T16:00",
+     "etd": "2026-12-23T06:00",
+     "estado": "Atracado",
+     "viaje": "MAYA-0005",
+     "linea": "AGP",
+     "servicio": "ECMA"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "SWANSEA",
+     "eta": "2026-12-21T17:00",
+     "etd": "2026-12-22T02:00",
+     "estado": "Zarpado",
+     "viaje": "SWAN-0007",
+     "linea": "AGP",
+     "servicio": "BRASEXS"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "CMA CGM DOLOMITES",
+     "eta": "2026-12-21T01:00",
+     "etd": "2026-12-21T16:00",
+     "estado": "Zarpado",
+     "viaje": "CMDO-0008",
+     "linea": "AGP",
+     "servicio": "PCRFXL"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "CMA CGM PUCCINI",
+     "eta": "2026-12-20T00:00",
+     "etd": "2026-12-20T14:00",
+     "estado": "Zarpado",
+     "viaje": "CCPU-0006",
+     "linea": "AGP",
+     "servicio": "BRASEXN"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "VM VITA",
+     "eta": "2026-12-20T03:00",
+     "etd": "2026-12-20T13:00",
+     "estado": "Zarpado",
+     "viaje": "VMVI-0001",
+     "linea": "AGP",
+     "servicio": "ECMA"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "DOLE AFRICA",
+     "eta": "2026-12-18T12:00",
+     "etd": "2026-12-19T20:00",
+     "estado": "Zarpado",
+     "viaje": "DLAF-0004",
+     "linea": "TURBADUANA",
+     "servicio": "NEUF"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "CMA CGM HARMONY",
+     "eta": "2026-12-19T02:00",
+     "etd": "2026-12-19T09:00",
+     "estado": "Zarpado",
+     "viaje": "CCHA-0005",
+     "linea": "AGP",
+     "servicio": "MEDCARIB"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "POLAR MEXICO",
+     "eta": "2026-12-19T09:00",
+     "etd": "2026-12-19T22:00",
+     "estado": "Zarpado",
+     "viaje": "POME-0015",
+     "linea": "TURBADUANA",
+     "servicio": "NAE"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "CMA CGM BIG SUR",
+     "eta": "2026-12-17T22:00",
+     "etd": "2026-12-19T02:00",
+     "estado": "Zarpado",
+     "viaje": "CCBS-0002",
+     "linea": "AGP",
+     "servicio": "PEX2"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "CALA PULA",
+     "eta": "2026-12-16T16:00",
+     "etd": "2026-12-18T12:00",
+     "estado": "Zarpado",
+     "viaje": "CPLA-0004",
+     "linea": "NAVES Y SERVICIOS",
+     "servicio": "CAM"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "MSC CALIDRIS III",
+     "eta": "2026-12-17T08:00",
+     "etd": "2026-12-18T03:00",
+     "estado": "Zarpado",
+     "viaje": "MSCA-0029",
+     "linea": "TURBADUANA",
+     "servicio": "TURBOFEEDE"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "MAERSK MONTE ROSA",
+     "eta": "2026-12-16T15:30",
+     "etd": "2026-12-17T10:00",
+     "estado": "Zarpado",
+     "viaje": "MMRO-0005",
+     "linea": "TURBADUANA",
+     "servicio": "CAX"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "STAR FIRST",
+     "eta": "2026-12-15T00:00",
+     "etd": "2026-12-16T18:00",
+     "estado": "Zarpado",
+     "viaje": "STFT-0005",
+     "linea": "TURBADUANA",
+     "servicio": "CARIBANEX"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "CARDIFF",
+     "eta": "2026-12-14T18:00",
+     "etd": "2026-12-15T04:00",
+     "estado": "Zarpado",
+     "viaje": "CARD-0007",
+     "linea": "AGP",
+     "servicio": "BRASEX"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "CMA CGM KRUGER",
+     "eta": "2026-12-14T02:00",
+     "etd": "2026-12-14T23:00",
+     "estado": "Zarpado",
+     "viaje": "CMKG-0007",
+     "linea": "AGP",
+     "servicio": "PCRFXL"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "A. OBELIX",
+     "eta": "2026-12-13T12:00",
+     "etd": "2026-12-13T23:00",
+     "estado": "Zarpado",
+     "viaje": "AOBE-0005",
+     "linea": "AGP",
+     "servicio": "YUKA"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "ASTURA",
+     "eta": "2029-11-19T18:00",
+     "etd": "2026-11-26T18:00",
+     "estado": "Zarpado",
+     "viaje": "ASTU-0001",
+     "linea": "LBH",
+     "servicio": "CHARTER"
+    }
+   ]
+  },
+  "contecar": {
+   "actualizado": "2026-12-23T10:36",
+   "error": null,
+   "buques": []
+  },
+  "sprc": {
+   "actualizado": null,
+   "error": "404 Client Error: Not Found for url: https://online.puertocartagena.com/SPRCOnLine/EstPort.nsf/portuario?openagent&L=S&i=1&tip=2&O=E&ter=SPC",
+   "buques": []
+  },
+  "aguadulce": {
+   "actualizado": "2026-12-23T10:36",
+   "error": null,
+   "buques": [
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "SAN ALFONSO",
+     "eta": "2027-01-30T10:00",
+     "etd": "2027-01-31T10:00",
+     "estado": "Anunciado",
+     "viaje": "27005N",
+     "linea": "XPF",
+     "servicio": "XPRESS FEEDERS"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "EA CHAGRES",
+     "eta": "2027-01-23T10:00",
+     "etd": "2027-01-24T10:00",
+     "estado": "Anunciado",
+     "viaje": "27004N",
+     "linea": "XPF",
+     "servicio": "XPRESS FEEDERS"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "AS SVENJA",
+     "eta": "2027-01-16T10:00",
+     "etd": "2027-01-17T10:00",
+     "estado": "Anunciado",
+     "viaje": "MY10N0N19",
+     "linea": "CMA",
+     "servicio": "XPRESS FEEDERS"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "SAN ALFONSO",
+     "eta": "2027-01-09T10:00",
+     "etd": "2027-01-10T10:00",
+     "estado": "Anunciado",
+     "viaje": "27002N",
+     "linea": "XPF",
+     "servicio": "XPRESS FEEDERS"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "EVER LAWFUL",
+     "eta": "2027-01-07T19:00",
+     "etd": "2027-01-08T07:00",
+     "estado": "Anunciado",
+     "viaje": "0811-074E",
+     "linea": "EVG",
+     "servicio": "SOUTH AMERICA SERVICE"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "EVER LOADING",
+     "eta": "2027-01-03T21:00",
+     "etd": "2027-01-04T07:00",
+     "estado": "Anunciado",
+     "viaje": "0808-077E",
+     "linea": "EVG",
+     "servicio": "SOUTH AMERICA SERVICE"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "CMA CGM",
+     "eta": "2027-01-03T13:00",
+     "etd": "2027-01-04T01:00",
+     "estado": "Anunciado",
+     "viaje": "MCB050N19",
+     "linea": "CMA",
+     "servicio": "MEDITERRANEAN SEA CARIBBEAN SEA"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "TIAN XIANG HE",
+     "eta": "2027-01-02T21:00",
+     "etd": "2027-01-03T08:00",
+     "estado": "Anunciado",
+     "viaje": "159",
+     "linea": "COS",
+     "servicio": "WSA5"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "SEASPAN GRANVILLE",
+     "eta": "2027-01-02T21:00",
+     "etd": "2027-01-03T08:00",
+     "estado": "Anunciado",
+     "viaje": "003",
+     "linea": "COS",
+     "servicio": "WSA5"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "AS PAMELA",
+     "eta": "2027-01-02T16:00",
+     "etd": "2027-01-03T04:00",
+     "estado": "Anunciado",
+     "viaje": "0268-046S",
+     "linea": "EVG",
+     "servicio": "WSA5"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "EA CHAGRES",
+     "eta": "2027-01-02T10:00",
+     "etd": "2027-01-03T10:00",
+     "estado": "Anunciado",
+     "viaje": "27001N",
+     "linea": "XPF",
+     "servicio": "XPRESS FEEDERS"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "EVER LUCENT",
+     "eta": "2026-12-31T19:00",
+     "etd": "2027-01-01T07:00",
+     "estado": "Anunciado",
+     "viaje": "0810-074E",
+     "linea": "EVG",
+     "servicio": "SOUTH AMERICA SERVICE"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "CMA CGM LIBERTY",
+     "eta": "2026-12-29T16:00",
+     "etd": "2026-12-30T04:00",
+     "estado": "Anunciado",
+     "viaje": "AC1060W19",
+     "linea": "CMA",
+     "servicio": "ACSA 1"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "AS SVENJA",
+     "eta": "2026-12-26T18:00",
+     "etd": "2026-12-27T10:00",
+     "estado": "Anunciado",
+     "viaje": "MY10H0N19",
+     "linea": "CMA",
+     "servicio": "XPRESS FEEDERS"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "CMA CGM BALI",
+     "eta": "2026-12-28T16:00",
+     "etd": "2026-12-30T06:00",
+     "estado": "Confirmado",
+     "viaje": "AC1040W19",
+     "linea": "CMA",
+     "servicio": "ACSA 1"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "CMA CGM",
+     "eta": "2026-12-27T13:00",
+     "etd": "2026-12-28T01:00",
+     "estado": "Confirmado",
+     "viaje": "MCB030N19",
+     "linea": "CMA",
+     "servicio": "MEDITERRANEAN SEA CARIBBEAN SEA"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "CSCL WINTER",
+     "eta": "2026-12-27T02:00",
+     "etd": "2026-12-29T05:00",
+     "estado": "Confirmado",
+     "viaje": "063",
+     "linea": "COS",
+     "servicio": "WSA5"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "EVER LIBERAL",
+     "eta": "2026-12-24T21:00",
+     "etd": "2026-12-27T01:00",
+     "estado": "Confirmado",
+     "viaje": "0809-072E",
+     "linea": "EVG",
+     "servicio": "SOUTH AMERICA SERVICE"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "OOCL GENOA",
+     "eta": "2026-12-17T00:00",
+     "etd": "2026-12-18T09:00",
+     "estado": "Cancelado",
+     "viaje": "084W",
+     "linea": "OOL",
+     "servicio": "WSA5"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "EA CHAGRES",
+     "eta": "2026-12-15T18:00",
+     "etd": "2026-12-16T10:00",
+     "estado": "Cancelado",
+     "viaje": "26050N",
+     "linea": "XPF",
+     "servicio": "XPRESS FEEDERS"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "SAN ALFONSO",
+     "eta": "2026-12-19T12:00",
+     "etd": "2026-12-20T08:00",
+     "estado": "Zarpado",
+     "viaje": "26051N",
+     "linea": "XPF",
+     "servicio": "XPRESS FEEDERS"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "CMA CGM IGUACU",
+     "eta": "2026-12-16T19:30",
+     "etd": "2026-12-20T12:00",
+     "estado": "Zarpado",
+     "viaje": "AC1020W19",
+     "linea": "CMA",
+     "servicio": "ACSA 1"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "YANTIAN",
+     "eta": "2026-12-15T09:30",
+     "etd": "2026-12-17T06:00",
+     "estado": "Zarpado",
+     "viaje": "134",
+     "linea": "COS",
+     "servicio": "WSA5"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "CMA CGM WISDOM",
+     "eta": "2026-12-13T18:54",
+     "etd": "2026-12-14T09:48",
+     "estado": "Zarpado",
+     "viaje": "0DVRFN1MA",
+     "linea": "CMA",
+     "servicio": "MEDITERRANEAN SEA CARIBBEAN SEA"
+    },
+    {
+     "puerto": "Buenaventura - Aguadulce",
+     "buque": "CMA CGM",
+     "eta": "2026-12-20T13:00",
+     "etd": "2026-12-21T01:00",
+     "estado": "T",
+     "viaje": "0DVRHN1MA",
+     "linea": "CMA",
+     "servicio": "MEDITERRANEAN SEA CARIBBEAN SEA"
+    }
+   ]
+  },
+  "sprbun": {
+   "actualizado": "2026-12-23T10:36",
+   "error": null,
+   "buques": [
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "ONE SIMPLICITY",
+     "eta": "2026-12-22T12:00",
+     "etd": null,
+     "estado": "Atracado",
+     "viaje": "",
+     "linea": "ONE, MSC, HMM, HLC",
+     "servicio": "NAS"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "KARVUNA",
+     "eta": "2026-12-22T04:30",
+     "etd": null,
+     "estado": "Atracado",
+     "viaje": "",
+     "linea": "",
+     "servicio": "CG"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "PM HAYABUSA",
+     "eta": "2026-12-19T02:00",
+     "etd": null,
+     "estado": "Atracado",
+     "viaje": "",
+     "linea": "",
+     "servicio": "AC1"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "SUNRISE QUEEN",
+     "eta": "2026-12-15T13:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "",
+     "servicio": "CG"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "ANDEAN",
+     "eta": "2026-12-18T06:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "",
+     "servicio": "CG"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "SAN MARTIN",
+     "eta": "2026-12-18T19:30",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "",
+     "servicio": "CHA"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "CYPRESS ARROW",
+     "eta": "2026-12-20T06:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "",
+     "servicio": "AC1"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "DRACO FAITH",
+     "eta": "2026-12-24T08:53",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "",
+     "servicio": "CG"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "GINGA HAMMERHEAD",
+     "eta": "2026-12-24T12:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "",
+     "servicio": "CHA"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "MSC LELLA",
+     "eta": "2026-12-24T14:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "MSC, HMM, ONE, HLC",
+     "servicio": "NAS"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "CMA CGM CARL ANTOINE",
+     "eta": "2026-12-25T03:30",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "CMA, COS, OOCL, HLC",
+     "servicio": "EUS"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "RDO ACE",
+     "eta": "2026-12-26T14:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "ONE, MSC, HLC, HMM",
+     "servicio": "X3N"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "SEASPAN ZAMBEZI",
+     "eta": "2026-12-27T08:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "HLC, ONE, HMM, MSC",
+     "servicio": "X3S"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "ATLAS LEADER",
+     "eta": "2026-12-27T14:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "NYK, KLI",
+     "servicio": "SPB"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "AS SVENJA",
+     "eta": "2026-12-28T12:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "CMA, ONE, HLC, MSC",
+     "servicio": "MAY1"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "MSC TIPHAINE II",
+     "eta": "2026-12-28T12:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "MSC",
+     "servicio": "BSS"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "TRUST GALAXY",
+     "eta": "2026-12-28T15:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "",
+     "servicio": "CHA"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "AMIS ACE",
+     "eta": "2026-12-28T18:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "",
+     "servicio": "CG"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "MSC ELENOIRE",
+     "eta": "2026-12-29T22:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "MSC, HLC, ONE, HMM",
+     "servicio": "NAS"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "CL XUCHANG",
+     "eta": "2026-12-30T06:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "",
+     "servicio": "CG"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "ASIAN EMPEROR",
+     "eta": "2026-12-30T07:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "",
+     "servicio": "AC1"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "GUAYAQUIL EXPRESS",
+     "eta": "2027-01-01T23:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "HLC, COS, OOCL, CMA",
+     "servicio": "EUS"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "ONE SYMPHONY",
+     "eta": "2027-01-02T12:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "ONE, MSC, HMM, HLC",
+     "servicio": "X3N"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "MSC TIPHAINE II",
+     "eta": "2027-01-03T06:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "MSC",
+     "servicio": "BSS"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "ONE SPLENDOUR",
+     "eta": "2027-01-03T12:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "ONE, MSC, HLC, HMM",
+     "servicio": "NAS"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "YOKOHAMA EXPRESS",
+     "eta": "2027-01-03T16:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "HLC, MSC, HMM, ONE",
+     "servicio": "X3S"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "EA CHAGRES",
+     "eta": "2027-01-04T12:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "CMA, MSC, ONE",
+     "servicio": "MCX"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "MSC TIPHAINE II",
+     "eta": "2027-01-07T06:50",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "MSC",
+     "servicio": "BSS"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "CMA CGM JACQUES JOSEPH",
+     "eta": "2027-01-09T00:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "CMA, COS, COS, HLC",
+     "servicio": "EUS"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "MSC VIRGO",
+     "eta": "2027-01-09T12:10",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "MSC, ONE, HLC, HMM",
+     "servicio": "NAS"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "SEASPAN THAMES",
+     "eta": "2027-01-09T16:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "HLC, ONE, HMM, MSC",
+     "servicio": "X3N"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "POSORJA EXPRESS",
+     "eta": "2027-01-10T10:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "HLC, MSC, HMM, ONE",
+     "servicio": "X3S"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "SAN ALFONSO",
+     "eta": "2027-01-11T12:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "CMA, MSC, ONE",
+     "servicio": "MCX"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "SEASPAN ZAMBEZI",
+     "eta": "2027-01-15T16:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "HLC",
+     "servicio": "X3N"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "IQUIQUE EXPRESS",
+     "eta": "2027-01-15T16:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "HLC",
+     "servicio": "X3S"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "CALLAO EXPRESS",
+     "eta": "2027-01-16T16:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "HLC",
+     "servicio": "EUS"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "VALPARAISO EXPRESS",
+     "eta": "2027-01-16T16:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "HLC",
+     "servicio": "EUS"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "AS SVENJA",
+     "eta": "2027-01-18T12:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "CMA, MSC",
+     "servicio": "MAY1"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "YOKOHAMA EXPRESS",
+     "eta": "2027-01-22T16:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "HLC",
+     "servicio": "X3N"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "COSCO SHIPPING SEINE",
+     "eta": "2027-01-23T23:59",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "COS, OOCL, CMA",
+     "servicio": "EUS"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "EA CHAGRES",
+     "eta": "2027-01-25T12:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "CMA, MSC",
+     "servicio": "MCX"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "POSORJA EXPRESS",
+     "eta": "2027-01-29T16:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "HLC",
+     "servicio": "X3N"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "CMA CGM ESTELLE",
+     "eta": "2027-01-30T00:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "CMA",
+     "servicio": "EUS"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "SAN ALFONSO",
+     "eta": "2027-01-31T12:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "CMA, MSC",
+     "servicio": "MCX"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "CARTAGENA EXPRESS",
+     "eta": "2027-02-06T16:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "HLC",
+     "servicio": "EUS"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "IQUIQUE EXPRESS",
+     "eta": "2027-02-13T16:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "HLC",
+     "servicio": "X3N"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "SALVADOR EXPRESS",
+     "eta": "2027-02-13T16:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "HLC",
+     "servicio": "EUS"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "ISTANBUL EXPRESS",
+     "eta": "2027-02-20T16:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "HLC",
+     "servicio": "EUS"
+    },
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "SANTOS EXPRESS",
+     "eta": "2027-02-27T23:00",
+     "etd": null,
+     "estado": "Anunciado",
+     "viaje": "",
+     "linea": "HLC",
+     "servicio": "EUS"
+    }
+   ]
+  }
+ }
+}
