@@ -3,7 +3,6 @@
 import json
 import re
 import sys
-import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -14,10 +13,6 @@ SALIDA = Path(__file__).resolve().parent.parent / "eta.json"
 BOGOTA = timezone(timedelta(hours=-5))
 AHORA = datetime.now(BOGOTA).replace(tzinfo=None)
 DIAS_HISTORIA = 10  # no se guardan arribos más antiguos que esto
-
-# Cartagena: parámetro ter= de la URL. CNR = Contecar, SPC = Sociedad Portuaria (SPRC).
-# Ojo: un ter desconocido NO da error, el sitio responde con la lista de SPRC.
-CARTAGENA = {"CNR": "Cartagena - Contecar", "SPC": "Cartagena - SPRC"}
 
 sesion = requests.Session()
 sesion.headers["User-Agent"] = "consulta-eta/1.0 (+https://github.com/unf1nish/code)"
@@ -102,26 +97,17 @@ def filas_cartagena(html):
     return filas
 
 
-def cartagena(ter):
-    base = "https://online.puertocartagena.com/SPRCOnLine/EstPort.nsf/portuario"
-    res, inicio, siguiente = [], 0, 21
-    for _ in range(15):  # 20 naves por página
-        time.sleep(15)  # pausa entre consultas para no cargar el sitio
-        try:
-            r = pedir(f"{base}?openagent&L=S&i={inicio}&tip=2&O=E&ter={ter}")
-            r.encoding = "windows-1252"
-            filas = filas_cartagena(r.text)
-        except Exception as e:
-            if res:
-                raise Parcial(res, str(e))
-            raise
-        for uvi, nave, eta, etd, agencia in filas:
-            res.append(registro(CARTAGENA[ter], nave, fecha(eta), fecha(etd), "Anunciado", uvi, agencia))
-        # Solo se sigue si el sitio muestra el botón "siguiente" hacia esa página.
-        if not filas or f"i={siguiente}&tip=2" not in r.text:
-            break
-        inicio, siguiente = siguiente, siguiente + 20
-    return res
+def contecar():
+    """Solo la primera página: el sitio rechaza las consultas automáticas siguientes.
+    La lista completa de Contecar y SPRC se carga desde el navegador (ver eta.js)."""
+    r = pedir("https://online.puertocartagena.com/SPRCOnLine/EstPort.nsf/portuario"
+              "?openagent&L=S&i=0&tip=2&O=E&ter=CNR")
+    r.encoding = "windows-1252"
+    res = [registro("Cartagena - Contecar", nave, fecha(eta), fecha(etd), "Anunciado", uvi, agencia)
+           for uvi, nave, eta, etd, agencia in filas_cartagena(r.text)]
+    if not res:
+        return res
+    raise Parcial(res, "solo la primera página")
 
 
 def aguadulce():
@@ -168,8 +154,7 @@ def sprbun():
 
 FUENTES = {
     "antioquia": puerto_antioquia,
-    "contecar": lambda: cartagena("CNR"),
-    "sprc": lambda: cartagena("SPC"),
+    "contecar": contecar,
     "aguadulce": aguadulce,
     "sprbun": sprbun,
 }

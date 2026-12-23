@@ -471,3 +471,5 @@ main.block { flex: 1; }
 @media (max-width: 720px) {
   .eta-controls { grid-template-columns: 1fr; }
 }
+.cartagena-help { font-size: 0.76rem; color: var(--ink-secondary); margin: 4px 0; line-height: 2.2; }
+.cartagena-help a:not(.nav-link) { color: var(--brand-blue); }
