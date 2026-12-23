@@ -2,7 +2,7 @@
  "fuentes": {
   "antioquia": {
    "actualizado": "2026-12-23T10:40",
-   "error": null,
+   "error": "se esperaban 3 tablas y hay 0",
    "buques": [
     {
      "puerto": "Urabá - Puerto Antioquia",
@@ -347,8 +347,8 @@
    ]
   },
   "contecar": {
-   "actualizado": "2026-12-23T10:40",
-   "error": "404 Client Error: Not Found for url: https://online.puertocartagena.com/SPRCOnLine/EstPort.nsf/portuario?openagent&L=S&i=21&tip=2&O=E&ter=CNR",
+   "actualizado": "2026-12-23T10:48",
+   "error": "solo la primera página",
    "parcial": true,
    "buques": [
     {
@@ -364,7 +364,7 @@
     {
      "puerto": "Cartagena - Contecar",
      "buque": "MAERSK BUTON",
-     "eta": "2026-12-23T13:00",
+     "eta": "2026-12-23T12:45",
      "etd": "2026-12-24T05:00",
      "estado": "Anunciado",
      "viaje": "61042",
@@ -553,13 +553,8 @@
     }
    ]
   },
-  "sprc": {
-   "actualizado": null,
-   "error": "no se encontró la tabla de naves",
-   "buques": []
-  },
   "aguadulce": {
-   "actualizado": "2026-12-23T10:40",
+   "actualizado": "2026-12-23T10:48",
    "error": null,
    "buques": [
     {
@@ -815,7 +810,7 @@
    ]
   },
   "sprbun": {
-   "actualizado": "2026-12-23T10:40",
+   "actualizado": "2026-12-23T10:48",
    "error": null,
    "buques": [
     {
@@ -1155,7 +1150,7 @@
      "etd": null,
      "estado": "Anunciado",
      "viaje": "",
-     "linea": "HLC",
+     "linea": "HLC, MSC",
      "servicio": "X3N"
     },
     {
@@ -1205,7 +1200,7 @@
      "etd": null,
      "estado": "Anunciado",
      "viaje": "",
-     "linea": "HLC",
+     "linea": "HLC, MSC",
      "servicio": "X3N"
     },
     {
@@ -1235,7 +1230,7 @@
      "etd": null,
      "estado": "Anunciado",
      "viaje": "",
-     "linea": "HLC",
+     "linea": "HLC, MSC",
      "servicio": "X3N"
     },
     {
