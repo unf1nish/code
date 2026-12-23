@@ -1,7 +1,7 @@
 {
  "fuentes": {
   "antioquia": {
-   "actualizado": "2026-12-23T10:38",
+   "actualizado": "2026-12-23T10:40",
    "error": null,
    "buques": [
     {
@@ -347,9 +347,211 @@
    ]
   },
   "contecar": {
-   "actualizado": "2026-12-23T10:36",
+   "actualizado": "2026-12-23T10:40",
    "error": "404 Client Error: Not Found for url: https://online.puertocartagena.com/SPRCOnLine/EstPort.nsf/portuario?openagent&L=S&i=21&tip=2&O=E&ter=CNR",
-   "buques": []
+   "parcial": true,
+   "buques": [
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "EA TITICACA",
+     "eta": "2026-12-21T18:18",
+     "etd": "2026-12-22T09:18",
+     "estado": "Anunciado",
+     "viaje": "60474",
+     "linea": "FRONTIER AGENCIA MARITIMA S.A.",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "MAERSK BUTON",
+     "eta": "2026-12-23T13:00",
+     "etd": "2026-12-24T05:00",
+     "estado": "Anunciado",
+     "viaje": "61042",
+     "linea": "GERLEINCO SAS",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "SANTA MARTA EXPRESS",
+     "eta": "2026-12-23T18:00",
+     "etd": "2026-12-24T12:00",
+     "estado": "Anunciado",
+     "viaje": "60944",
+     "linea": "NAVEMAR SAS",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "POLAR BRASIL",
+     "eta": "2026-12-24T00:01",
+     "etd": "2026-12-24T15:00",
+     "estado": "Anunciado",
+     "viaje": "60696",
+     "linea": "GERLEINCO SAS",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "MAERSK BATAM",
+     "eta": "2026-12-24T00:10",
+     "etd": "2026-12-24T13:00",
+     "estado": "Anunciado",
+     "viaje": "60634",
+     "linea": "GERLEINCO SAS",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "MAERSK SHIVLING",
+     "eta": "2026-12-24T06:00",
+     "etd": "2026-12-25T17:00",
+     "estado": "Anunciado",
+     "viaje": "60933",
+     "linea": "GERLEINCO SAS",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "EA BAYANO",
+     "eta": "2026-12-24T13:00",
+     "etd": "2026-12-25T03:00",
+     "estado": "Anunciado",
+     "viaje": "61051",
+     "linea": "FRONTIER AGENCIA MARITIMA S.A.",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "HANSA EUROPE",
+     "eta": "2026-12-24T16:00",
+     "etd": "2026-12-25T06:00",
+     "estado": "Anunciado",
+     "viaje": "61015",
+     "linea": "GERLEINCO SAS",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "SEASPAN FUZHOU",
+     "eta": "2026-12-24T22:00",
+     "etd": "2026-12-25T14:00",
+     "estado": "Anunciado",
+     "viaje": "61031",
+     "linea": "NAVEMAR SAS",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "TINOS EXPRESS",
+     "eta": "2026-12-25T01:00",
+     "etd": "2026-12-26T09:00",
+     "estado": "Anunciado",
+     "viaje": "60899",
+     "linea": "NAVEMAR SAS",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "MAERSK CHAMBAL",
+     "eta": "2026-12-25T03:00",
+     "etd": "2026-12-26T13:00",
+     "estado": "Anunciado",
+     "viaje": "60618",
+     "linea": "GERLEINCO SAS",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "NEWYORKER",
+     "eta": "2026-12-25T03:00",
+     "etd": "2026-12-28T23:00",
+     "estado": "Anunciado",
+     "viaje": "60804",
+     "linea": "GERLEINCO SAS",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "KUALA LUMPUR EXPRESS",
+     "eta": "2026-12-25T04:00",
+     "etd": "2026-12-27T14:00",
+     "estado": "Anunciado",
+     "viaje": "60848",
+     "linea": "NAVEMAR SAS",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "AS STINE",
+     "eta": "2026-12-25T12:10",
+     "etd": "2026-12-26T17:00",
+     "estado": "Anunciado",
+     "viaje": "60625",
+     "linea": "GERLEINCO SAS",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "X-PRESS NETRAVATI",
+     "eta": "2026-12-25T19:00",
+     "etd": "2026-12-26T05:00",
+     "estado": "Anunciado",
+     "viaje": "60930",
+     "linea": "FRONTIER AGENCIA MARITIMA S.A.",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "CAPE SKAGEN",
+     "eta": "2026-12-26T04:00",
+     "etd": "2026-12-27T00:00",
+     "estado": "Anunciado",
+     "viaje": "60945",
+     "linea": "NAVEMAR SAS",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "SL HAWK",
+     "eta": "2026-12-26T04:00",
+     "etd": "2026-12-29T21:00",
+     "estado": "Anunciado",
+     "viaje": "61094",
+     "linea": "AGUNSA COLOMBIA S.A.S",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "MSC UNIFIC VI",
+     "eta": "2026-12-26T10:00",
+     "etd": "2026-12-28T00:00",
+     "estado": "Anunciado",
+     "viaje": "61045",
+     "linea": "MEDITERRANEAN SHIPPING COMPANY COLOMBIA S.A.",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "LITTLE EMMA",
+     "eta": "2026-12-26T19:00",
+     "etd": "2026-12-31T11:00",
+     "estado": "Anunciado",
+     "viaje": "60895",
+     "linea": "NAVEMAR SAS",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "JULIANA",
+     "eta": "2026-12-27T00:01",
+     "etd": "2026-12-27T14:00",
+     "estado": "Anunciado",
+     "viaje": "61060",
+     "linea": "FRONTIER AGENCIA MARITIMA S.A.",
+     "servicio": ""
+    }
+   ]
   },
   "sprc": {
    "actualizado": null,
@@ -357,7 +559,7 @@
    "buques": []
   },
   "aguadulce": {
-   "actualizado": "2026-12-23T10:38",
+   "actualizado": "2026-12-23T10:40",
    "error": null,
    "buques": [
     {
@@ -613,7 +815,7 @@
    ]
   },
   "sprbun": {
-   "actualizado": "2026-12-23T10:38",
+   "actualizado": "2026-12-23T10:40",
    "error": null,
    "buques": [
     {
