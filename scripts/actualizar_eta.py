@@ -122,7 +122,7 @@ def aguadulce():
             fase = f.get("PHASE", "")
             res.append(registro("Buenaventura - Aguadulce", f["VESSEL NAME"], fecha(f.get("ETA")),
                                 fecha(f.get("ETD")), estados.get(fase.upper(), fase),
-                                f.get("I/B VYG"), f.get("LINE"), f.get("SERVICE NAME")))
+                                " · visita ".join(x for x in (f.get("I/B VYG"), f.get("VISIT")) if x), f.get("LINE"), f.get("SERVICE NAME")))
     return res
 
 

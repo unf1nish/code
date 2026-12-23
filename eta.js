@@ -8,6 +8,10 @@ const FUENTES = {
   tcbuen:    ['TCBUEN (consultar en APM Terminals)', 'https://www.apmterminals.com/track-and-trace/vessel-schedule?terminal=COBUN'],
 };
 const MAX = 200;
+// Letras que Aguadulce publica sin explicar; se muestran como tales.
+const nombreEstado = e => /^[A-Z]$/.test(e) ? `Código ${e} del puerto` : e;
+// Una ETA a más de un año suele ser un error de digitación del puerto.
+const dudosa = iso => Date.parse(iso) - Date.now() > 365 * 86400e3 ? ' · fecha dudosa en la fuente' : '';
 const CLAVE = 'eta-cartagena';
 
 // Este código NO corre en esta página: va dentro del marcador y se ejecuta en el sitio de
@@ -102,7 +106,7 @@ function pintar() {
     <div class="row">
       <div class="desc">
         <strong>${escapar(b.buque)}</strong>
-        <span class="tag-city">${escapar([b.puerto, b.estado, b.viaje && 'Viaje/UVI ' + b.viaje, b.linea, b.servicio].filter(Boolean).join(' · '))}</span>
+        <span class="tag-city">${escapar([b.puerto, nombreEstado(b.estado), b.viaje && 'Viaje/UVI ' + b.viaje, b.linea, b.servicio].filter(Boolean).join(' · ') + dudosa(b.eta))}</span>
       </div>
       <div class="dates">
         <div class="code">ETA ${fecha(b.eta)}</div>
