@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Llegada de Buques (ETA) | ϕ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="page">
+  <header class="hero-bar">
+    <div class="brand-group">
+      <img src="logo.svg" alt="Logotipo Aduanero" class="hero-logo">
+      <div class="brand-text">
+        <div class="eyebrow-row"><span class="stamp-dot"></span><span>Urabá · Cartagena · Buenaventura</span></div>
+        <h1 class="title">Llegada de <em>Buques</em></h1>
+      </div>
+    </div>
+    <a class="nav-link" href="index.html">← Consulta de códigos</a>
+  </header>
+
+  <main class="block accent-blue">
+    <div class="panel">
+      <div class="eta-controls">
+        <div class="field">
+          <svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          <input type="text" id="inputBuque" placeholder="Buscar buque, viaje o línea..." aria-label="Buscar buque">
+        </div>
+        <select class="aduana" id="selectPuerto" aria-label="Puerto"><option value="">Todos los puertos</option></select>
+        <select class="aduana" id="selectEstado" aria-label="Estado">
+          <option value="proximos">Por llegar</option>
+          <option value="">Todos los estados</option>
+        </select>
+      </div>
+      <div class="meta-row"><span id="meta"></span></div>
+      <div class="results" id="results"><div class="empty-state">Cargando itinerarios…</div></div>
+    </div>
+  </main>
+
+  <div class="sources" id="fuentes"></div>
+  <footer class="note">Fechas en hora de Colombia, tomadas de cada puerto. Confirma en la fuente oficial antes de decidir.</footer>
+</div>
+<script src="eta.js"></script>
+</body>
+</html>

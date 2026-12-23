@@ -444,3 +444,30 @@ footer.note {
     justify-content: space-between;
   }
 }
+
+/* ---------- LLEGADA DE BUQUES (eta.html) ---------- */
+.nav-link, .source {
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 0.78rem;
+  background: rgba(13, 23, 40, 0.55);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+  padding: 6px 12px;
+}
+.nav-link:hover, .source:hover { border-color: var(--glass-border-focus); }
+.eta-controls {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+.row .dates { text-align: right; flex-shrink: 0; }
+.row .etd { font-size: 0.68rem; color: var(--ink-muted); }
+.sources { display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 0 4px; }
+.source span { color: var(--ink-muted); font-size: 0.68rem; margin-left: 4px; }
+.source.fail span { color: var(--brand-magenta); }
+main.block { flex: 1; }
+@media (max-width: 720px) {
+  .eta-controls { grid-template-columns: 1fr; }
+}
