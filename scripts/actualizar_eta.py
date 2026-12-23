@@ -3,6 +3,7 @@
 import json
 import re
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -20,6 +21,14 @@ CARTAGENA = {"CNR": "Cartagena - Contecar", "SPC": "Cartagena - SPRC"}
 
 sesion = requests.Session()
 sesion.headers["User-Agent"] = "consulta-eta/1.0 (+https://github.com/unf1nish/code)"
+
+
+class Parcial(Exception):
+    """Se leyó una parte de la lista antes de que el sitio dejara de responder."""
+
+    def __init__(self, buques, causa):
+        super().__init__(causa)
+        self.buques = buques
 
 
 def pedir(url, **kw):
@@ -97,9 +106,15 @@ def cartagena(ter):
     base = "https://online.puertocartagena.com/SPRCOnLine/EstPort.nsf/portuario"
     res, inicio, siguiente = [], 0, 21
     for _ in range(15):  # 20 naves por página
-        r = pedir(f"{base}?openagent&L=S&i={inicio}&tip=2&O=E&ter={ter}")
-        r.encoding = "windows-1252"
-        filas = filas_cartagena(r.text)
+        time.sleep(15)  # pausa entre consultas para no cargar el sitio
+        try:
+            r = pedir(f"{base}?openagent&L=S&i={inicio}&tip=2&O=E&ter={ter}")
+            r.encoding = "windows-1252"
+            filas = filas_cartagena(r.text)
+        except Exception as e:
+            if res:
+                raise Parcial(res, str(e))
+            raise
         for uvi, nave, eta, etd, agencia in filas:
             res.append(registro(CARTAGENA[ter], nave, fecha(eta), fecha(etd), "Anunciado", uvi, agencia))
         # Solo se sigue si el sitio muestra el botón "siguiente" hacia esa página.
@@ -176,6 +191,10 @@ def main():
                 raise ValueError("la página no devolvió ningún buque")
             fuentes[clave] = {"actualizado": AHORA.isoformat(timespec="minutes"), "error": None,
                               "buques": [r for r in crudos if vigente(r, limite)]}
+            ok += 1
+        except Parcial as e:
+            fuentes[clave] = {"actualizado": AHORA.isoformat(timespec="minutes"), "error": str(e)[:200],
+                              "parcial": True, "buques": [r for r in e.buques if vigente(r, limite)]}
             ok += 1
         except Exception as e:  # un puerto caído no debe borrar los demás
             fuentes[clave] = {"actualizado": previo.get("actualizado"), "error": str(e)[:200],

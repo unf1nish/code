@@ -60,7 +60,7 @@ async function iniciar() {
     const f = datos.fuentes[clave];
     const nota = clave === 'tcbuen' ? '' :
       !f || !f.actualizado ? 'sin datos' :
-      (f.error ? 'falló; datos del ' : 'actualizado ') + fecha(f.actualizado);
+      (f.parcial ? 'lista incompleta, ' : f.error ? 'falló; datos del ' : 'actualizado ') + fecha(f.actualizado);
     return `<a class="source${f && f.error ? ' fail' : ''}" href="${escapar(url)}" target="_blank" rel="noopener">${nombre}${nota ? ` <span>${nota}</span>` : ''}</a>`;
   }).join('');
 
