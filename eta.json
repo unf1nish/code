@@ -1,7 +1,7 @@
 {
  "fuentes": {
   "antioquia": {
-   "actualizado": "2026-12-24T11:36",
+   "actualizado": "2026-12-24T18:02",
    "error": null,
    "buques": [
     {
@@ -296,16 +296,6 @@
     },
     {
      "puerto": "Urabá - Puerto Antioquia",
-     "buque": "CARDIFF",
-     "eta": "2026-12-14T18:00",
-     "etd": "2026-12-15T04:00",
-     "estado": "Zarpado",
-     "viaje": "CARD-0007",
-     "linea": "AGP",
-     "servicio": "BRASEX"
-    },
-    {
-     "puerto": "Urabá - Puerto Antioquia",
      "buque": "ASTURA",
      "eta": "2029-11-19T18:00",
      "etd": "2026-11-26T18:00",
@@ -317,7 +307,7 @@
    ]
   },
   "contecar": {
-   "actualizado": "2026-12-24T11:36",
+   "actualizado": "2026-12-24T18:02",
    "error": "solo la primera página",
    "parcial": true,
    "buques": [
@@ -329,46 +319,6 @@
      "estado": "Anunciado",
      "viaje": "60474",
      "linea": "FRONTIER AGENCIA MARITIMA S.A.",
-     "servicio": ""
-    },
-    {
-     "puerto": "Cartagena - Contecar",
-     "buque": "EA BAYANO",
-     "eta": "2026-12-24T14:00",
-     "etd": "2026-12-25T04:00",
-     "estado": "Anunciado",
-     "viaje": "61051",
-     "linea": "FRONTIER AGENCIA MARITIMA S.A.",
-     "servicio": ""
-    },
-    {
-     "puerto": "Cartagena - Contecar",
-     "buque": "MAERSK SHIVLING",
-     "eta": "2026-12-24T14:30",
-     "etd": "2026-12-25T19:00",
-     "estado": "Anunciado",
-     "viaje": "60933",
-     "linea": "GERLEINCO SAS",
-     "servicio": ""
-    },
-    {
-     "puerto": "Cartagena - Contecar",
-     "buque": "HANSA EUROPE",
-     "eta": "2026-12-24T16:00",
-     "etd": "2026-12-25T07:00",
-     "estado": "Anunciado",
-     "viaje": "61015",
-     "linea": "GERLEINCO SAS",
-     "servicio": ""
-    },
-    {
-     "puerto": "Cartagena - Contecar",
-     "buque": "SEASPAN FUZHOU",
-     "eta": "2026-12-24T22:00",
-     "etd": "2026-12-25T15:00",
-     "estado": "Anunciado",
-     "viaje": "61031",
-     "linea": "NAVEMAR SAS",
      "servicio": ""
     },
     {
@@ -403,11 +353,11 @@
     },
     {
      "puerto": "Cartagena - Contecar",
-     "buque": "KUALA LUMPUR EXPRESS",
-     "eta": "2026-12-25T04:00",
-     "etd": "2026-12-31T12:05",
+     "buque": "SEASPAN FUZHOU",
+     "eta": "2026-12-25T06:00",
+     "etd": "2026-12-25T14:30",
      "estado": "Anunciado",
-     "viaje": "60848",
+     "viaje": "61031",
      "linea": "NAVEMAR SAS",
      "servicio": ""
     },
@@ -415,7 +365,7 @@
      "puerto": "Cartagena - Contecar",
      "buque": "AS STINE",
      "eta": "2026-12-25T12:10",
-     "etd": "2026-12-26T20:00",
+     "etd": "2026-12-26T20:14",
      "estado": "Anunciado",
      "viaje": "60625",
      "linea": "GERLEINCO SAS",
@@ -429,6 +379,16 @@
      "estado": "Anunciado",
      "viaje": "60930",
      "linea": "FRONTIER AGENCIA MARITIMA S.A.",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "KUALA LUMPUR EXPRESS",
+     "eta": "2026-12-26T04:00",
+     "etd": "2026-12-31T00:20",
+     "estado": "Anunciado",
+     "viaje": "60848",
+     "linea": "NAVEMAR SAS",
      "servicio": ""
     },
     {
@@ -455,7 +415,7 @@
      "puerto": "Cartagena - Contecar",
      "buque": "MSC UNIFIC VI",
      "eta": "2026-12-26T10:00",
-     "etd": "2026-12-28T00:00",
+     "etd": "2026-12-28T01:00",
      "estado": "Anunciado",
      "viaje": "61045",
      "linea": "MEDITERRANEAN SHIPPING COMPANY COLOMBIA S.A.",
@@ -465,7 +425,7 @@
      "puerto": "Cartagena - Contecar",
      "buque": "NAVIOS CONSTELLATION",
      "eta": "2026-12-26T19:00",
-     "etd": "2026-12-27T16:00",
+     "etd": "2026-12-27T19:00",
      "estado": "Anunciado",
      "viaje": "60852",
      "linea": "NAVEMAR SAS",
@@ -475,7 +435,7 @@
      "puerto": "Cartagena - Contecar",
      "buque": "LITTLE EMMA",
      "eta": "2026-12-27T09:00",
-     "etd": "2026-12-31T06:00",
+     "etd": "2026-12-29T12:00",
      "estado": "Anunciado",
      "viaje": "60895",
      "linea": "NAVEMAR SAS",
@@ -485,7 +445,7 @@
      "puerto": "Cartagena - Contecar",
      "buque": "PORT EVERGLADES EXPRESS",
      "eta": "2026-12-27T12:00",
-     "etd": "2026-12-28T06:00",
+     "etd": "2026-12-28T08:00",
      "estado": "Anunciado",
      "viaje": "60948",
      "linea": "NAVEMAR SAS",
@@ -505,7 +465,7 @@
      "puerto": "Cartagena - Contecar",
      "buque": "PATMOS EXPRESS",
      "eta": "2026-12-27T15:00",
-     "etd": "2026-12-28T11:00",
+     "etd": "2026-12-28T18:00",
      "estado": "Anunciado",
      "viaje": "61055",
      "linea": "NAVEMAR SAS",
@@ -515,16 +475,46 @@
      "puerto": "Cartagena - Contecar",
      "buque": "JULIANA",
      "eta": "2026-12-27T17:30",
-     "etd": "2026-12-30T23:00",
+     "etd": "2026-12-30T21:00",
      "estado": "Anunciado",
      "viaje": "61060",
      "linea": "FRONTIER AGENCIA MARITIMA S.A.",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "GUAYAQUIL EXPRESS",
+     "eta": "2026-12-28T07:00",
+     "etd": "2026-12-29T22:00",
+     "estado": "Anunciado",
+     "viaje": "60946",
+     "linea": "NAVEMAR SAS",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "NOAH",
+     "eta": "2026-12-28T10:00",
+     "etd": "2026-12-29T12:00",
+     "estado": "Anunciado",
+     "viaje": "61064",
+     "linea": "AGENCIA MARITIMA ALTAMAR LTDA",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "GEMLIK EXPRESS",
+     "eta": "2026-12-28T16:00",
+     "etd": "2026-12-29T13:00",
+     "estado": "Anunciado",
+     "viaje": "60949",
+     "linea": "NAVEMAR SAS",
      "servicio": ""
     }
    ]
   },
   "aguadulce": {
-   "actualizado": "2026-12-24T11:36",
+   "actualizado": "2026-12-24T18:02",
    "error": null,
    "buques": [
     {
@@ -900,9 +890,19 @@
    ]
   },
   "sprbun": {
-   "actualizado": "2026-12-24T11:36",
+   "actualizado": "2026-12-24T18:02",
    "error": null,
    "buques": [
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "GINGA HAMMERHEAD",
+     "eta": "2026-12-24T09:00",
+     "etd": null,
+     "estado": "Atracado",
+     "viaje": "",
+     "linea": "",
+     "servicio": "CHA"
+    },
     {
      "puerto": "Buenaventura - SPRBUN",
      "buque": "KARVUNA",
@@ -972,16 +972,6 @@
      "viaje": "",
      "linea": "",
      "servicio": "CG"
-    },
-    {
-     "puerto": "Buenaventura - SPRBUN",
-     "buque": "GINGA HAMMERHEAD",
-     "eta": "2026-12-24T09:00",
-     "etd": null,
-     "estado": "Anunciado",
-     "viaje": "",
-     "linea": "",
-     "servicio": "CHA"
     },
     {
      "puerto": "Buenaventura - SPRBUN",
