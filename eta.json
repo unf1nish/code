@@ -307,7 +307,7 @@
    ]
   },
   "contecar": {
-   "actualizado": "2026-12-25T01:21",
+   "actualizado": "2026-12-25T11:39",
    "error": "solo la primera página",
    "parcial": true,
    "buques": [
@@ -323,19 +323,9 @@
     },
     {
      "puerto": "Cartagena - Contecar",
-     "buque": "TINOS EXPRESS",
-     "eta": "2026-12-25T01:00",
-     "etd": "2026-12-26T05:00",
-     "estado": "Anunciado",
-     "viaje": "60899",
-     "linea": "NAVEMAR SAS",
-     "servicio": ""
-    },
-    {
-     "puerto": "Cartagena - Contecar",
      "buque": "MAERSK CHAMBAL",
      "eta": "2026-12-25T03:00",
-     "etd": "2026-12-26T18:00",
+     "etd": "2026-12-26T20:00",
      "estado": "Anunciado",
      "viaje": "60618",
      "linea": "GERLEINCO SAS",
@@ -353,19 +343,9 @@
     },
     {
      "puerto": "Cartagena - Contecar",
-     "buque": "SEASPAN FUZHOU",
-     "eta": "2026-12-25T06:00",
-     "etd": "2026-12-25T14:30",
-     "estado": "Anunciado",
-     "viaje": "61031",
-     "linea": "NAVEMAR SAS",
-     "servicio": ""
-    },
-    {
-     "puerto": "Cartagena - Contecar",
      "buque": "AS STINE",
      "eta": "2026-12-25T12:10",
-     "etd": "2026-12-26T21:45",
+     "etd": "2026-12-26T20:15",
      "estado": "Anunciado",
      "viaje": "60625",
      "linea": "GERLEINCO SAS",
@@ -379,16 +359,6 @@
      "estado": "Anunciado",
      "viaje": "60930",
      "linea": "FRONTIER AGENCIA MARITIMA S.A.",
-     "servicio": ""
-    },
-    {
-     "puerto": "Cartagena - Contecar",
-     "buque": "KUALA LUMPUR EXPRESS",
-     "eta": "2026-12-26T04:00",
-     "etd": "2026-12-31T00:20",
-     "estado": "Anunciado",
-     "viaje": "60848",
-     "linea": "NAVEMAR SAS",
      "servicio": ""
     },
     {
@@ -510,11 +480,41 @@
      "viaje": "60949",
      "linea": "NAVEMAR SAS",
      "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "CMA CGM ESTELLE",
+     "eta": "2026-12-28T18:18",
+     "etd": "2027-01-01T22:20",
+     "estado": "Anunciado",
+     "viaje": "60738",
+     "linea": "FRONTIER AGENCIA MARITIMA S.A.",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "SPIRIT OF MELBOURNE",
+     "eta": "2026-12-28T22:22",
+     "etd": "2026-12-29T05:00",
+     "estado": "Anunciado",
+     "viaje": "60417",
+     "linea": "GERLEINCO SAS",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "AS SAMANTA",
+     "eta": "2026-12-29T05:00",
+     "etd": "2026-12-30T03:00",
+     "estado": "Anunciado",
+     "viaje": "60622",
+     "linea": "GERLEINCO SAS",
+     "servicio": ""
     }
    ]
   },
   "aguadulce": {
-   "actualizado": "2026-12-25T01:21",
+   "actualizado": "2026-12-25T11:39",
    "error": null,
    "buques": [
     {
@@ -876,32 +876,22 @@
      "viaje": "AC1020W19 · visita 2612IGUACU",
      "linea": "CMA",
      "servicio": "ACSA 1"
-    },
-    {
-     "puerto": "Buenaventura - Aguadulce",
-     "buque": "YANTIAN",
-     "eta": "2026-12-15T09:30",
-     "etd": "2026-12-17T06:00",
-     "estado": "Zarpado",
-     "viaje": "134 · visita 2612YANTIA",
-     "linea": "COS",
-     "servicio": "WSA5"
     }
    ]
   },
   "sprbun": {
-   "actualizado": "2026-12-25T01:21",
+   "actualizado": "2026-12-25T11:39",
    "error": null,
    "buques": [
     {
      "puerto": "Buenaventura - SPRBUN",
-     "buque": "GINGA HAMMERHEAD",
-     "eta": "2026-12-24T09:00",
+     "buque": "MSC LELLA",
+     "eta": "2026-12-24T14:00",
      "etd": null,
      "estado": "Atracado",
      "viaje": "",
-     "linea": "",
-     "servicio": "CHA"
+     "linea": "MSC, HMM, ONE, HLC",
+     "servicio": "NAS"
     },
     {
      "puerto": "Buenaventura - SPRBUN",
@@ -975,16 +965,6 @@
     },
     {
      "puerto": "Buenaventura - SPRBUN",
-     "buque": "MSC LELLA",
-     "eta": "2026-12-24T14:00",
-     "etd": null,
-     "estado": "Anunciado",
-     "viaje": "",
-     "linea": "MSC, HMM, ONE, HLC",
-     "servicio": "NAS"
-    },
-    {
-     "puerto": "Buenaventura - SPRBUN",
      "buque": "CMA CGM CARL ANTOINE",
      "eta": "2026-12-26T03:30",
      "etd": null,
@@ -1006,7 +986,7 @@
     {
      "puerto": "Buenaventura - SPRBUN",
      "buque": "RDO ACE",
-     "eta": "2026-12-26T14:00",
+     "eta": "2026-12-26T16:00",
      "etd": null,
      "estado": "Anunciado",
      "viaje": "",
