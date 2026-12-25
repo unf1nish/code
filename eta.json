@@ -2,7 +2,7 @@
  "fuentes": {
   "antioquia": {
    "actualizado": "2026-12-24T18:02",
-   "error": null,
+   "error": "se esperaban 3 tablas y hay 0",
    "buques": [
     {
      "puerto": "Urabá - Puerto Antioquia",
@@ -307,7 +307,7 @@
    ]
   },
   "contecar": {
-   "actualizado": "2026-12-24T18:02",
+   "actualizado": "2026-12-25T01:21",
    "error": "solo la primera página",
    "parcial": true,
    "buques": [
@@ -365,7 +365,7 @@
      "puerto": "Cartagena - Contecar",
      "buque": "AS STINE",
      "eta": "2026-12-25T12:10",
-     "etd": "2026-12-26T20:14",
+     "etd": "2026-12-26T21:45",
      "estado": "Anunciado",
      "viaje": "60625",
      "linea": "GERLEINCO SAS",
@@ -405,7 +405,7 @@
      "puerto": "Cartagena - Contecar",
      "buque": "SL HAWK",
      "eta": "2026-12-26T04:00",
-     "etd": "2026-12-27T08:00",
+     "etd": "2026-12-27T09:40",
      "estado": "Anunciado",
      "viaje": "61094",
      "linea": "AGUNSA COLOMBIA S.A.S",
@@ -514,7 +514,7 @@
    ]
   },
   "aguadulce": {
-   "actualizado": "2026-12-24T18:02",
+   "actualizado": "2026-12-25T01:21",
    "error": null,
    "buques": [
     {
@@ -890,7 +890,7 @@
    ]
   },
   "sprbun": {
-   "actualizado": "2026-12-24T18:02",
+   "actualizado": "2026-12-25T01:21",
    "error": null,
    "buques": [
     {
