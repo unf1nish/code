@@ -1,39 +1,9 @@
 {
  "fuentes": {
   "antioquia": {
-   "actualizado": "2026-12-24T18:02",
-   "error": "se esperaban 3 tablas y hay 0",
+   "actualizado": "2026-12-25T18:01",
+   "error": null,
    "buques": [
-    {
-     "puerto": "Urabá - Puerto Antioquia",
-     "buque": "AVIONA",
-     "eta": "2026-12-25T04:00",
-     "etd": "2027-01-01T10:00",
-     "estado": "Anunciado",
-     "viaje": "AVNA-0001",
-     "linea": "LBH",
-     "servicio": "CHARTER"
-    },
-    {
-     "puerto": "Urabá - Puerto Antioquia",
-     "buque": "MSC CALIDRIS III",
-     "eta": "2026-12-24T09:00",
-     "etd": "2026-12-25T02:00",
-     "estado": "Anunciado",
-     "viaje": "MSCA-0030",
-     "linea": "TURBADUANA",
-     "servicio": "TURBOFEEDE"
-    },
-    {
-     "puerto": "Urabá - Puerto Antioquia",
-     "buque": "CMA CGM TENERE",
-     "eta": "2026-12-24T15:00",
-     "etd": "2026-12-25T20:00",
-     "estado": "Anunciado",
-     "viaje": "CCTE-0002",
-     "linea": "AGP",
-     "servicio": "PEX2"
-    },
     {
      "puerto": "Urabá - Puerto Antioquia",
      "buque": "CMA CGM WISDOM",
@@ -43,16 +13,6 @@
      "viaje": "CCWI-0006",
      "linea": "AGP",
      "servicio": "MEDCARIB"
-    },
-    {
-     "puerto": "Urabá - Puerto Antioquia",
-     "buque": "DOLE EUROPA",
-     "eta": "2026-12-25T12:00",
-     "etd": "2026-12-26T18:00",
-     "estado": "Anunciado",
-     "viaje": "DLEU-0004",
-     "linea": "TURBADUANA",
-     "servicio": "NEUF"
     },
     {
      "puerto": "Urabá - Puerto Antioquia",
@@ -136,13 +96,133 @@
     },
     {
      "puerto": "Urabá - Puerto Antioquia",
+     "buque": "CMA CGM IMAGINATION",
+     "eta": "2027-01-02T04:00",
+     "etd": "2027-01-02T12:00",
+     "estado": "Anunciado",
+     "viaje": "CCIM-0006",
+     "linea": "AGP",
+     "servicio": "MEDCARIB"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "POLAR COSTA RICA",
+     "eta": "2027-01-02T09:00",
+     "etd": "2027-01-02T22:00",
+     "estado": "Anunciado",
+     "viaje": "POCR-0017",
+     "linea": "TURBADUANA",
+     "servicio": "NAE"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "THOR MERCURY",
+     "eta": "2027-01-02T18:00",
+     "etd": "2027-01-07T10:00",
+     "estado": "Anunciado",
+     "viaje": "THME-0001",
+     "linea": "DEEP BLUE",
+     "servicio": "CHARTER"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "CMA CGM FRANCOISE SAGAN",
+     "eta": "2027-01-02T22:00",
+     "etd": "2027-01-03T08:00",
+     "estado": "Anunciado",
+     "viaje": "CCFR-0008",
+     "linea": "AGP",
+     "servicio": "BRASEXN"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "CMA CGM QUELIMANE",
+     "eta": "2027-01-03T04:00",
+     "etd": "2027-01-04T00:00",
+     "estado": "Anunciado",
+     "viaje": "CCQU-0001",
+     "linea": "AGP",
+     "servicio": "ECMA"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "CMA CGM PLATON",
+     "eta": "2027-01-03T12:00",
+     "etd": "2027-01-03T23:00",
+     "estado": "Anunciado",
+     "viaje": "CCPL-0005",
+     "linea": "AGP",
+     "servicio": "YUKA"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "CMA CGM ZINGARO",
+     "eta": "2027-01-04T06:00",
+     "etd": "2027-01-04T16:00",
+     "estado": "Anunciado",
+     "viaje": "CCZI-0007",
+     "linea": "AGP",
+     "servicio": "PCRFXL"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "CMA CGM RABELAIS",
+     "eta": "2027-01-04T19:00",
+     "etd": "2027-01-05T19:00",
+     "estado": "Anunciado",
+     "viaje": "CCRA-0008",
+     "linea": "AGP",
+     "servicio": "BRASEXS"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "AVIONA",
+     "eta": "2026-12-25T04:00",
+     "etd": "2027-01-01T10:00",
+     "estado": "Atracado",
+     "viaje": "AVNA-0001",
+     "linea": "LBH",
+     "servicio": "CHARTER"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "CMA CGM TENERE",
+     "eta": "2026-12-24T15:00",
+     "etd": "2026-12-25T20:00",
+     "estado": "Atracado",
+     "viaje": "CCTE-0002",
+     "linea": "AGP",
+     "servicio": "PEX2"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "DOLE EUROPA",
+     "eta": "2026-12-25T12:00",
+     "etd": "2026-12-26T18:00",
+     "estado": "Atracado",
+     "viaje": "DLEU-0004",
+     "linea": "TURBADUANA",
+     "servicio": "NEUF"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
      "buque": "CALA PEDRA",
      "eta": "2026-12-23T15:30",
      "etd": "2026-12-25T12:00",
-     "estado": "Atracado",
+     "estado": "Zarpado",
      "viaje": "CPDR-0005",
      "linea": "TURBADUANA",
      "servicio": "CAM"
+    },
+    {
+     "puerto": "Urabá - Puerto Antioquia",
+     "buque": "MSC CALIDRIS III",
+     "eta": "2026-12-24T09:00",
+     "etd": "2026-12-25T02:00",
+     "estado": "Zarpado",
+     "viaje": "MSCA-0030",
+     "linea": "TURBADUANA",
+     "servicio": "TURBOFEEDE"
     },
     {
      "puerto": "Urabá - Puerto Antioquia",
@@ -286,16 +366,6 @@
     },
     {
      "puerto": "Urabá - Puerto Antioquia",
-     "buque": "STAR FIRST",
-     "eta": "2026-12-15T00:00",
-     "etd": "2026-12-16T18:00",
-     "estado": "Zarpado",
-     "viaje": "STFT-0005",
-     "linea": "TURBADUANA",
-     "servicio": "CARIBANEX"
-    },
-    {
-     "puerto": "Urabá - Puerto Antioquia",
      "buque": "ASTURA",
      "eta": "2029-11-19T18:00",
      "etd": "2026-11-26T18:00",
@@ -307,7 +377,7 @@
    ]
   },
   "contecar": {
-   "actualizado": "2026-12-25T11:39",
+   "actualizado": "2026-12-25T18:01",
    "error": "solo la primera página",
    "parcial": true,
    "buques": [
@@ -323,8 +393,28 @@
     },
     {
      "puerto": "Cartagena - Contecar",
-     "buque": "MAERSK CHAMBAL",
+     "buque": "NEWYORKER",
      "eta": "2026-12-25T03:00",
+     "etd": "2027-01-02T10:00",
+     "estado": "Anunciado",
+     "viaje": "60804",
+     "linea": "GERLEINCO SAS",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "X-PRESS NETRAVATI",
+     "eta": "2026-12-25T19:00",
+     "etd": "2026-12-27T00:00",
+     "estado": "Anunciado",
+     "viaje": "60930",
+     "linea": "FRONTIER AGENCIA MARITIMA S.A.",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "MAERSK CHAMBAL",
+     "eta": "2026-12-25T20:00",
      "etd": "2026-12-26T20:00",
      "estado": "Anunciado",
      "viaje": "60618",
@@ -333,39 +423,9 @@
     },
     {
      "puerto": "Cartagena - Contecar",
-     "buque": "NEWYORKER",
-     "eta": "2026-12-25T03:00",
-     "etd": "2027-01-02T20:40",
-     "estado": "Anunciado",
-     "viaje": "60804",
-     "linea": "GERLEINCO SAS",
-     "servicio": ""
-    },
-    {
-     "puerto": "Cartagena - Contecar",
-     "buque": "AS STINE",
-     "eta": "2026-12-25T12:10",
-     "etd": "2026-12-26T20:15",
-     "estado": "Anunciado",
-     "viaje": "60625",
-     "linea": "GERLEINCO SAS",
-     "servicio": ""
-    },
-    {
-     "puerto": "Cartagena - Contecar",
-     "buque": "X-PRESS NETRAVATI",
-     "eta": "2026-12-25T19:00",
-     "etd": "2026-12-26T21:00",
-     "estado": "Anunciado",
-     "viaje": "60930",
-     "linea": "FRONTIER AGENCIA MARITIMA S.A.",
-     "servicio": ""
-    },
-    {
-     "puerto": "Cartagena - Contecar",
      "buque": "CAPE SKAGEN",
      "eta": "2026-12-26T04:00",
-     "etd": "2026-12-27T00:00",
+     "etd": "2026-12-27T01:00",
      "estado": "Anunciado",
      "viaje": "60945",
      "linea": "NAVEMAR SAS",
@@ -375,7 +435,7 @@
      "puerto": "Cartagena - Contecar",
      "buque": "SL HAWK",
      "eta": "2026-12-26T04:00",
-     "etd": "2026-12-27T09:40",
+     "etd": "2026-12-27T08:00",
      "estado": "Anunciado",
      "viaje": "61094",
      "linea": "AGUNSA COLOMBIA S.A.S",
@@ -385,7 +445,7 @@
      "puerto": "Cartagena - Contecar",
      "buque": "MSC UNIFIC VI",
      "eta": "2026-12-26T10:00",
-     "etd": "2026-12-28T01:00",
+     "etd": "2026-12-28T02:00",
      "estado": "Anunciado",
      "viaje": "61045",
      "linea": "MEDITERRANEAN SHIPPING COMPANY COLOMBIA S.A.",
@@ -395,7 +455,7 @@
      "puerto": "Cartagena - Contecar",
      "buque": "NAVIOS CONSTELLATION",
      "eta": "2026-12-26T19:00",
-     "etd": "2026-12-27T19:00",
+     "etd": "2026-12-27T20:00",
      "estado": "Anunciado",
      "viaje": "60852",
      "linea": "NAVEMAR SAS",
@@ -403,19 +463,9 @@
     },
     {
      "puerto": "Cartagena - Contecar",
-     "buque": "LITTLE EMMA",
-     "eta": "2026-12-27T09:00",
-     "etd": "2026-12-29T12:00",
-     "estado": "Anunciado",
-     "viaje": "60895",
-     "linea": "NAVEMAR SAS",
-     "servicio": ""
-    },
-    {
-     "puerto": "Cartagena - Contecar",
      "buque": "PORT EVERGLADES EXPRESS",
      "eta": "2026-12-27T12:00",
-     "etd": "2026-12-28T08:00",
+     "etd": "2026-12-28T16:00",
      "estado": "Anunciado",
      "viaje": "60948",
      "linea": "NAVEMAR SAS",
@@ -433,16 +483,6 @@
     },
     {
      "puerto": "Cartagena - Contecar",
-     "buque": "PATMOS EXPRESS",
-     "eta": "2026-12-27T15:00",
-     "etd": "2026-12-28T18:00",
-     "estado": "Anunciado",
-     "viaje": "61055",
-     "linea": "NAVEMAR SAS",
-     "servicio": ""
-    },
-    {
-     "puerto": "Cartagena - Contecar",
      "buque": "JULIANA",
      "eta": "2026-12-27T17:30",
      "etd": "2026-12-30T21:00",
@@ -453,9 +493,19 @@
     },
     {
      "puerto": "Cartagena - Contecar",
+     "buque": "LITTLE EMMA",
+     "eta": "2026-12-27T18:00",
+     "etd": "2026-12-30T18:00",
+     "estado": "Anunciado",
+     "viaje": "60895",
+     "linea": "NAVEMAR SAS",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
      "buque": "GUAYAQUIL EXPRESS",
-     "eta": "2026-12-28T07:00",
-     "etd": "2026-12-29T22:00",
+     "eta": "2026-12-27T18:00",
+     "etd": "2026-12-28T23:00",
      "estado": "Anunciado",
      "viaje": "60946",
      "linea": "NAVEMAR SAS",
@@ -469,6 +519,16 @@
      "estado": "Anunciado",
      "viaje": "61064",
      "linea": "AGENCIA MARITIMA ALTAMAR LTDA",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "PATMOS EXPRESS",
+     "eta": "2026-12-28T15:00",
+     "etd": "2026-12-29T11:00",
+     "estado": "Anunciado",
+     "viaje": "61055",
+     "linea": "NAVEMAR SAS",
      "servicio": ""
     },
     {
@@ -505,16 +565,26 @@
      "puerto": "Cartagena - Contecar",
      "buque": "AS SAMANTA",
      "eta": "2026-12-29T05:00",
-     "etd": "2026-12-30T03:00",
+     "etd": "2027-01-02T17:00",
      "estado": "Anunciado",
      "viaje": "60622",
      "linea": "GERLEINCO SAS",
+     "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "SALVADOR EXPRESS",
+     "eta": "2026-12-29T08:00",
+     "etd": "2026-12-30T08:00",
+     "estado": "Anunciado",
+     "viaje": "60950",
+     "linea": "NAVEMAR SAS",
      "servicio": ""
     }
    ]
   },
   "aguadulce": {
-   "actualizado": "2026-12-25T11:39",
+   "actualizado": "2026-12-25T18:01",
    "error": null,
    "buques": [
     {
@@ -839,16 +909,6 @@
     },
     {
      "puerto": "Buenaventura - Aguadulce",
-     "buque": "EA CHAGRES",
-     "eta": "2026-12-15T18:00",
-     "etd": "2026-12-16T10:00",
-     "estado": "Cancelado",
-     "viaje": "26050N · visita 2612CHAGRE",
-     "linea": "XPF",
-     "servicio": "XPRESS FEEDERS"
-    },
-    {
-     "puerto": "Buenaventura - Aguadulce",
      "buque": "CMA CGM",
      "eta": "2026-12-20T16:15",
      "etd": "2026-12-21T12:30",
@@ -880,7 +940,7 @@
    ]
   },
   "sprbun": {
-   "actualizado": "2026-12-25T11:39",
+   "actualizado": "2026-12-25T18:01",
    "error": null,
    "buques": [
     {
@@ -912,16 +972,6 @@
      "viaje": "",
      "linea": "",
      "servicio": "AC1"
-    },
-    {
-     "puerto": "Buenaventura - SPRBUN",
-     "buque": "SUNRISE QUEEN",
-     "eta": "2026-12-15T13:00",
-     "etd": null,
-     "estado": "Anunciado",
-     "viaje": "",
-     "linea": "",
-     "servicio": "CG"
     },
     {
      "puerto": "Buenaventura - SPRBUN",
