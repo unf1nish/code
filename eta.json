@@ -2,7 +2,7 @@
  "fuentes": {
   "antioquia": {
    "actualizado": "2026-12-25T18:01",
-   "error": null,
+   "error": "se esperaban 3 tablas y hay 0",
    "buques": [
     {
      "puerto": "Urabá - Puerto Antioquia",
@@ -377,7 +377,7 @@
    ]
   },
   "contecar": {
-   "actualizado": "2026-12-25T18:01",
+   "actualizado": "2026-12-26T01:08",
    "error": "solo la primera página",
    "parcial": true,
    "buques": [
@@ -405,20 +405,10 @@
      "puerto": "Cartagena - Contecar",
      "buque": "X-PRESS NETRAVATI",
      "eta": "2026-12-25T19:00",
-     "etd": "2026-12-27T00:00",
+     "etd": "2026-12-26T22:00",
      "estado": "Anunciado",
      "viaje": "60930",
      "linea": "FRONTIER AGENCIA MARITIMA S.A.",
-     "servicio": ""
-    },
-    {
-     "puerto": "Cartagena - Contecar",
-     "buque": "MAERSK CHAMBAL",
-     "eta": "2026-12-25T20:00",
-     "etd": "2026-12-26T20:00",
-     "estado": "Anunciado",
-     "viaje": "60618",
-     "linea": "GERLEINCO SAS",
      "servicio": ""
     },
     {
@@ -435,7 +425,7 @@
      "puerto": "Cartagena - Contecar",
      "buque": "SL HAWK",
      "eta": "2026-12-26T04:00",
-     "etd": "2026-12-27T08:00",
+     "etd": "2026-12-27T04:59",
      "estado": "Anunciado",
      "viaje": "61094",
      "linea": "AGUNSA COLOMBIA S.A.S",
@@ -455,7 +445,7 @@
      "puerto": "Cartagena - Contecar",
      "buque": "NAVIOS CONSTELLATION",
      "eta": "2026-12-26T19:00",
-     "etd": "2026-12-27T20:00",
+     "etd": "2026-12-27T16:00",
      "estado": "Anunciado",
      "viaje": "60852",
      "linea": "NAVEMAR SAS",
@@ -580,11 +570,21 @@
      "viaje": "60950",
      "linea": "NAVEMAR SAS",
      "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "GREEN STAR",
+     "eta": "2026-12-29T10:00",
+     "etd": "2026-12-29T23:00",
+     "estado": "Anunciado",
+     "viaje": "61249",
+     "linea": "AGENCIA MARITIMA PEREZ Y CIA S.A.S",
+     "servicio": ""
     }
    ]
   },
   "aguadulce": {
-   "actualizado": "2026-12-25T18:01",
+   "actualizado": "2026-12-26T01:08",
    "error": null,
    "buques": [
     {
@@ -940,7 +940,7 @@
    ]
   },
   "sprbun": {
-   "actualizado": "2026-12-25T18:01",
+   "actualizado": "2026-12-26T01:08",
    "error": null,
    "buques": [
     {
