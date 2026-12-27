@@ -1,8 +1,8 @@
 {
  "fuentes": {
   "antioquia": {
-   "actualizado": "2026-12-26T14:27",
-   "error": "se esperaban 3 tablas y hay 0",
+   "actualizado": "2026-12-27T05:28",
+   "error": null,
    "buques": [
     {
      "puerto": "Urabá - Puerto Antioquia",
@@ -326,16 +326,6 @@
     },
     {
      "puerto": "Urabá - Puerto Antioquia",
-     "buque": "CALA PULA",
-     "eta": "2026-12-16T16:00",
-     "etd": "2026-12-18T12:00",
-     "estado": "Zarpado",
-     "viaje": "CPLA-0004",
-     "linea": "NAVES Y SERVICIOS",
-     "servicio": "CAM"
-    },
-    {
-     "puerto": "Urabá - Puerto Antioquia",
      "buque": "MSC CALIDRIS III",
      "eta": "2026-12-17T08:00",
      "etd": "2026-12-18T03:00",
@@ -343,16 +333,6 @@
      "viaje": "MSCA-0029",
      "linea": "TURBADUANA",
      "servicio": "TURBOFEEDE"
-    },
-    {
-     "puerto": "Urabá - Puerto Antioquia",
-     "buque": "MAERSK MONTE ROSA",
-     "eta": "2026-12-16T15:30",
-     "etd": "2026-12-17T10:00",
-     "estado": "Zarpado",
-     "viaje": "MMRO-0005",
-     "linea": "TURBADUANA",
-     "servicio": "CAX"
     },
     {
      "puerto": "Urabá - Puerto Antioquia",
@@ -367,7 +347,7 @@
    ]
   },
   "contecar": {
-   "actualizado": "2026-12-26T19:54",
+   "actualizado": "2026-12-27T05:28",
    "error": "solo la primera página",
    "parcial": true,
    "buques": [
@@ -395,20 +375,10 @@
      "puerto": "Cartagena - Contecar",
      "buque": "MSC UNIFIC VI",
      "eta": "2026-12-26T10:00",
-     "etd": "2026-12-28T04:00",
+     "etd": "2026-12-28T11:00",
      "estado": "Anunciado",
      "viaje": "61045",
      "linea": "MEDITERRANEAN SHIPPING COMPANY COLOMBIA S.A.",
-     "servicio": ""
-    },
-    {
-     "puerto": "Cartagena - Contecar",
-     "buque": "NAVIOS CONSTELLATION",
-     "eta": "2026-12-26T20:30",
-     "etd": "2026-12-27T16:00",
-     "estado": "Anunciado",
-     "viaje": "60852",
-     "linea": "NAVEMAR SAS",
      "servicio": ""
     },
     {
@@ -425,7 +395,7 @@
      "puerto": "Cartagena - Contecar",
      "buque": "MSC MAGNUM VII",
      "eta": "2026-12-27T14:00",
-     "etd": "2026-12-29T00:00",
+     "etd": "2026-12-29T07:00",
      "estado": "Anunciado",
      "viaje": "60647",
      "linea": "MEDITERRANEAN SHIPPING COMPANY COLOMBIA S.A.",
@@ -445,7 +415,7 @@
      "puerto": "Cartagena - Contecar",
      "buque": "NOAH",
      "eta": "2026-12-28T10:00",
-     "etd": "2026-12-29T13:00",
+     "etd": "2026-12-29T16:30",
      "estado": "Anunciado",
      "viaje": "61064",
      "linea": "AGENCIA MARITIMA ALTAMAR LTDA",
@@ -455,7 +425,7 @@
      "puerto": "Cartagena - Contecar",
      "buque": "PATMOS EXPRESS",
      "eta": "2026-12-28T15:00",
-     "etd": "2026-12-29T11:00",
+     "etd": "2026-12-29T19:50",
      "estado": "Anunciado",
      "viaje": "61055",
      "linea": "NAVEMAR SAS",
@@ -515,7 +485,7 @@
      "puerto": "Cartagena - Contecar",
      "buque": "SALVADOR EXPRESS",
      "eta": "2026-12-29T08:00",
-     "etd": "2026-12-30T09:00",
+     "etd": "2026-12-30T12:30",
      "estado": "Anunciado",
      "viaje": "60950",
      "linea": "NAVEMAR SAS",
@@ -570,11 +540,21 @@
      "viaje": "61060",
      "linea": "FRONTIER AGENCIA MARITIMA S.A.",
      "servicio": ""
+    },
+    {
+     "puerto": "Cartagena - Contecar",
+     "buque": "CAPE SCOTT",
+     "eta": "2026-12-30T18:00",
+     "etd": "2027-01-01T03:00",
+     "estado": "Anunciado",
+     "viaje": "60951",
+     "linea": "NAVEMAR SAS",
+     "servicio": ""
     }
    ]
   },
   "aguadulce": {
-   "actualizado": "2026-12-26T19:54",
+   "actualizado": "2026-12-27T05:28",
    "error": null,
    "buques": [
     {
@@ -889,16 +869,6 @@
     },
     {
      "puerto": "Buenaventura - Aguadulce",
-     "buque": "OOCL GENOA",
-     "eta": "2026-12-17T00:00",
-     "etd": "2026-12-18T09:00",
-     "estado": "Cancelado",
-     "viaje": "084W · visita 2612OOLGEN",
-     "linea": "OOL",
-     "servicio": "WSA5"
-    },
-    {
-     "puerto": "Buenaventura - Aguadulce",
      "buque": "CMA CGM",
      "eta": "2026-12-20T16:15",
      "etd": "2026-12-21T12:30",
@@ -930,9 +900,19 @@
    ]
   },
   "sprbun": {
-   "actualizado": "2026-12-26T19:54",
+   "actualizado": "2026-12-27T05:28",
    "error": null,
    "buques": [
+    {
+     "puerto": "Buenaventura - SPRBUN",
+     "buque": "RDO ACE",
+     "eta": "2026-12-26T16:00",
+     "etd": null,
+     "estado": "Atracado",
+     "viaje": "",
+     "linea": "ONE, MSC, HLC, HMM",
+     "servicio": "X3N"
+    },
     {
      "puerto": "Buenaventura - SPRBUN",
      "buque": "CMA CGM CARL ANTOINE",
@@ -1002,16 +982,6 @@
      "viaje": "",
      "linea": "",
      "servicio": "CG"
-    },
-    {
-     "puerto": "Buenaventura - SPRBUN",
-     "buque": "RDO ACE",
-     "eta": "2026-12-26T16:00",
-     "etd": null,
-     "estado": "Anunciado",
-     "viaje": "",
-     "linea": "ONE, MSC, HLC, HMM",
-     "servicio": "X3N"
     },
     {
      "puerto": "Buenaventura - SPRBUN",
