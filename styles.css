@@ -424,6 +424,357 @@ footer.note {
   padding: 6px 0 2px;
 }
 
+/* ---------- NAVEGACIÓN ENTRE APARTADOS ---------- */
+.head-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-pills {
+  display: flex;
+  gap: 4px;
+  background: rgba(13, 23, 40, 0.55);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+  padding: 3px;
+}
+
+.nav-pills a {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  text-decoration: none;
+  padding: 5px 11px;
+  border-radius: var(--radius-sm);
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.nav-pills a:hover {
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.nav-pills a.is-active {
+  color: #070d18;
+  background: linear-gradient(135deg, var(--brand-amber) 30%, #f97316 100%);
+  font-weight: 600;
+}
+
+/* ---------- APARTADO DE BUQUES (ETA) ---------- */
+.eta-main {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex: 1;
+  min-height: 0;
+}
+
+.eta-main > .block {
+  flex: 1;
+  min-height: 0;
+}
+
+.eta-filters {
+  display: grid;
+  grid-template-columns: minmax(0, 2.2fr) repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.leyenda {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.leyenda .lg {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.68rem;
+  color: var(--ink-muted);
+}
+
+.leyenda .lg::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 2px;
+}
+
+.leyenda .lg-inminente::before { background: var(--brand-magenta); }
+.leyenda .lg-cercana::before { background: var(--brand-amber); }
+
+/* Tabla con scroll propio y cabecera fija */
+.eta-scroll {
+  overflow: auto;
+  flex: 1;
+  min-height: 240px;
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+  background: rgba(8, 16, 28, 0.35);
+}
+
+.eta-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.eta-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.eta-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+}
+
+.eta-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+table.eta-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.78rem;
+}
+
+.eta-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: #101d33;
+  color: var(--ink-secondary);
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  text-align: left;
+  white-space: nowrap;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.eta-table thead th.num-col {
+  text-align: right;
+}
+
+.eta-table th.th-sort {
+  cursor: pointer;
+  user-select: none;
+}
+
+.eta-table th.th-sort:hover {
+  color: var(--ink);
+}
+
+.eta-table th.th-sort::after {
+  content: '';
+  display: inline-block;
+  width: 0;
+  height: 0;
+  margin-left: 5px;
+  vertical-align: middle;
+  border-left: 3.5px solid transparent;
+  border-right: 3.5px solid transparent;
+}
+
+.eta-table th.sort-asc::after {
+  border-bottom: 4px solid var(--brand-blue);
+}
+
+.eta-table th.sort-desc::after {
+  border-top: 4px solid var(--brand-blue);
+}
+
+.eta-table tbody td {
+  padding: 6px 9px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.045);
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.eta-table tbody tr:hover td {
+  background: rgba(25, 44, 73, 0.55);
+}
+
+.eta-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.eta-table td.num-col {
+  text-align: right;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.74rem;
+  color: var(--ink-secondary);
+}
+
+.eta-table td.vacio {
+  color: var(--ink-muted);
+}
+
+.eta-table td.c-nave {
+  font-weight: 600;
+  color: #fff;
+  letter-spacing: 0.01em;
+}
+
+.eta-table td.c-nave .c-detalle {
+  display: block;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 500;
+  font-size: 0.68rem;
+  color: var(--ink-muted);
+  margin-top: 1px;
+  max-width: 280px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.eta-table td.c-sec {
+  color: var(--ink-secondary);
+  max-width: 150px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.eta-table td.c-eta {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.eta-table td.c-eta .c-rel {
+  display: block;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 0.66rem;
+  color: var(--ink-muted);
+  margin-top: 1px;
+}
+
+.eta-table td.eta-inminente {
+  color: var(--brand-magenta);
+  box-shadow: inset 2px 0 0 var(--brand-magenta);
+}
+
+.eta-table td.eta-cercana {
+  color: var(--brand-amber);
+  box-shadow: inset 2px 0 0 var(--brand-amber);
+}
+
+.eta-table td.eta-pasada,
+.eta-table td.eta-pasada .c-rel {
+  color: var(--ink-muted);
+  font-weight: 500;
+}
+
+/* Etiqueta de terminal */
+.tag-term {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 500;
+  padding: 2px 7px;
+  border-radius: var(--radius-sm);
+  background: rgba(8, 16, 28, 0.75);
+  border: 1px solid var(--glass-border);
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+.tag-term.t-antioquia { color: #5eead4; border-color: rgba(94, 234, 212, 0.28); }
+.tag-term.t-contecar  { color: var(--brand-blue); border-color: rgba(56, 189, 248, 0.28); }
+.tag-term.t-sprc      { color: #a78bfa; border-color: rgba(167, 139, 250, 0.28); }
+.tag-term.t-aguadulce { color: var(--brand-amber); border-color: rgba(251, 191, 36, 0.28); }
+.tag-term.t-sprbun    { color: #fb923c; border-color: rgba(251, 146, 60, 0.28); }
+
+/* Insignia de estado */
+.badge {
+  display: inline-block;
+  font-size: 0.66rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 2px 7px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+
+.badge.b-anunciado  { color: var(--brand-blue); background: rgba(56, 189, 248, 0.12); border-color: rgba(56, 189, 248, 0.3); }
+.badge.b-confirmado { color: #5eead4; background: rgba(94, 234, 212, 0.12); border-color: rgba(94, 234, 212, 0.3); }
+.badge.b-atracado   { color: var(--brand-amber); background: rgba(251, 191, 36, 0.12); border-color: rgba(251, 191, 36, 0.3); }
+.badge.b-zarpado    { color: var(--ink-muted); background: rgba(148, 163, 184, 0.1); border-color: rgba(148, 163, 184, 0.22); }
+.badge.b-cancelado  { color: var(--brand-magenta); background: rgba(244, 63, 94, 0.12); border-color: rgba(244, 63, 94, 0.3); }
+
+/* ---------- ESTADO DE LAS FUENTES ---------- */
+.sources {
+  flex-shrink: 0;
+}
+
+.sources-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 6px;
+  padding: 0 2px;
+}
+
+.sources-head h3 {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.02em;
+  margin: 0;
+  color: var(--ink-secondary);
+}
+
+.sources-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.src-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  text-decoration: none;
+  background: rgba(13, 23, 40, 0.6);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+  padding: 6px 11px;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.src-chip:hover {
+  border-color: var(--glass-border-focus);
+  background: rgba(25, 44, 73, 0.7);
+}
+
+.src-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.src-ok .src-dot     { background: #4ade80; box-shadow: 0 0 6px rgba(74, 222, 128, 0.7); }
+.src-falla .src-dot  { background: var(--brand-magenta); box-shadow: 0 0 6px rgba(244, 63, 94, 0.7); }
+.src-enlace .src-dot { background: var(--ink-muted); }
+
+.src-name {
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.src-meta {
+  font-size: 0.68rem;
+  color: var(--ink-muted);
+}
+
 /* ---------- ADAPTACIÓN RESPONSIVA ---------- */
 @media (max-width: 1080px) {
   .dashboard-grid {
@@ -432,6 +783,9 @@ footer.note {
   .results {
     max-height: 320px;
   }
+  .eta-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 720px) {
@@ -439,43 +793,66 @@ footer.note {
     flex-direction: column;
     align-items: flex-start;
   }
+  .head-right {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
   .stat-strip {
     width: 100%;
     justify-content: space-between;
   }
+  .nav-pills {
+    justify-content: center;
+  }
+  .eta-filters {
+    grid-template-columns: 1fr;
+  }
 }
 
-/* ---------- LLEGADA DE BUQUES (eta.html) ---------- */
-.nav-link, .source {
+/* ---------- MARCADOR DE CARTAGENA ---------- */
+.nav-link {
+  display: inline-block;
   color: var(--ink);
   text-decoration: none;
-  font-size: 0.78rem;
   background: rgba(13, 23, 40, 0.55);
   border: 1px solid var(--glass-border);
   border-radius: var(--radius-md);
-  padding: 6px 12px;
+  padding: 3px 10px;
 }
-.nav-link:hover, .source:hover { border-color: var(--glass-border-focus); }
-.eta-controls {
-  display: grid;
-  grid-template-columns: 2fr 1fr 1fr;
-  gap: 6px;
-  margin-bottom: 6px;
-}
-.row .dates { text-align: right; flex-shrink: 0; }
-.row .etd { font-size: 0.68rem; color: var(--ink-muted); }
-.sources { display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 0 4px; }
-.source span { color: var(--ink-muted); font-size: 0.68rem; margin-left: 4px; }
-.source.fail span { color: var(--brand-magenta); }
-main.block { flex: 1; }
-@media (max-width: 720px) {
-  .eta-controls { grid-template-columns: 1fr; }
-}
-.cartagena-help { font-size: 0.76rem; color: var(--ink-secondary); margin: 4px 0; line-height: 2.2; }
+.nav-link:hover { border-color: var(--glass-border-focus); }
+.cartagena-help { font-size: 0.72rem; color: var(--ink-secondary); margin: 6px 2px 0; line-height: 2; }
 .cartagena-help a:not(.nav-link) { color: var(--brand-blue); }
-header.hero-bar, .stat-strip { flex-wrap: wrap; }
+.src-parcial .src-dot { background: var(--brand-amber); }
 
 /* ---------- TRACKING AÉREO (tracking.html) ---------- */
 .row .airline { color: var(--brand-amber); font-weight: 600; text-decoration: none; }
 .row .airline:hover { text-decoration: underline; }
 .row .alt-link { color: var(--brand-blue); margin-right: 8px; }
+
+/* ---------- ANCHOS PEQUEÑOS ---------- */
+header.hero-bar, .head-right, .stat-strip { flex-wrap: wrap; }
+
+/* En celular cada nave es una tarjeta, para que la ETA se vea sin desplazar de lado. */
+@media (max-width: 720px) {
+  .eta-table thead { display: none; }
+  .eta-table, .eta-table tbody { display: block; }
+  .eta-table tbody tr {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    border-bottom: 1px solid var(--glass-border);
+    padding: 4px 0;
+  }
+  .eta-table tbody td { display: block; border: none; padding: 3px 9px; white-space: normal; min-width: 0; }
+  .eta-table td.c-nave { grid-column: 1 / -1; }
+  .eta-table td.num-col { text-align: left; }
+  .eta-table td.c-eta { grid-column: 1 / -1; }
+  .eta-table td.c-eta::before { content: 'ETA '; color: var(--ink-muted); }
+  .eta-table td:nth-child(5)::before { content: 'ETB '; }
+  .eta-table td:nth-child(6)::before { content: 'ETD '; }
+  .eta-table td:nth-child(7)::before { content: 'Cut-off '; }
+  .eta-table td.c-sec { max-width: none; }
+  .eta-table td.vacio { display: none; }
+  .eta-table td.c-eta .c-rel { display: inline; margin-left: 6px; }
+}

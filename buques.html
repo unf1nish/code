@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Llegada de Buques · ETA | ϕ </title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="page">
+
+  <!-- CABECERA -->
+  <header class="hero-bar">
+    <div class="brand-group">
+      <img src="logo.svg" alt="Logotipo Aduanero" class="hero-logo">
+      <div class="brand-text">
+        <div class="eyebrow-row">
+          <span class="stamp-dot"></span>
+          <span>Urabá · Cartagena · Buenaventura</span>
+        </div>
+        <h1 class="title">Llegada de <em>Buques</em></h1>
+      </div>
+    </div>
+
+    <div class="head-right">
+      <nav class="nav-pills">
+        <a href="index.html">Códigos</a>
+        <a href="buques.html" class="is-active" aria-current="page">Buques</a>
+        <a href="tracking.html">Tracking</a>
+      </nav>
+      <div class="stat-strip">
+        <div class="stat">
+          <span class="lbl">Naves</span>
+          <span class="num" id="statNaves">0</span>
+        </div>
+        <div class="stat">
+          <span class="lbl">Próx. 48 h</span>
+          <span class="num" id="stat48">0</span>
+        </div>
+        <div class="stat">
+          <span class="lbl">Terminales</span>
+          <span class="num" id="statTerminales">0</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTENIDO -->
+  <main class="eta-main">
+    <section class="block accent-blue">
+      <div class="block-head">
+        <h2>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M3 17c1.6 0 1.6 1.2 3.2 1.2S7.8 17 9.4 17s1.6 1.2 3.2 1.2S14.2 17 15.8 17s1.6 1.2 3.2 1.2S20.6 17 22 17"/>
+            <path d="M5 14.5V9h9l4 5.5"/><path d="M9.5 9V5.5h3"/>
+          </svg>
+          Itinerario por ETA
+        </h2>
+        <span class="block-note" id="actualizado">Cargando…</span>
+      </div>
+
+      <div class="panel">
+        <div class="controls eta-filters">
+          <div class="field">
+            <svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/>
+            </svg>
+            <input type="text" id="inputNave" placeholder="Buscar nave, viaje, servicio, línea o agencia…" autocomplete="off">
+          </div>
+          <select class="aduana" id="selTerminal" aria-label="Terminal">
+            <option value="TODAS">Todas las terminales</option>
+          </select>
+          <select class="aduana" id="selEstado" aria-label="Estado">
+            <option value="TODOS">Todos los estados</option>
+            <option value="anunciado">Anunciadas</option>
+            <option value="confirmado">Confirmadas</option>
+            <option value="atracado">Atracadas</option>
+            <option value="zarpado">Zarpadas</option>
+            <option value="cancelado">Canceladas</option>
+          </select>
+          <select class="aduana" id="selVentana" aria-label="Ventana de tiempo">
+            <option value="2">Próximas 48 horas</option>
+            <option value="7">Próximos 7 días</option>
+            <option value="15" selected>Próximos 15 días</option>
+            <option value="30">Próximos 30 días</option>
+            <option value="0">Todo el itinerario (incluye zarpadas)</option>
+          </select>
+        </div>
+
+        <div class="meta-row">
+          <span id="metaEta"></span>
+          <span id="leyenda" class="leyenda"></span>
+        </div>
+
+        <div class="eta-scroll" id="etaScroll">
+          <table class="eta-table" id="etaTable">
+            <thead>
+              <tr>
+                <th data-sort="nave" class="th-sort">Nave · viaje · servicio</th>
+                <th data-sort="f" class="th-sort">Terminal</th>
+                <th data-sort="estado" class="th-sort">Estado</th>
+                <th data-sort="eta" class="th-sort num-col">ETA</th>
+                <th class="num-col">ETB</th>
+                <th class="num-col">ETD</th>
+                <th class="num-col">Cut-off</th>
+                <th>Agencia</th>
+              </tr>
+            </thead>
+            <tbody id="etaBody"></tbody>
+          </table>
+          <div class="empty-state" id="etaEmpty">Cargando itinerarios…</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESTADO DE LAS FUENTES -->
+    <section class="sources">
+      <div class="sources-head">
+        <h3>Fuentes</h3>
+        <span class="block-note">Cada terminal publica su propio itinerario; abre el portal para el detalle oficial.</span>
+      </div>
+      <div class="sources-strip" id="fuentes"></div>
+      <p class="cartagena-help">
+        <strong>Lista completa de Cartagena:</strong> arrastra <a class="nav-link" id="marcador" href="#">⚓ Traer Cartagena</a>
+        a tu barra de marcadores, abre la
+        <a href="https://online.puertocartagena.com/SPRCOnLine/EstPort.nsf/portuario?openagent&amp;L=S&amp;i=0&amp;tip=2&amp;O=E&amp;ter=CNR" target="_blank" rel="noopener">página del puerto</a>
+        y púlsalo allí.
+      </p>
+    </section>
+  </main>
+
+  <footer class="note" id="footNote">Siglo XXI nunca sirve</footer>
+</div>
+
+<script src="buques.js"></script>
+</body>
+</html>
