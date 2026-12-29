@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T20:44:51-05:00",
+ "generado": "2026-12-29T04:23:46-05:00",
  "ventana": {
   "diasAtras": 20,
   "diasAdelante": 300
@@ -13,8 +13,8 @@
    "ok": true,
    "parcial": false,
    "mensaje": null,
-   "naves": 51,
-   "datosDe": "2026-12-28T20:44:51-05:00"
+   "naves": 50,
+   "datosDe": "2026-12-29T04:23:46-05:00"
   },
   {
    "id": "contecar",
@@ -25,7 +25,7 @@
    "parcial": true,
    "mensaje": null,
    "naves": 19,
-   "datosDe": "2026-12-28T20:44:51-05:00"
+   "datosDe": "2026-12-29T04:23:46-05:00"
   },
   {
    "id": "sprc",
@@ -47,7 +47,7 @@
    "parcial": false,
    "mensaje": null,
    "naves": 36,
-   "datosDe": "2026-12-28T20:44:51-05:00"
+   "datosDe": "2026-12-29T04:23:46-05:00"
   },
   {
    "id": "sprbun",
@@ -58,7 +58,7 @@
    "parcial": false,
    "mensaje": null,
    "naves": 48,
-   "datosDe": "2026-12-28T20:44:51-05:00"
+   "datosDe": "2026-12-29T04:23:46-05:00"
   },
   {
    "id": "tcbuen",
@@ -104,22 +104,6 @@
    "cutoff": "2026-11-21T22:00",
    "agencia": null,
    "obs": "Contenedor"
-  },
-  {
-   "f": "antioquia",
-   "nave": "CS SERVICE",
-   "viaje": "CSSV-0002",
-   "servicio": "CARIBANEX",
-   "linea": null,
-   "estado": "zarpado",
-   "eta": "2026-12-09T04:00",
-   "etb": "2026-12-09T07:00",
-   "etd": "2026-12-11T18:00",
-   "ata": "2026-12-09T05:36",
-   "atd": "2026-12-12T18:10",
-   "cutoff": "2026-12-07T10:00",
-   "agencia": "TURBADUANA",
-   "obs": "UC · Starboardside"
   },
   {
    "f": "antioquia",
@@ -1003,22 +987,6 @@
    "obs": "CN · Starboardside"
   },
   {
-   "f": "contecar",
-   "nave": "PATMOS EXPRESS",
-   "viaje": "UVI 61055",
-   "servicio": null,
-   "linea": null,
-   "estado": "anunciado",
-   "eta": "2026-12-28T15:00",
-   "etb": null,
-   "etd": "2026-12-29T23:00",
-   "ata": null,
-   "atd": null,
-   "cutoff": null,
-   "agencia": "NAVEMAR SAS",
-   "obs": null
-  },
-  {
    "f": "sprbun",
    "nave": "TRUST GALAXY",
    "viaje": "ID 4717854",
@@ -1075,23 +1043,7 @@
    "estado": "anunciado",
    "eta": "2026-12-28T20:00",
    "etb": null,
-   "etd": "2026-12-30T19:00",
-   "ata": null,
-   "atd": null,
-   "cutoff": null,
-   "agencia": "NAVEMAR SAS",
-   "obs": null
-  },
-  {
-   "f": "contecar",
-   "nave": "GEMLIK EXPRESS",
-   "viaje": "UVI 60949",
-   "servicio": null,
-   "linea": null,
-   "estado": "anunciado",
-   "eta": "2026-12-28T21:45",
-   "etb": null,
-   "etd": "2026-12-29T21:10",
+   "etd": "2026-12-30T22:00",
    "ata": null,
    "atd": null,
    "cutoff": null,
@@ -1171,7 +1123,7 @@
    "estado": "anunciado",
    "eta": "2026-12-29T08:00",
    "etb": null,
-   "etd": "2026-12-30T06:00",
+   "etd": "2026-12-30T09:50",
    "ata": null,
    "atd": null,
    "cutoff": null,
@@ -1187,7 +1139,7 @@
    "estado": "anunciado",
    "eta": "2026-12-30T01:00",
    "etb": null,
-   "etd": "2026-12-30T17:00",
+   "etd": "2026-12-30T20:00",
    "ata": null,
    "atd": null,
    "cutoff": null,
@@ -1299,7 +1251,7 @@
    "estado": "anunciado",
    "eta": "2026-12-30T20:00",
    "etb": null,
-   "etd": "2026-12-31T08:10",
+   "etd": "2026-12-31T11:10",
    "ata": null,
    "atd": null,
    "cutoff": null,
@@ -1451,6 +1403,22 @@
    "obs": "Visita 2612LUCENT · Facility BUN"
   },
   {
+   "f": "contecar",
+   "nave": "MED STAR",
+   "viaje": "UVI 61161",
+   "servicio": null,
+   "linea": null,
+   "estado": "anunciado",
+   "eta": "2026-12-31T21:00",
+   "etb": null,
+   "etd": "2027-01-01T18:00",
+   "ata": null,
+   "atd": null,
+   "cutoff": null,
+   "agencia": "AGENCIA MARITIMA ALTAMAR LTDA",
+   "obs": null
+  },
+  {
    "f": "sprbun",
    "nave": "CL XUCHANG",
    "viaje": "ID 4717829",
@@ -1465,6 +1433,22 @@
    "cutoff": "2026-12-31T11:30",
    "agencia": null,
    "obs": "Contenedor"
+  },
+  {
+   "f": "contecar",
+   "nave": "VALENCIA EXPRESS",
+   "viaje": "UVI 60807",
+   "servicio": null,
+   "linea": null,
+   "estado": "anunciado",
+   "eta": "2027-01-01T03:00",
+   "etb": null,
+   "etd": "2027-01-04T19:00",
+   "ata": null,
+   "atd": null,
+   "cutoff": null,
+   "agencia": "GERLEINCO SAS",
+   "obs": null
   },
   {
    "f": "sprbun",
