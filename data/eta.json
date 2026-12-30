@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T00:58:26-05:00",
+ "generado": "2026-12-30T09:00:33-05:00",
  "ventana": {
   "diasAtras": 20,
   "diasAdelante": 300
@@ -14,7 +14,7 @@
    "parcial": false,
    "mensaje": null,
    "naves": 48,
-   "datosDe": "2026-12-30T00:58:26-05:00"
+   "datosDe": "2026-12-30T09:00:33-05:00"
   },
   {
    "id": "contecar",
@@ -25,7 +25,7 @@
    "parcial": true,
    "mensaje": null,
    "naves": 19,
-   "datosDe": "2026-12-30T00:58:26-05:00"
+   "datosDe": "2026-12-30T09:00:33-05:00"
   },
   {
    "id": "sprc",
@@ -46,8 +46,8 @@
    "ok": true,
    "parcial": false,
    "mensaje": null,
-   "naves": 34,
-   "datosDe": "2026-12-30T00:58:26-05:00"
+   "naves": 33,
+   "datosDe": "2026-12-30T09:00:33-05:00"
   },
   {
    "id": "sprbun",
@@ -57,8 +57,8 @@
    "ok": true,
    "parcial": false,
    "mensaje": null,
-   "naves": 49,
-   "datosDe": "2026-12-30T00:58:26-05:00"
+   "naves": 47,
+   "datosDe": "2026-12-30T09:00:33-05:00"
   },
   {
    "id": "tcbuen",
@@ -426,22 +426,6 @@
    "obs": "CN · Starboardside"
   },
   {
-   "f": "aguadulce",
-   "nave": "SAN ALFONSO",
-   "viaje": "26051N",
-   "servicio": "XPRESS FEEDERS",
-   "linea": "XPF",
-   "estado": "zarpado",
-   "eta": "2026-12-19T12:00",
-   "etb": null,
-   "etd": "2026-12-20T08:00",
-   "ata": null,
-   "atd": null,
-   "cutoff": "2026-12-18T16:00",
-   "agencia": null,
-   "obs": "Visita 2612SANALF · Facility BUN"
-  },
-  {
    "f": "antioquia",
    "nave": "CMA CGM PUCCINI",
    "viaje": "CCPU-0006",
@@ -751,11 +735,10 @@
    "viaje": "063",
    "servicio": "WSA5",
    "linea": "COS",
-   "estado": "otro",
-   "codigo": "T",
-   "eta": "2026-12-26T15:30",
+   "estado": "zarpado",
+   "eta": "2026-12-26T15:00",
    "etb": null,
-   "etd": "2026-12-28T05:00",
+   "etd": "2026-12-28T10:36",
    "ata": null,
    "atd": null,
    "cutoff": "2026-12-25T10:00",
@@ -800,11 +783,10 @@
    "viaje": "MCB030N19",
    "servicio": "MEDITERRANEAN SEA CARIBBEAN SEA",
    "linea": "CMA",
-   "estado": "otro",
-   "codigo": "T",
-   "eta": "2026-12-27T13:00",
+   "estado": "zarpado",
+   "eta": "2026-12-27T15:25",
    "etb": null,
-   "etd": "2026-12-28T01:00",
+   "etd": "2026-12-28T10:18",
    "ata": null,
    "atd": null,
    "cutoff": "2026-12-26T16:00",
@@ -833,11 +815,10 @@
    "viaje": "MY10H0N19",
    "servicio": "XPRESS FEEDERS",
    "linea": "CMA",
-   "estado": "otro",
-   "codigo": "T",
-   "eta": "2026-12-28T08:00",
+   "estado": "zarpado",
+   "eta": "2026-12-28T10:30",
    "etb": null,
-   "etd": "2026-12-29T08:00",
+   "etd": "2026-12-29T07:00",
    "ata": null,
    "atd": null,
    "cutoff": "2026-12-27T10:00",
@@ -845,20 +826,20 @@
    "obs": "Visita 2612SVENJA · Facility BUN"
   },
   {
-   "f": "contecar",
-   "nave": "NOAH",
-   "viaje": "UVI 61064",
-   "servicio": null,
-   "linea": null,
-   "estado": "anunciado",
-   "eta": "2026-12-28T10:00",
+   "f": "aguadulce",
+   "nave": "CMA CGM SYRACUSE",
+   "viaje": "M2X0R0W19",
+   "servicio": "M2X",
+   "linea": "CMA",
+   "estado": "zarpado",
+   "eta": "2026-12-28T10:41",
    "etb": null,
-   "etd": "2026-12-30T14:24",
+   "etd": "2026-12-29T04:50",
    "ata": null,
    "atd": null,
-   "cutoff": null,
-   "agencia": "AGENCIA MARITIMA ALTAMAR LTDA",
-   "obs": null
+   "cutoff": "2026-12-27T10:00",
+   "agencia": null,
+   "obs": "Visita 2612SYRACUSE · Facility BUN"
   },
   {
    "f": "antioquia",
@@ -875,39 +856,6 @@
    "cutoff": "2026-12-27T10:00",
    "agencia": "AGP",
    "obs": "CN · Starboardside"
-  },
-  {
-   "f": "aguadulce",
-   "nave": "CMA CGM SYRACUSE",
-   "viaje": "M2X0R0W19",
-   "servicio": "M2X",
-   "linea": "CMA",
-   "estado": "otro",
-   "codigo": "T",
-   "eta": "2026-12-28T14:00",
-   "etb": null,
-   "etd": "2026-12-28T11:00",
-   "ata": null,
-   "atd": null,
-   "cutoff": "2026-12-27T10:00",
-   "agencia": null,
-   "obs": "Visita 2612SYRACUSE · Facility BUN"
-  },
-  {
-   "f": "sprbun",
-   "nave": "TRUST GALAXY",
-   "viaje": "ID 4717854",
-   "servicio": "CHA",
-   "linea": null,
-   "estado": "atracado",
-   "eta": "2026-12-28T15:00",
-   "etb": null,
-   "etd": null,
-   "ata": null,
-   "atd": null,
-   "cutoff": "2026-12-28T03:00",
-   "agencia": null,
-   "obs": "Contenedor"
   },
   {
    "f": "sprbun",
@@ -990,22 +938,6 @@
    "obs": null
   },
   {
-   "f": "sprbun",
-   "nave": "AS SVENJA",
-   "viaje": "ID 4717788",
-   "servicio": "MAY1",
-   "linea": "CMA, ONE, HLC, MSC",
-   "estado": "atracado",
-   "eta": "2026-12-29T07:00",
-   "etb": null,
-   "etd": null,
-   "ata": null,
-   "atd": null,
-   "cutoff": "2026-12-28T10:00",
-   "agencia": null,
-   "obs": "Contenedor"
-  },
-  {
    "f": "aguadulce",
    "nave": "CMA CGM BALI",
    "viaje": "AC1040W19",
@@ -1047,27 +979,11 @@
    "estado": "anunciado",
    "eta": "2026-12-30T01:00",
    "etb": null,
-   "etd": "2026-12-30T23:42",
+   "etd": "2026-12-30T19:00",
    "ata": null,
    "atd": null,
    "cutoff": null,
    "agencia": "AGENCIA MARITIMA PEREZ Y CIA S.A.S",
-   "obs": null
-  },
-  {
-   "f": "contecar",
-   "nave": "KUALA LUMPUR EXPRESS",
-   "viaje": "UVI 60848",
-   "servicio": null,
-   "linea": null,
-   "estado": "anunciado",
-   "eta": "2026-12-30T04:00",
-   "etb": null,
-   "etd": "2026-12-31T05:00",
-   "ata": null,
-   "atd": null,
-   "cutoff": null,
-   "agencia": "NAVEMAR SAS",
    "obs": null
   },
   {
@@ -1111,7 +1027,7 @@
    "estado": "anunciado",
    "eta": "2026-12-30T10:00",
    "etb": null,
-   "etd": "2026-12-31T19:00",
+   "etd": "2026-12-31T18:00",
    "ata": null,
    "atd": null,
    "cutoff": null,
@@ -1127,7 +1043,7 @@
    "estado": "anunciado",
    "eta": "2026-12-30T13:00",
    "etb": null,
-   "etd": "2026-12-31T02:00",
+   "etd": "2026-12-31T05:30",
    "ata": null,
    "atd": null,
    "cutoff": null,
@@ -1159,7 +1075,7 @@
    "estado": "anunciado",
    "eta": "2026-12-30T18:00",
    "etb": null,
-   "etd": "2026-12-31T18:00",
+   "etd": "2026-12-31T21:30",
    "ata": null,
    "atd": null,
    "cutoff": null,
@@ -1191,7 +1107,7 @@
    "estado": "anunciado",
    "eta": "2026-12-31T04:00",
    "etb": null,
-   "etd": "2026-12-31T20:00",
+   "etd": "2026-12-31T19:50",
    "ata": null,
    "atd": null,
    "cutoff": null,
@@ -1213,22 +1129,6 @@
    "cutoff": null,
    "agencia": "GERLEINCO SAS",
    "obs": null
-  },
-  {
-   "f": "sprbun",
-   "nave": "MSC ELENOIRE",
-   "viaje": "ID 4717818",
-   "servicio": "NAS",
-   "linea": "MSC, HLC, ONE, HMM",
-   "estado": "anunciado",
-   "eta": "2026-12-31T07:00",
-   "etb": null,
-   "etd": null,
-   "ata": null,
-   "atd": null,
-   "cutoff": "2026-12-30T10:00",
-   "agencia": null,
-   "obs": "Contenedor"
   },
   {
    "f": "antioquia",
@@ -1359,6 +1259,22 @@
    "obs": "Contenedor"
   },
   {
+   "f": "sprbun",
+   "nave": "MSC ELENOIRE",
+   "viaje": "ID 4717818",
+   "servicio": "NAS",
+   "linea": "MSC, HLC, ONE, HMM",
+   "estado": "anunciado",
+   "eta": "2027-01-01T08:00",
+   "etb": null,
+   "etd": null,
+   "ata": null,
+   "atd": null,
+   "cutoff": "2027-12-31T10:00",
+   "agencia": null,
+   "obs": "Contenedor"
+  },
+  {
    "f": "contecar",
    "nave": "AS SAMANTA",
    "viaje": "UVI 60622",
@@ -1392,22 +1308,6 @@
   },
   {
    "f": "contecar",
-   "nave": "MAERSK CAP CARMEL",
-   "viaje": "UVI 61172",
-   "servicio": null,
-   "linea": null,
-   "estado": "anunciado",
-   "eta": "2027-01-01T18:00",
-   "etb": null,
-   "etd": "2027-01-03T20:00",
-   "ata": null,
-   "atd": null,
-   "cutoff": null,
-   "agencia": "GERLEINCO SAS",
-   "obs": null
-  },
-  {
-   "f": "contecar",
    "nave": "JAZAN",
    "viaje": "UVI 61187",
    "servicio": null,
@@ -1437,6 +1337,22 @@
    "cutoff": "2026-12-31T16:00",
    "agencia": null,
    "obs": "Contenedor"
+  },
+  {
+   "f": "contecar",
+   "nave": "MED STAR",
+   "viaje": "UVI 61161",
+   "servicio": null,
+   "linea": null,
+   "estado": "anunciado",
+   "eta": "2027-01-02T02:00",
+   "etb": null,
+   "etd": "2027-01-02T23:00",
+   "ata": null,
+   "atd": null,
+   "cutoff": null,
+   "agencia": "AGENCIA MARITIMA ALTAMAR LTDA",
+   "obs": null
   },
   {
    "f": "antioquia",
@@ -1476,7 +1392,7 @@
    "viaje": "27001N",
    "servicio": "XPRESS FEEDERS",
    "linea": "XPF",
-   "estado": "anunciado",
+   "estado": "confirmado",
    "eta": "2027-01-02T10:00",
    "etb": null,
    "etd": "2027-01-03T10:00",
@@ -1485,6 +1401,22 @@
    "cutoff": "2027-01-01T10:00",
    "agencia": null,
    "obs": "Visita 2701CHAGRE · Facility BUN"
+  },
+  {
+   "f": "contecar",
+   "nave": "MARIA H",
+   "viaje": "UVI 61124",
+   "servicio": null,
+   "linea": null,
+   "estado": "anunciado",
+   "eta": "2027-01-02T10:00",
+   "etb": null,
+   "etd": "2027-01-03T07:00",
+   "ata": null,
+   "atd": null,
+   "cutoff": null,
+   "agencia": "GERLEINCO SAS",
+   "obs": null
   },
   {
    "f": "sprbun",
@@ -1533,6 +1465,22 @@
    "cutoff": "2027-01-01T16:00",
    "agencia": null,
    "obs": "Contenedor"
+  },
+  {
+   "f": "contecar",
+   "nave": "JULIANA",
+   "viaje": "UVI 61061",
+   "servicio": null,
+   "linea": null,
+   "estado": "anunciado",
+   "eta": "2027-01-02T13:15",
+   "etb": null,
+   "etd": "2027-01-03T04:00",
+   "ata": null,
+   "atd": null,
+   "cutoff": null,
+   "agencia": "FRONTIER AGENCIA MARITIMA S.A.",
+   "obs": null
   },
   {
    "f": "aguadulce",
@@ -1636,7 +1584,7 @@
    "viaje": "003",
    "servicio": "WSA5",
    "linea": "COS",
-   "estado": "anunciado",
+   "estado": "confirmado",
    "eta": "2027-01-03T10:00",
    "etb": null,
    "etd": "2027-01-04T01:00",
