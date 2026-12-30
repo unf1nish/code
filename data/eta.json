@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T09:00:33-05:00",
+ "generado": "2026-12-30T15:39:03-05:00",
  "ventana": {
   "diasAtras": 20,
   "diasAdelante": 300
@@ -13,8 +13,8 @@
    "ok": true,
    "parcial": false,
    "mensaje": null,
-   "naves": 48,
-   "datosDe": "2026-12-30T09:00:33-05:00"
+   "naves": 47,
+   "datosDe": "2026-12-30T15:39:03-05:00"
   },
   {
    "id": "contecar",
@@ -25,7 +25,7 @@
    "parcial": true,
    "mensaje": null,
    "naves": 19,
-   "datosDe": "2026-12-30T09:00:33-05:00"
+   "datosDe": "2026-12-30T15:39:03-05:00"
   },
   {
    "id": "sprc",
@@ -47,7 +47,7 @@
    "parcial": false,
    "mensaje": null,
    "naves": 33,
-   "datosDe": "2026-12-30T09:00:33-05:00"
+   "datosDe": "2026-12-30T15:39:03-05:00"
   },
   {
    "id": "sprbun",
@@ -57,8 +57,8 @@
    "ok": true,
    "parcial": false,
    "mensaje": null,
-   "naves": 47,
-   "datosDe": "2026-12-30T09:00:33-05:00"
+   "naves": 49,
+   "datosDe": "2026-12-30T15:39:03-05:00"
   },
   {
    "id": "tcbuen",
@@ -120,22 +120,6 @@
    "cutoff": "2026-12-04T18:00",
    "agencia": null,
    "obs": "Contenedor"
-  },
-  {
-   "f": "antioquia",
-   "nave": "MSC CALIDRIS III",
-   "viaje": "MSCA-0028",
-   "servicio": "TURBOFEEDE",
-   "linea": null,
-   "estado": "zarpado",
-   "eta": "2026-12-10T12:00",
-   "etb": "2026-12-10T14:00",
-   "etd": "2026-12-11T05:00",
-   "ata": "2026-12-10T13:42",
-   "atd": "2026-12-11T02:40",
-   "cutoff": "2026-12-09T10:00",
-   "agencia": "TURBADUANA",
-   "obs": "CN · Starboardside"
   },
   {
    "f": "antioquia",
@@ -261,7 +245,7 @@
    "etd": null,
    "ata": null,
    "atd": null,
-   "cutoff": "2026-12-15T18:00",
+   "cutoff": "2026-12-30T18:00",
    "agencia": null,
    "obs": "Contenedor"
   },
@@ -351,7 +335,7 @@
    "viaje": "ID 4717838",
    "servicio": "CG",
    "linea": null,
-   "estado": "anunciado",
+   "estado": "atracado",
    "eta": "2026-12-18T19:00",
    "etb": null,
    "etd": null,
@@ -709,7 +693,7 @@
    "etd": null,
    "ata": null,
    "atd": null,
-   "cutoff": "2026-12-25T10:00",
+   "cutoff": "2026-12-30T18:00",
    "agencia": null,
    "obs": "Contenedor"
   },
@@ -971,22 +955,6 @@
    "obs": "CN · Starboardside"
   },
   {
-   "f": "contecar",
-   "nave": "GREEN STAR",
-   "viaje": "UVI 61249",
-   "servicio": null,
-   "linea": null,
-   "estado": "anunciado",
-   "eta": "2026-12-30T01:00",
-   "etb": null,
-   "etd": "2026-12-30T19:00",
-   "ata": null,
-   "atd": null,
-   "cutoff": null,
-   "agencia": "AGENCIA MARITIMA PEREZ Y CIA S.A.S",
-   "obs": null
-  },
-  {
    "f": "sprbun",
    "nave": "ASIAN EMPEROR",
    "viaje": "ID 4717853",
@@ -1011,7 +979,7 @@
    "estado": "anunciado",
    "eta": "2026-12-30T07:00",
    "etb": null,
-   "etd": "2027-01-05T13:00",
+   "etd": "2027-01-05T02:00",
    "ata": null,
    "atd": null,
    "cutoff": null,
@@ -1091,7 +1059,7 @@
    "estado": "anunciado",
    "eta": "2026-12-31T04:00",
    "etb": null,
-   "etd": "2026-12-31T22:00",
+   "etd": "2026-12-31T23:00",
    "ata": null,
    "atd": null,
    "cutoff": null,
@@ -1107,7 +1075,7 @@
    "estado": "anunciado",
    "eta": "2026-12-31T04:00",
    "etb": null,
-   "etd": "2026-12-31T19:50",
+   "etd": "2026-12-31T21:00",
    "ata": null,
    "atd": null,
    "cutoff": null,
@@ -1235,7 +1203,7 @@
    "estado": "anunciado",
    "eta": "2027-01-01T03:00",
    "etb": null,
-   "etd": "2027-01-04T21:00",
+   "etd": "2027-01-06T21:00",
    "ata": null,
    "atd": null,
    "cutoff": null,
@@ -1475,7 +1443,7 @@
    "estado": "anunciado",
    "eta": "2027-01-02T13:15",
    "etb": null,
-   "etd": "2027-01-03T04:00",
+   "etd": "2027-01-08T18:10",
    "ata": null,
    "atd": null,
    "cutoff": null,
@@ -1545,6 +1513,22 @@
    "cutoff": "2027-01-01T16:00",
    "agencia": "AGP",
    "obs": "CN · Starboardside"
+  },
+  {
+   "f": "contecar",
+   "nave": "CMA CGM JACQUES JOSEPH",
+   "viaje": "UVI 61160",
+   "servicio": null,
+   "linea": null,
+   "estado": "anunciado",
+   "eta": "2027-01-02T22:00",
+   "etb": null,
+   "etd": "2027-01-03T18:00",
+   "ata": null,
+   "atd": null,
+   "cutoff": null,
+   "agencia": "FRONTIER AGENCIA MARITIMA S.A.",
+   "obs": null
   },
   {
    "f": "antioquia",
@@ -1692,6 +1676,22 @@
   },
   {
    "f": "sprbun",
+   "nave": "SPAR CORVUS",
+   "viaje": "ID 4717862",
+   "servicio": "CG",
+   "linea": null,
+   "estado": "anunciado",
+   "eta": "2027-01-05T06:00",
+   "etb": null,
+   "etd": null,
+   "ata": null,
+   "atd": null,
+   "cutoff": "2027-01-04T18:00",
+   "agencia": null,
+   "obs": "Contenedor"
+  },
+  {
+   "f": "sprbun",
    "nave": "ONE SPLENDOUR",
    "viaje": "ID 4717831",
    "servicio": "NAS",
@@ -1703,6 +1703,22 @@
    "ata": null,
    "atd": null,
    "cutoff": "2027-01-04T16:00",
+   "agencia": null,
+   "obs": "Contenedor"
+  },
+  {
+   "f": "sprbun",
+   "nave": "MTM NEWPORT",
+   "viaje": "ID 4717861",
+   "servicio": "CG",
+   "linea": null,
+   "estado": "anunciado",
+   "eta": "2027-01-06T06:00",
+   "etb": null,
+   "etd": null,
+   "ata": null,
+   "atd": null,
+   "cutoff": "2027-01-05T18:00",
    "agencia": null,
    "obs": "Contenedor"
   },
