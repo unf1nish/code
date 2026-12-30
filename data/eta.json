@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T18:25:24-05:00",
+ "generado": "2026-12-30T00:58:26-05:00",
  "ventana": {
   "diasAtras": 20,
   "diasAdelante": 300
@@ -10,10 +10,11 @@
    "nombre": "Puerto Antioquia",
    "zona": "Urabá",
    "url": "https://www.puertoantioquia.com.co/es/situacion",
-   "ok": false,
-   "mensaje": "no se encontraron los bloques de situación portuaria",
+   "ok": true,
+   "parcial": false,
+   "mensaje": null,
    "naves": 48,
-   "datosDe": "2026-12-29T12:51:37-05:00"
+   "datosDe": "2026-12-30T00:58:26-05:00"
   },
   {
    "id": "contecar",
@@ -24,7 +25,7 @@
    "parcial": true,
    "mensaje": null,
    "naves": 19,
-   "datosDe": "2026-12-29T18:25:24-05:00"
+   "datosDe": "2026-12-30T00:58:26-05:00"
   },
   {
    "id": "sprc",
@@ -46,7 +47,7 @@
    "parcial": false,
    "mensaje": null,
    "naves": 34,
-   "datosDe": "2026-12-29T18:25:24-05:00"
+   "datosDe": "2026-12-30T00:58:26-05:00"
   },
   {
    "id": "sprbun",
@@ -57,7 +58,7 @@
    "parcial": false,
    "mensaje": null,
    "naves": 49,
-   "datosDe": "2026-12-29T18:25:24-05:00"
+   "datosDe": "2026-12-30T00:58:26-05:00"
   },
   {
    "id": "tcbuen",
@@ -852,7 +853,7 @@
    "estado": "anunciado",
    "eta": "2026-12-28T10:00",
    "etb": null,
-   "etd": "2026-12-30T13:00",
+   "etd": "2026-12-30T14:24",
    "ata": null,
    "atd": null,
    "cutoff": null,
@@ -865,12 +866,12 @@
    "viaje": "CCXI-0004",
    "servicio": "BRASEXS",
    "linea": null,
-   "estado": "atracado",
+   "estado": "zarpado",
    "eta": "2026-12-28T12:00",
    "etb": "2026-12-28T14:00",
    "etd": "2026-12-29T05:00",
    "ata": "2026-12-28T13:12",
-   "atd": null,
+   "atd": "2026-12-29T09:24",
    "cutoff": "2026-12-27T10:00",
    "agencia": "AGP",
    "obs": "CN · Starboardside"
@@ -1031,7 +1032,7 @@
    "eta": "2026-12-29T09:00",
    "etb": "2026-12-29T11:00",
    "etd": "2026-12-30T19:00",
-   "ata": null,
+   "ata": "2026-12-29T10:42",
    "atd": null,
    "cutoff": "2026-12-28T10:00",
    "agencia": "AGP",
@@ -1046,7 +1047,7 @@
    "estado": "anunciado",
    "eta": "2026-12-30T01:00",
    "etb": null,
-   "etd": "2026-12-30T23:00",
+   "etd": "2026-12-30T23:42",
    "ata": null,
    "atd": null,
    "cutoff": null,
