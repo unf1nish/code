@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T07:07:54-05:00",
+ "generado": "2026-12-31T15:51:27-05:00",
  "ventana": {
   "diasAtras": 20,
   "diasAdelante": 300
@@ -10,10 +10,9 @@
    "nombre": "Puerto Antioquia",
    "zona": "Urabá",
    "url": "https://www.puertoantioquia.com.co/es/situacion",
-   "ok": true,
-   "parcial": false,
-   "mensaje": null,
-   "naves": 47,
+   "ok": false,
+   "mensaje": "no se encontraron los bloques de situación portuaria",
+   "naves": 46,
    "datosDe": "2026-12-31T07:07:54-05:00"
   },
   {
@@ -25,7 +24,7 @@
    "parcial": true,
    "mensaje": null,
    "naves": 19,
-   "datosDe": "2026-12-31T07:07:54-05:00"
+   "datosDe": "2026-12-31T15:51:27-05:00"
   },
   {
    "id": "sprc",
@@ -46,8 +45,8 @@
    "ok": true,
    "parcial": false,
    "mensaje": null,
-   "naves": 33,
-   "datosDe": "2026-12-31T07:07:54-05:00"
+   "naves": 32,
+   "datosDe": "2026-12-31T15:51:27-05:00"
   },
   {
    "id": "sprbun",
@@ -57,8 +56,8 @@
    "ok": true,
    "parcial": false,
    "mensaje": null,
-   "naves": 49,
-   "datosDe": "2026-12-31T07:07:54-05:00"
+   "naves": 50,
+   "datosDe": "2026-12-31T15:51:27-05:00"
   },
   {
    "id": "tcbuen",
@@ -120,22 +119,6 @@
    "cutoff": "2026-12-04T18:00",
    "agencia": null,
    "obs": "Contenedor"
-  },
-  {
-   "f": "antioquia",
-   "nave": "DOLE AMERICA",
-   "viaje": "DLAM-0004",
-   "servicio": "NEUF",
-   "linea": null,
-   "estado": "zarpado",
-   "eta": "2026-12-11T12:00",
-   "etb": "2026-12-11T14:00",
-   "etd": "2026-12-12T18:00",
-   "ata": "2026-12-11T05:42",
-   "atd": "2026-12-12T15:35",
-   "cutoff": "2026-12-10T10:00",
-   "agencia": "TURBADUANA",
-   "obs": "UC · Starboardside"
   },
   {
    "f": "antioquia",
@@ -458,22 +441,6 @@
    "obs": "Contenedor"
   },
   {
-   "f": "aguadulce",
-   "nave": "CMA CGM",
-   "viaje": "0DVRHN1MA",
-   "servicio": "MEDITERRANEAN SEA CARIBBEAN SEA",
-   "linea": "CMA",
-   "estado": "zarpado",
-   "eta": "2026-12-20T16:15",
-   "etb": null,
-   "etd": "2026-12-21T12:30",
-   "ata": null,
-   "atd": null,
-   "cutoff": "2026-12-19T16:00",
-   "agencia": null,
-   "obs": "Visita 2612IMAGIN · Facility BUN"
-  },
-  {
    "f": "antioquia",
    "nave": "CMA CGM DOLOMITES",
    "viaje": "CMDO-0008",
@@ -677,7 +644,7 @@
    "etd": null,
    "ata": null,
    "atd": null,
-   "cutoff": "2026-12-30T18:00",
+   "cutoff": "2026-12-15T18:00",
    "agencia": null,
    "obs": "Contenedor"
   },
@@ -988,54 +955,6 @@
   },
   {
    "f": "contecar",
-   "nave": "CAPE SCOTT",
-   "viaje": "UVI 60951",
-   "servicio": null,
-   "linea": null,
-   "estado": "anunciado",
-   "eta": "2026-12-30T18:00",
-   "etb": null,
-   "etd": "2026-12-31T23:55",
-   "ata": null,
-   "atd": null,
-   "cutoff": null,
-   "agencia": "NAVEMAR SAS",
-   "obs": null
-  },
-  {
-   "f": "contecar",
-   "nave": "FORT DESAIX",
-   "viaje": "UVI 60635",
-   "servicio": null,
-   "linea": null,
-   "estado": "anunciado",
-   "eta": "2026-12-31T04:00",
-   "etb": null,
-   "etd": "2026-12-31T23:00",
-   "ata": null,
-   "atd": null,
-   "cutoff": null,
-   "agencia": "GERLEINCO SAS",
-   "obs": null
-  },
-  {
-   "f": "contecar",
-   "nave": "POLAR COSTA RICA",
-   "viaje": "UVI 60699",
-   "servicio": null,
-   "linea": null,
-   "estado": "anunciado",
-   "eta": "2026-12-31T04:00",
-   "etb": null,
-   "etd": "2026-12-31T21:00",
-   "ata": null,
-   "atd": null,
-   "cutoff": null,
-   "agencia": "GERLEINCO SAS",
-   "obs": null
-  },
-  {
-   "f": "contecar",
    "nave": "POLAR MEXICO",
    "viaje": "UVI 60700",
    "servicio": null,
@@ -1049,6 +968,23 @@
    "cutoff": null,
    "agencia": "GERLEINCO SAS",
    "obs": null
+  },
+  {
+   "f": "aguadulce",
+   "nave": "EVER LUCENT",
+   "viaje": "0810-074E",
+   "servicio": "SOUTH AMERICA SERVICE",
+   "linea": "EVG",
+   "estado": "otro",
+   "codigo": "W",
+   "eta": "2026-12-31T07:30",
+   "etb": null,
+   "etd": "2027-01-02T07:00",
+   "ata": null,
+   "atd": null,
+   "cutoff": "2026-12-30T10:00",
+   "agencia": null,
+   "obs": "Visita 2612LUCENT · Facility BUN"
   },
   {
    "f": "antioquia",
@@ -1129,22 +1065,6 @@
    "cutoff": "2026-12-30T16:00",
    "agencia": "AGP",
    "obs": "CN · Starboardside"
-  },
-  {
-   "f": "aguadulce",
-   "nave": "EVER LUCENT",
-   "viaje": "0810-074E",
-   "servicio": "SOUTH AMERICA SERVICE",
-   "linea": "EVG",
-   "estado": "confirmado",
-   "eta": "2026-12-31T19:00",
-   "etb": null,
-   "etd": "2027-01-02T07:00",
-   "ata": null,
-   "atd": null,
-   "cutoff": "2026-12-30T16:00",
-   "agencia": null,
-   "obs": "Visita 2612LUCENT · Facility BUN"
   },
   {
    "f": "sprbun",
@@ -1259,6 +1179,22 @@
    "obs": "UC · Starboardside"
   },
   {
+   "f": "sprbun",
+   "nave": "GUAYAQUIL EXPRESS",
+   "viaje": "ID 4717832",
+   "servicio": "EUS",
+   "linea": "HLC, COS, OOCL, CMA",
+   "estado": "anunciado",
+   "eta": "2027-01-01T21:15",
+   "etb": null,
+   "etd": null,
+   "ata": null,
+   "atd": null,
+   "cutoff": "2026-12-31T16:00",
+   "agencia": null,
+   "obs": "Contenedor"
+  },
+  {
    "f": "contecar",
    "nave": "JAZAN",
    "viaje": "UVI 61187",
@@ -1273,22 +1209,6 @@
    "cutoff": null,
    "agencia": "NAVEMAR SAS",
    "obs": null
-  },
-  {
-   "f": "sprbun",
-   "nave": "GUAYAQUIL EXPRESS",
-   "viaje": "ID 4717832",
-   "servicio": "EUS",
-   "linea": "HLC, COS, OOCL, CMA",
-   "estado": "anunciado",
-   "eta": "2027-01-01T23:00",
-   "etb": null,
-   "etd": null,
-   "ata": null,
-   "atd": null,
-   "cutoff": "2026-12-31T16:00",
-   "agencia": null,
-   "obs": "Contenedor"
   },
   {
    "f": "contecar",
@@ -1355,22 +1275,6 @@
    "obs": "CN · Starboardside"
   },
   {
-   "f": "aguadulce",
-   "nave": "EA CHAGRES",
-   "viaje": "27001N",
-   "servicio": "XPRESS FEEDERS",
-   "linea": "XPF",
-   "estado": "confirmado",
-   "eta": "2027-01-02T10:00",
-   "etb": null,
-   "etd": "2027-01-03T10:00",
-   "ata": null,
-   "atd": null,
-   "cutoff": "2027-01-01T10:00",
-   "agencia": null,
-   "obs": "Visita 2701CHAGRE · Facility BUN"
-  },
-  {
    "f": "contecar",
    "nave": "MARIA H",
    "viaje": "UVI 61124",
@@ -1385,22 +1289,6 @@
    "cutoff": null,
    "agencia": "GERLEINCO SAS",
    "obs": null
-  },
-  {
-   "f": "sprbun",
-   "nave": "MSC TIPHAINE II",
-   "viaje": "ID 4717783",
-   "servicio": "BSS",
-   "linea": "MSC",
-   "estado": "anunciado",
-   "eta": "2027-01-02T12:00",
-   "etb": null,
-   "etd": null,
-   "ata": null,
-   "atd": null,
-   "cutoff": "2027-01-01T10:00",
-   "agencia": null,
-   "obs": "Contenedor"
   },
   {
    "f": "sprbun",
@@ -1523,7 +1411,7 @@
    "estado": "anunciado",
    "eta": "2027-01-03T03:00",
    "etb": null,
-   "etd": "2027-01-08T07:00",
+   "etd": "2027-01-10T00:00",
    "ata": null,
    "atd": null,
    "cutoff": null,
@@ -1563,6 +1451,38 @@
    "obs": "Contenedor"
   },
   {
+   "f": "contecar",
+   "nave": "HAIPHONG EXPRESS",
+   "viaje": "UVI 60947",
+   "servicio": null,
+   "linea": null,
+   "estado": "anunciado",
+   "eta": "2027-01-03T09:00",
+   "etb": null,
+   "etd": "2027-01-04T13:00",
+   "ata": null,
+   "atd": null,
+   "cutoff": null,
+   "agencia": "NAVEMAR SAS",
+   "obs": null
+  },
+  {
+   "f": "aguadulce",
+   "nave": "EA CHAGRES",
+   "viaje": "27001N",
+   "servicio": "XPRESS FEEDERS",
+   "linea": "XPF",
+   "estado": "confirmado",
+   "eta": "2027-01-03T10:00",
+   "etb": null,
+   "etd": "2027-01-04T10:00",
+   "ata": null,
+   "atd": null,
+   "cutoff": "2027-01-02T10:00",
+   "agencia": null,
+   "obs": "Visita 2701CHAGRE · Facility BUN"
+  },
+  {
    "f": "aguadulce",
    "nave": "SEASPAN GRANVILLE",
    "viaje": "003",
@@ -1577,6 +1497,22 @@
    "cutoff": "2027-01-02T10:00",
    "agencia": null,
    "obs": "Visita 2701GRANVI · Facility BUN"
+  },
+  {
+   "f": "contecar",
+   "nave": "BSG BAHAMAS",
+   "viaje": "UVI 60814",
+   "servicio": null,
+   "linea": null,
+   "estado": "anunciado",
+   "eta": "2027-01-03T12:00",
+   "etb": null,
+   "etd": "2027-01-04T11:00",
+   "ata": null,
+   "atd": null,
+   "cutoff": null,
+   "agencia": "GERLEINCO SAS",
+   "obs": null
   },
   {
    "f": "antioquia",
@@ -1595,20 +1531,36 @@
    "obs": "CN · Starboardside"
   },
   {
-   "f": "aguadulce",
-   "nave": "CMA CGM",
-   "viaje": "MCB050N19",
-   "servicio": "MEDITERRANEAN SEA CARIBBEAN SEA",
-   "linea": "CMA",
-   "estado": "confirmado",
-   "eta": "2027-01-03T13:00",
+   "f": "sprbun",
+   "nave": "MSC TIPHAINE II",
+   "viaje": "ID 4717783",
+   "servicio": "BSS",
+   "linea": "MSC",
+   "estado": "anunciado",
+   "eta": "2027-01-04T00:00",
    "etb": null,
-   "etd": "2027-01-04T01:00",
+   "etd": null,
    "ata": null,
    "atd": null,
-   "cutoff": "2027-01-02T16:00",
+   "cutoff": "2027-01-03T10:00",
    "agencia": null,
-   "obs": "Visita 2701EXEMPL · Facility BUN"
+   "obs": "Contenedor"
+  },
+  {
+   "f": "contecar",
+   "nave": "LE HAVRE EXPRESS",
+   "viaje": "UVI 61188",
+   "servicio": null,
+   "linea": null,
+   "estado": "anunciado",
+   "eta": "2027-01-04T01:00",
+   "etb": null,
+   "etd": "2027-01-05T10:00",
+   "ata": null,
+   "atd": null,
+   "cutoff": null,
+   "agencia": "NAVEMAR SAS",
+   "obs": null
   },
   {
    "f": "antioquia",
@@ -1657,6 +1609,22 @@
    "cutoff": "2027-01-03T16:00",
    "agencia": null,
    "obs": "Contenedor"
+  },
+  {
+   "f": "aguadulce",
+   "nave": "CMA CGM",
+   "viaje": "MCB050N19",
+   "servicio": "MEDITERRANEAN SEA CARIBBEAN SEA",
+   "linea": "CMA",
+   "estado": "confirmado",
+   "eta": "2027-01-04T13:00",
+   "etb": null,
+   "etd": "2027-01-05T01:00",
+   "ata": null,
+   "atd": null,
+   "cutoff": "2027-01-03T10:00",
+   "agencia": null,
+   "obs": "Visita 2701EXEMPL · Facility BUN"
   },
   {
    "f": "antioquia",
@@ -1983,7 +1951,7 @@
    "nave": "SEASPAN ZAMBEZI",
    "viaje": "ID 4717842",
    "servicio": "X3N",
-   "linea": "HLC, MSC, ONE",
+   "linea": "HLC, MSC, ONE, HMM",
    "estado": "anunciado",
    "eta": "2027-01-15T16:00",
    "etb": null,
@@ -2407,6 +2375,22 @@
    "ata": null,
    "atd": null,
    "cutoff": "2027-02-12T16:00",
+   "agencia": null,
+   "obs": "Contenedor"
+  },
+  {
+   "f": "sprbun",
+   "nave": "EA CHAGRES",
+   "viaje": "ID 4717863",
+   "servicio": "MCX",
+   "linea": "CMA",
+   "estado": "anunciado",
+   "eta": "2027-02-15T12:00",
+   "etb": null,
+   "etd": null,
+   "ata": null,
+   "atd": null,
+   "cutoff": "2027-02-14T16:00",
    "agencia": null,
    "obs": "Contenedor"
   },
