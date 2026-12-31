@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T15:39:03-05:00",
+ "generado": "2026-12-30T21:25:16-05:00",
  "ventana": {
   "diasAtras": 20,
   "diasAdelante": 300
@@ -14,7 +14,7 @@
    "parcial": false,
    "mensaje": null,
    "naves": 47,
-   "datosDe": "2026-12-30T15:39:03-05:00"
+   "datosDe": "2026-12-30T21:25:16-05:00"
   },
   {
    "id": "contecar",
@@ -25,7 +25,7 @@
    "parcial": true,
    "mensaje": null,
    "naves": 19,
-   "datosDe": "2026-12-30T15:39:03-05:00"
+   "datosDe": "2026-12-30T21:25:16-05:00"
   },
   {
    "id": "sprc",
@@ -47,7 +47,7 @@
    "parcial": false,
    "mensaje": null,
    "naves": 33,
-   "datosDe": "2026-12-30T15:39:03-05:00"
+   "datosDe": "2026-12-30T21:25:16-05:00"
   },
   {
    "id": "sprbun",
@@ -58,7 +58,7 @@
    "parcial": false,
    "mensaje": null,
    "naves": 49,
-   "datosDe": "2026-12-30T15:39:03-05:00"
+   "datosDe": "2026-12-30T21:25:16-05:00"
   },
   {
    "id": "tcbuen",
@@ -944,7 +944,7 @@
    "viaje": "SCMO-0007",
    "servicio": "ECMA",
    "linea": null,
-   "estado": "anunciado",
+   "estado": "atracado",
    "eta": "2026-12-29T09:00",
    "etb": "2026-12-29T11:00",
    "etd": "2026-12-30T19:00",
@@ -987,48 +987,16 @@
    "obs": null
   },
   {
-   "f": "contecar",
-   "nave": "JULIANA",
-   "viaje": "UVI 61060",
-   "servicio": null,
-   "linea": null,
-   "estado": "anunciado",
-   "eta": "2026-12-30T10:00",
-   "etb": null,
-   "etd": "2026-12-31T18:00",
-   "ata": null,
-   "atd": null,
-   "cutoff": null,
-   "agencia": "FRONTIER AGENCIA MARITIMA S.A.",
-   "obs": null
-  },
-  {
-   "f": "contecar",
-   "nave": "OLUF MAERSK",
-   "viaje": "UVI 61063",
-   "servicio": null,
-   "linea": null,
-   "estado": "anunciado",
-   "eta": "2026-12-30T13:00",
-   "etb": null,
-   "etd": "2026-12-31T05:30",
-   "ata": null,
-   "atd": null,
-   "cutoff": null,
-   "agencia": "GERLEINCO SAS",
-   "obs": null
-  },
-  {
    "f": "antioquia",
    "nave": "MONTE TAMARO",
    "viaje": "MMTA-0005",
    "servicio": "CAX",
    "linea": null,
-   "estado": "anunciado",
+   "estado": "atracado",
    "eta": "2026-12-30T17:00",
    "etb": "2026-12-30T19:00",
    "etd": "2026-12-31T07:00",
-   "ata": null,
+   "ata": "2026-12-30T17:00",
    "atd": null,
    "cutoff": "2026-12-29T16:00",
    "agencia": "TURBADUANA",
@@ -1212,6 +1180,22 @@
   },
   {
    "f": "sprbun",
+   "nave": "GENCO MAGIC",
+   "viaje": "ID 4717859",
+   "servicio": "CG",
+   "linea": null,
+   "estado": "anunciado",
+   "eta": "2027-01-01T06:00",
+   "etb": null,
+   "etd": null,
+   "ata": null,
+   "atd": null,
+   "cutoff": "2027-01-02T06:00",
+   "agencia": null,
+   "obs": "Contenedor"
+  },
+  {
+   "f": "sprbun",
    "nave": "NORD AEGEAN",
    "viaje": "ID 4717855",
    "servicio": "CG",
@@ -1339,6 +1323,22 @@
    "obs": "CN · Starboardside"
   },
   {
+   "f": "sprbun",
+   "nave": "OCEAN GRATITUDE",
+   "viaje": "ID 4717858",
+   "servicio": "CG",
+   "linea": null,
+   "estado": "anunciado",
+   "eta": "2027-01-02T08:00",
+   "etb": null,
+   "etd": null,
+   "ata": null,
+   "atd": null,
+   "cutoff": "2027-01-01T23:25",
+   "agencia": null,
+   "obs": "Contenedor"
+  },
+  {
    "f": "antioquia",
    "nave": "POLAR COSTA RICA",
    "viaje": "POCR-0017",
@@ -1385,22 +1385,6 @@
    "cutoff": null,
    "agencia": "GERLEINCO SAS",
    "obs": null
-  },
-  {
-   "f": "sprbun",
-   "nave": "OCEAN GRATITUDE",
-   "viaje": "ID 4717858",
-   "servicio": "CG",
-   "linea": null,
-   "estado": "anunciado",
-   "eta": "2027-01-02T11:25",
-   "etb": null,
-   "etd": null,
-   "ata": null,
-   "atd": null,
-   "cutoff": "2027-01-01T23:25",
-   "agencia": null,
-   "obs": "Contenedor"
   },
   {
    "f": "sprbun",
@@ -1467,22 +1451,6 @@
    "obs": "Visita 2611PAMELA · Facility BUN"
   },
   {
-   "f": "sprbun",
-   "nave": "GENCO MAGIC",
-   "viaje": "ID 4717859",
-   "servicio": "CG",
-   "linea": null,
-   "estado": "anunciado",
-   "eta": "2027-01-02T18:00",
-   "etb": null,
-   "etd": null,
-   "ata": null,
-   "atd": null,
-   "cutoff": "2027-01-02T06:00",
-   "agencia": null,
-   "obs": "Contenedor"
-  },
-  {
    "f": "antioquia",
    "nave": "THOR MERCURY",
    "viaje": "THME-0001",
@@ -1528,6 +1496,38 @@
    "atd": null,
    "cutoff": null,
    "agencia": "FRONTIER AGENCIA MARITIMA S.A.",
+   "obs": null
+  },
+  {
+   "f": "contecar",
+   "nave": "EA BAYANO",
+   "viaje": "UVI 61059",
+   "servicio": null,
+   "linea": null,
+   "estado": "anunciado",
+   "eta": "2027-01-03T00:01",
+   "etb": null,
+   "etd": "2027-01-03T14:00",
+   "ata": null,
+   "atd": null,
+   "cutoff": null,
+   "agencia": "FRONTIER AGENCIA MARITIMA S.A.",
+   "obs": null
+  },
+  {
+   "f": "contecar",
+   "nave": "IZMIT EXPRESS",
+   "viaje": "UVI 61194",
+   "servicio": null,
+   "linea": null,
+   "estado": "anunciado",
+   "eta": "2027-01-03T03:00",
+   "etb": null,
+   "etd": "2027-01-08T07:00",
+   "ata": null,
+   "atd": null,
+   "cutoff": null,
+   "agencia": "NAVEMAR SAS",
    "obs": null
   },
   {
@@ -2111,7 +2111,7 @@
    "nave": "YOKOHAMA EXPRESS",
    "viaje": "ID 4717844",
    "servicio": "X3N",
-   "linea": "HLC, MSC",
+   "linea": "HLC, MSC, ONE",
    "estado": "anunciado",
    "eta": "2027-01-22T16:00",
    "etb": null,
