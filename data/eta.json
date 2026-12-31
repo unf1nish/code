@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T21:25:16-05:00",
+ "generado": "2026-12-31T07:07:54-05:00",
  "ventana": {
   "diasAtras": 20,
   "diasAdelante": 300
@@ -14,7 +14,7 @@
    "parcial": false,
    "mensaje": null,
    "naves": 47,
-   "datosDe": "2026-12-30T21:25:16-05:00"
+   "datosDe": "2026-12-31T07:07:54-05:00"
   },
   {
    "id": "contecar",
@@ -25,7 +25,7 @@
    "parcial": true,
    "mensaje": null,
    "naves": 19,
-   "datosDe": "2026-12-30T21:25:16-05:00"
+   "datosDe": "2026-12-31T07:07:54-05:00"
   },
   {
    "id": "sprc",
@@ -47,7 +47,7 @@
    "parcial": false,
    "mensaje": null,
    "naves": 33,
-   "datosDe": "2026-12-30T21:25:16-05:00"
+   "datosDe": "2026-12-31T07:07:54-05:00"
   },
   {
    "id": "sprbun",
@@ -58,7 +58,7 @@
    "parcial": false,
    "mensaje": null,
    "naves": 49,
-   "datosDe": "2026-12-30T21:25:16-05:00"
+   "datosDe": "2026-12-31T07:07:54-05:00"
   },
   {
    "id": "tcbuen",
@@ -618,22 +618,6 @@
    "obs": "CN · Starboardside"
   },
   {
-   "f": "contecar",
-   "nave": "NEWYORKER",
-   "viaje": "UVI 60804",
-   "servicio": null,
-   "linea": null,
-   "estado": "anunciado",
-   "eta": "2026-12-25T03:00",
-   "etb": null,
-   "etd": "2027-01-02T13:00",
-   "ata": null,
-   "atd": null,
-   "cutoff": null,
-   "agencia": "GERLEINCO SAS",
-   "obs": null
-  },
-  {
    "f": "antioquia",
    "nave": "AVIONA",
    "viaje": "AVNA-0001",
@@ -1011,7 +995,7 @@
    "estado": "anunciado",
    "eta": "2026-12-30T18:00",
    "etb": null,
-   "etd": "2026-12-31T21:30",
+   "etd": "2026-12-31T23:55",
    "ata": null,
    "atd": null,
    "cutoff": null,
@@ -1096,6 +1080,22 @@
    "atd": null,
    "cutoff": null,
    "agencia": "AGENCIA MARITIMA ALTAMAR LTDA",
+   "obs": null
+  },
+  {
+   "f": "contecar",
+   "nave": "NEWYORKER",
+   "viaje": "UVI 60804",
+   "servicio": null,
+   "linea": null,
+   "estado": "anunciado",
+   "eta": "2026-12-31T11:00",
+   "etb": null,
+   "etd": "2027-01-02T13:00",
+   "ata": null,
+   "atd": null,
+   "cutoff": null,
+   "agencia": "GERLEINCO SAS",
    "obs": null
   },
   {
