@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T07:31:51-05:00",
+ "generado": "2027-01-01T16:14:55-05:00",
  "ventana": {
   "diasAtras": 20,
   "diasAdelante": 300
@@ -14,7 +14,7 @@
    "parcial": false,
    "mensaje": null,
    "naves": 46,
-   "datosDe": "2027-01-01T07:31:51-05:00"
+   "datosDe": "2027-01-01T16:14:55-05:00"
   },
   {
    "id": "contecar",
@@ -25,7 +25,7 @@
    "parcial": true,
    "mensaje": null,
    "naves": 19,
-   "datosDe": "2027-01-01T07:31:51-05:00"
+   "datosDe": "2027-01-01T16:14:55-05:00"
   },
   {
    "id": "sprc",
@@ -47,7 +47,7 @@
    "parcial": false,
    "mensaje": null,
    "naves": 32,
-   "datosDe": "2027-01-01T07:31:51-05:00"
+   "datosDe": "2027-01-01T16:14:55-05:00"
   },
   {
    "id": "sprbun",
@@ -58,7 +58,7 @@
    "parcial": false,
    "mensaje": null,
    "naves": 52,
-   "datosDe": "2027-01-01T07:31:51-05:00"
+   "datosDe": "2027-01-01T16:14:55-05:00"
   },
   {
    "id": "tcbuen",
@@ -120,22 +120,6 @@
    "cutoff": "2026-12-04T18:00",
    "agencia": null,
    "obs": "Contenedor"
-  },
-  {
-   "f": "antioquia",
-   "nave": "POLAR COSTA RICA",
-   "viaje": "POCR-0016",
-   "servicio": "NAE",
-   "linea": null,
-   "estado": "zarpado",
-   "eta": "2026-12-12T09:00",
-   "etb": "2026-12-12T11:00",
-   "etd": "2026-12-12T22:00",
-   "ata": "2026-12-12T10:20",
-   "atd": "2026-12-13T00:50",
-   "cutoff": "2026-12-11T10:00",
-   "agencia": "TURBADUANA",
-   "obs": "CN · Starboardside"
   },
   {
    "f": "antioquia",
@@ -575,12 +559,12 @@
    "viaje": "AVNA-0001",
    "servicio": "CHARTER",
    "linea": null,
-   "estado": "atracado",
+   "estado": "zarpado",
    "eta": "2026-12-25T04:00",
    "etb": "2026-12-25T06:00",
    "etd": "2027-01-01T10:00",
    "ata": "2026-12-25T07:05",
-   "atd": null,
+   "atd": "2026-12-31T18:46",
    "cutoff": "2026-12-24T10:00",
    "agencia": "LBH",
    "obs": "BK · Portside"
@@ -861,15 +845,15 @@
   {
    "f": "antioquia",
    "nave": "SC MONTANA",
-   "viaje": "SCMO-0007",
+   "viaje": null,
    "servicio": "ECMA",
    "linea": null,
-   "estado": "atracado",
+   "estado": "zarpado",
    "eta": "2026-12-29T09:00",
    "etb": "2026-12-29T11:00",
    "etd": "2026-12-30T19:00",
    "ata": "2026-12-29T10:42",
-   "atd": null,
+   "atd": "2026-12-31T22:42",
    "cutoff": "2026-12-28T10:00",
    "agencia": "AGP",
    "obs": "CN · Starboardside"
@@ -899,7 +883,7 @@
    "estado": "anunciado",
    "eta": "2026-12-30T07:00",
    "etb": null,
-   "etd": "2027-01-05T08:20",
+   "etd": "2027-01-05T07:30",
    "ata": null,
    "atd": null,
    "cutoff": null,
@@ -958,15 +942,15 @@
   {
    "f": "antioquia",
    "nave": "MSC CALIDRIS III",
-   "viaje": "MSCA-0031",
+   "viaje": null,
    "servicio": "TURBOFEEDE",
    "linea": null,
-   "estado": "anunciado",
+   "estado": "zarpado",
    "eta": "2026-12-31T09:00",
    "etb": "2026-12-31T11:00",
    "etd": "2026-12-31T19:00",
    "ata": "2026-12-31T10:36",
-   "atd": null,
+   "atd": "2026-12-31T18:18",
    "cutoff": "2026-12-30T10:00",
    "agencia": "TURBADUANA",
    "obs": "CN · Starboardside"
@@ -980,7 +964,7 @@
    "estado": "anunciado",
    "eta": "2026-12-31T09:00",
    "etb": null,
-   "etd": "2027-01-02T14:30",
+   "etd": "2027-01-02T17:45",
    "ata": null,
    "atd": null,
    "cutoff": null,
@@ -996,7 +980,7 @@
    "estado": "anunciado",
    "eta": "2026-12-31T11:00",
    "etb": null,
-   "etd": "2027-01-02T19:20",
+   "etd": "2027-01-02T20:00",
    "ata": null,
    "atd": null,
    "cutoff": null,
@@ -1009,11 +993,11 @@
    "viaje": "STCR-0005",
    "servicio": "CAM",
    "linea": null,
-   "estado": "anunciado",
+   "estado": "atracado",
    "eta": "2026-12-31T17:00",
    "etb": "2026-12-31T19:00",
    "etd": "2027-01-01T22:00",
-   "ata": null,
+   "ata": "2026-12-31T18:00",
    "atd": null,
    "cutoff": "2026-12-30T10:00",
    "agencia": "NAVES Y SERVICIOS",
@@ -1029,7 +1013,7 @@
    "eta": "2026-12-31T19:00",
    "etb": "2026-12-31T21:00",
    "etd": "2027-01-01T05:00",
-   "ata": null,
+   "ata": "2027-01-01T00:14",
    "atd": null,
    "cutoff": "2026-12-30T16:00",
    "agencia": "AGP",
@@ -1060,7 +1044,7 @@
    "estado": "anunciado",
    "eta": "2027-01-01T03:00",
    "etb": null,
-   "etd": "2027-01-07T03:10",
+   "etd": "2027-01-07T02:30",
    "ata": null,
    "atd": null,
    "cutoff": null,
@@ -1105,7 +1089,7 @@
    "viaje": "ID 4717818",
    "servicio": "NAS",
    "linea": "MSC, HLC, ONE, HMM",
-   "estado": "anunciado",
+   "estado": "atracado",
    "eta": "2027-01-01T08:00",
    "etb": null,
    "etd": null,
@@ -1116,32 +1100,16 @@
    "obs": "Contenedor"
   },
   {
-   "f": "contecar",
-   "nave": "AS SAMANTA",
-   "viaje": "UVI 60622",
-   "servicio": null,
-   "linea": null,
-   "estado": "anunciado",
-   "eta": "2027-01-01T10:00",
-   "etb": null,
-   "etd": "2027-01-02T14:00",
-   "ata": null,
-   "atd": null,
-   "cutoff": null,
-   "agencia": "GERLEINCO SAS",
-   "obs": null
-  },
-  {
    "f": "antioquia",
    "nave": "SOLEN STAR",
    "viaje": "SLST-0004",
    "servicio": "NEUF",
    "linea": null,
-   "estado": "anunciado",
+   "estado": "atracado",
    "eta": "2027-01-01T12:00",
    "etb": "2027-01-01T14:00",
    "etd": "2027-01-02T18:00",
-   "ata": null,
+   "ata": "2027-01-01T13:24",
    "atd": null,
    "cutoff": "2026-12-31T10:00",
    "agencia": "TURBADUANA",
@@ -1202,8 +1170,8 @@
    "servicio": "MEDCARIB",
    "linea": null,
    "estado": "anunciado",
-   "eta": "2027-01-02T04:00",
-   "etb": "2027-01-02T06:00",
+   "eta": "2027-01-02T07:00",
+   "etb": "2027-01-02T09:00",
    "etd": "2027-01-02T12:00",
    "ata": null,
    "atd": null,
@@ -1252,7 +1220,7 @@
    "estado": "anunciado",
    "eta": "2027-01-02T10:00",
    "etb": null,
-   "etd": "2027-01-03T13:20",
+   "etd": "2027-01-03T14:00",
    "ata": null,
    "atd": null,
    "cutoff": null,
@@ -1309,6 +1277,22 @@
   },
   {
    "f": "antioquia",
+   "nave": "CMA CGM QUELIMANE",
+   "viaje": "CCQU-0001",
+   "servicio": "ECMA",
+   "linea": null,
+   "estado": "anunciado",
+   "eta": "2027-01-02T16:00",
+   "etb": "2027-01-02T18:00",
+   "etd": "2027-01-02T20:00",
+   "ata": null,
+   "atd": null,
+   "cutoff": "2027-01-02T10:00",
+   "agencia": "AGP",
+   "obs": "CN · Starboardside"
+  },
+  {
+   "f": "antioquia",
    "nave": "THOR MERCURY",
    "viaje": "THME-0001",
    "servicio": "CHARTER",
@@ -1322,22 +1306,6 @@
    "cutoff": "2027-01-01T10:00",
    "agencia": "DEEP BLUE",
    "obs": "BK · Starboardside"
-  },
-  {
-   "f": "antioquia",
-   "nave": "CMA CGM FRANCOISE SAGAN",
-   "viaje": "CCFR-0008",
-   "servicio": "BRASEXN",
-   "linea": null,
-   "estado": "anunciado",
-   "eta": "2027-01-02T22:00",
-   "etb": "2027-01-03T00:00",
-   "etd": "2027-01-03T08:00",
-   "ata": null,
-   "atd": null,
-   "cutoff": "2027-01-01T16:00",
-   "agencia": "AGP",
-   "obs": "CN · Starboardside"
   },
   {
    "f": "contecar",
@@ -1386,22 +1354,6 @@
    "cutoff": null,
    "agencia": "NAVEMAR SAS",
    "obs": null
-  },
-  {
-   "f": "antioquia",
-   "nave": "CMA CGM QUELIMANE",
-   "viaje": "CCQU-0001",
-   "servicio": "ECMA",
-   "linea": null,
-   "estado": "anunciado",
-   "eta": "2027-01-03T04:00",
-   "etb": "2027-01-03T06:00",
-   "etd": "2027-01-04T00:00",
-   "ata": null,
-   "atd": null,
-   "cutoff": "2027-01-02T10:00",
-   "agencia": "AGP",
-   "obs": "CN · Starboardside"
   },
   {
    "f": "sprbun",
@@ -1628,6 +1580,22 @@
    "obs": "CN · Starboardside"
   },
   {
+   "f": "contecar",
+   "nave": "SC PHILLY",
+   "viaje": "UVI 61163",
+   "servicio": null,
+   "linea": null,
+   "estado": "anunciado",
+   "eta": "2027-01-04T21:00",
+   "etb": null,
+   "etd": "2027-01-06T00:00",
+   "ata": null,
+   "atd": null,
+   "cutoff": null,
+   "agencia": "AGENCIA MARITIMA ALTAMAR LTDA",
+   "obs": null
+  },
+  {
    "f": "antioquia",
    "nave": "LOMBOK STRAIT",
    "viaje": "LUST-0006",
@@ -1708,6 +1676,22 @@
    "obs": "Contenedor"
   },
   {
+   "f": "antioquia",
+   "nave": "MAERSK MONTE ALTO",
+   "viaje": null,
+   "servicio": "CAX",
+   "linea": null,
+   "estado": "anunciado",
+   "eta": "2027-01-06T17:00",
+   "etb": "2027-01-06T19:00",
+   "etd": "2027-01-07T09:00",
+   "ata": null,
+   "atd": null,
+   "cutoff": "2027-01-05T16:00",
+   "agencia": "TURBADUANA",
+   "obs": "CN · Starboardside"
+  },
+  {
    "f": "aguadulce",
    "nave": "EVER LOADING",
    "viaje": "0808-077E",
@@ -1738,6 +1722,22 @@
    "cutoff": "2027-01-06T10:00",
    "agencia": null,
    "obs": "Contenedor"
+  },
+  {
+   "f": "antioquia",
+   "nave": "MSC CALIDRIS III",
+   "viaje": null,
+   "servicio": "TURBOFEEDE",
+   "linea": null,
+   "estado": "anunciado",
+   "eta": "2027-01-07T09:00",
+   "etb": "2027-01-07T11:00",
+   "etd": "2027-01-07T17:00",
+   "ata": null,
+   "atd": null,
+   "cutoff": "2027-01-06T10:00",
+   "agencia": "TURBADUANA",
+   "obs": "CN · Starboardside"
   },
   {
    "f": "sprbun",
