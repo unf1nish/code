@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T06:17:05-05:00",
+ "generado": "2027-01-02T13:10:59-05:00",
  "ventana": {
   "diasAtras": 20,
   "diasAdelante": 300
@@ -13,8 +13,8 @@
    "ok": true,
    "parcial": false,
    "mensaje": null,
-   "naves": 46,
-   "datosDe": "2027-01-02T06:17:05-05:00"
+   "naves": 45,
+   "datosDe": "2027-01-02T13:10:59-05:00"
   },
   {
    "id": "contecar",
@@ -25,7 +25,7 @@
    "parcial": true,
    "mensaje": null,
    "naves": 19,
-   "datosDe": "2027-01-02T06:17:05-05:00"
+   "datosDe": "2027-01-02T13:10:59-05:00"
   },
   {
    "id": "sprc",
@@ -47,7 +47,7 @@
    "parcial": false,
    "mensaje": null,
    "naves": 32,
-   "datosDe": "2027-01-02T06:17:05-05:00"
+   "datosDe": "2027-01-02T13:10:59-05:00"
   },
   {
    "id": "sprbun",
@@ -57,8 +57,8 @@
    "ok": true,
    "parcial": false,
    "mensaje": null,
-   "naves": 51,
-   "datosDe": "2027-01-02T06:17:05-05:00"
+   "naves": 52,
+   "datosDe": "2027-01-02T13:10:59-05:00"
   },
   {
    "id": "tcbuen",
@@ -120,22 +120,6 @@
    "cutoff": "2026-12-04T18:00",
    "agencia": null,
    "obs": "Contenedor"
-  },
-  {
-   "f": "antioquia",
-   "nave": "A. OBELIX",
-   "viaje": "AOBE-0005",
-   "servicio": "YUKA",
-   "linea": null,
-   "estado": "zarpado",
-   "eta": "2026-12-13T12:00",
-   "etb": "2026-12-13T14:00",
-   "etd": "2026-12-13T23:00",
-   "ata": "2026-12-13T12:10",
-   "atd": null,
-   "cutoff": "2026-12-12T10:00",
-   "agencia": "AGP",
-   "obs": "CN · Starboardside"
   },
   {
    "f": "antioquia",
@@ -988,22 +972,6 @@
    "obs": "Contenedor"
   },
   {
-   "f": "contecar",
-   "nave": "VALENCIA EXPRESS",
-   "viaje": "UVI 60807",
-   "servicio": null,
-   "linea": null,
-   "estado": "anunciado",
-   "eta": "2027-01-01T03:00",
-   "etb": null,
-   "etd": "2027-01-07T03:30",
-   "ata": null,
-   "atd": null,
-   "cutoff": null,
-   "agencia": "GERLEINCO SAS",
-   "obs": null
-  },
-  {
    "f": "sprbun",
    "nave": "GENCO MAGIC",
    "viaje": "ID 4717859",
@@ -1084,22 +1052,6 @@
    "obs": "Contenedor"
   },
   {
-   "f": "contecar",
-   "nave": "MED STAR",
-   "viaje": "UVI 61161",
-   "servicio": null,
-   "linea": null,
-   "estado": "anunciado",
-   "eta": "2027-01-02T02:00",
-   "etb": null,
-   "etd": "2027-01-02T23:00",
-   "ata": null,
-   "atd": null,
-   "cutoff": null,
-   "agencia": "AGENCIA MARITIMA ALTAMAR LTDA",
-   "obs": null
-  },
-  {
    "f": "antioquia",
    "nave": "CMA CGM IMAGINATION",
    "viaje": "CCIM-0006",
@@ -1178,6 +1130,22 @@
    "cutoff": "2027-01-01T16:00",
    "agencia": null,
    "obs": "Contenedor"
+  },
+  {
+   "f": "contecar",
+   "nave": "MED STAR",
+   "viaje": "UVI 61161",
+   "servicio": null,
+   "linea": null,
+   "estado": "anunciado",
+   "eta": "2027-01-02T13:30",
+   "etb": null,
+   "etd": "2027-01-02T23:00",
+   "ata": null,
+   "atd": null,
+   "cutoff": null,
+   "agencia": "AGENCIA MARITIMA ALTAMAR LTDA",
+   "obs": null
   },
   {
    "f": "aguadulce",
@@ -1348,7 +1316,7 @@
    "estado": "anunciado",
    "eta": "2027-01-03T12:00",
    "etb": null,
-   "etd": "2027-01-04T11:00",
+   "etd": "2027-01-04T13:00",
    "ata": null,
    "atd": null,
    "cutoff": null,
@@ -1420,19 +1388,35 @@
    "obs": "CN · Starboardside"
   },
   {
-   "f": "contecar",
-   "nave": "GREEN HOPE",
-   "viaje": "UVI 61196",
-   "servicio": null,
+   "f": "sprbun",
+   "nave": "K ASIAN BEAUTY",
+   "viaje": "ID 4717866",
+   "servicio": "CHA",
    "linea": null,
    "estado": "anunciado",
    "eta": "2027-01-04T06:00",
    "etb": null,
-   "etd": "2027-01-05T12:00",
+   "etd": null,
+   "ata": null,
+   "atd": null,
+   "cutoff": "2027-01-03T10:00",
+   "agencia": null,
+   "obs": "Vehiculo"
+  },
+  {
+   "f": "contecar",
+   "nave": "CFS HORIZON",
+   "viaje": "UVI 61298",
+   "servicio": null,
+   "linea": null,
+   "estado": "anunciado",
+   "eta": "2027-01-04T10:00",
+   "etb": null,
+   "etd": "2027-01-05T23:00",
    "ata": null,
    "atd": null,
    "cutoff": null,
-   "agencia": "NAVEMAR SAS",
+   "agencia": "AGENCIA MARITIMA PEREZ Y CIA S.A.S",
    "obs": null
   },
   {
@@ -1484,6 +1468,22 @@
    "obs": "Visita 2701EXEMPL · Facility BUN"
   },
   {
+   "f": "contecar",
+   "nave": "GREEN HOPE",
+   "viaje": "UVI 61196",
+   "servicio": null,
+   "linea": null,
+   "estado": "anunciado",
+   "eta": "2027-01-04T16:00",
+   "etb": null,
+   "etd": "2027-01-05T09:00",
+   "ata": null,
+   "atd": null,
+   "cutoff": null,
+   "agencia": "NAVEMAR SAS",
+   "obs": null
+  },
+  {
    "f": "antioquia",
    "nave": "CMA CGM RABELAIS",
    "viaje": "CCRA-0008",
@@ -1508,7 +1508,7 @@
    "estado": "anunciado",
    "eta": "2027-01-04T21:00",
    "etb": null,
-   "etd": "2027-01-06T00:00",
+   "etd": "2027-01-06T02:00",
    "ata": null,
    "atd": null,
    "cutoff": null,
@@ -1530,22 +1530,6 @@
    "cutoff": "2027-01-03T10:00",
    "agencia": "TURBADUANA",
    "obs": "UC · Starboardside"
-  },
-  {
-   "f": "contecar",
-   "nave": "MAERSK ANTARES",
-   "viaje": "UVI 60985",
-   "servicio": null,
-   "linea": null,
-   "estado": "anunciado",
-   "eta": "2027-01-05T02:00",
-   "etb": null,
-   "etd": "2027-01-10T20:05",
-   "ata": null,
-   "atd": null,
-   "cutoff": null,
-   "agencia": "GERLEINCO SAS",
-   "obs": null
   },
   {
    "f": "contecar",
@@ -1612,6 +1596,22 @@
    "obs": null
   },
   {
+   "f": "contecar",
+   "nave": "ISTANBUL EXPRESS",
+   "viaje": "UVI 61197",
+   "servicio": null,
+   "linea": null,
+   "estado": "anunciado",
+   "eta": "2027-01-05T11:00",
+   "etb": null,
+   "etd": "2027-01-06T09:40",
+   "ata": null,
+   "atd": null,
+   "cutoff": null,
+   "agencia": "NAVEMAR SAS",
+   "obs": null
+  },
+  {
    "f": "sprbun",
    "nave": "ONE SPLENDOUR",
    "viaje": "ID 4717831",
@@ -1624,22 +1624,6 @@
    "ata": null,
    "atd": null,
    "cutoff": "2027-01-04T16:00",
-   "agencia": null,
-   "obs": "Contenedor"
-  },
-  {
-   "f": "sprbun",
-   "nave": "MTM NEWPORT",
-   "viaje": "ID 4717861",
-   "servicio": "CG",
-   "linea": null,
-   "estado": "anunciado",
-   "eta": "2027-01-06T06:00",
-   "etb": null,
-   "etd": null,
-   "ata": null,
-   "atd": null,
-   "cutoff": "2027-01-05T18:00",
    "agencia": null,
    "obs": "Contenedor"
   },
@@ -1754,6 +1738,22 @@
    "cutoff": "2027-01-06T16:00",
    "agencia": null,
    "obs": "Visita 2612LAWFUL · Facility BUN"
+  },
+  {
+   "f": "sprbun",
+   "nave": "MTM NEWPORT",
+   "viaje": "ID 4717861",
+   "servicio": "CG",
+   "linea": null,
+   "estado": "anunciado",
+   "eta": "2027-01-08T06:00",
+   "etb": null,
+   "etd": null,
+   "ata": null,
+   "atd": null,
+   "cutoff": "2027-01-05T18:00",
+   "agencia": null,
+   "obs": "Contenedor"
   },
   {
    "f": "sprbun",
@@ -2016,7 +2016,7 @@
    "nave": "SEASPAN BRAVO",
    "viaje": "ID 4717864",
    "servicio": "X3S",
-   "linea": "HMM",
+   "linea": "HMM, HLC",
    "estado": "anunciado",
    "eta": "2027-01-17T21:00",
    "etb": null,
@@ -2224,7 +2224,7 @@
    "nave": "SEASPAN BRAVO",
    "viaje": "ID 4717865",
    "servicio": "X3N",
-   "linea": "HMM",
+   "linea": "HMM, HLC",
    "estado": "anunciado",
    "eta": "2027-01-30T09:00",
    "etb": null,
